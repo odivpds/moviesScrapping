@@ -1,0 +1,1193 @@
+2026-08-20 00:01:12,081 - INFO - === Aplikasi Movie Scraper Dimulai ===
+2026-08-20 00:01:12,119 - INFO - Memulai proses scraping...
+2026-08-20 00:01:12,119 - INFO - Mengekstrak URL dari halaman: https://tv12.lk21official.cc//movies
+2026-08-20 00:01:12,649 - INFO - Ditemukan 198 film baru di halaman 1
+2026-08-20 00:01:12,649 - INFO - Scraping detail film: https://tv12.lk21official.cc/reacher-2022
+2026-08-20 00:01:12,743 - INFO - Berhasil scrape: N/A
+2026-08-20 00:01:14,747 - INFO - Scraping detail film: https://tv12.lk21official.cc/a-shop-for-killers-2024
+2026-08-20 00:01:14,843 - INFO - Berhasil scrape: N/A
+2026-08-20 00:01:16,844 - INFO - Scraping detail film: https://tv12.lk21official.cc/our-sticky-love-2026
+2026-08-20 00:01:16,941 - INFO - Berhasil scrape: N/A
+2026-08-20 00:01:18,942 - INFO - Scraping detail film: https://tv12.lk21official.cc/my-bias-my-boss-2026
+2026-08-20 00:01:19,034 - INFO - Berhasil scrape: N/A
+2026-08-20 00:01:21,035 - INFO - Scraping detail film: https://tv12.lk21official.cc/bona-fide-killer-2026
+2026-08-20 00:01:21,126 - INFO - Berhasil scrape: N/A
+2026-08-20 00:01:23,127 - INFO - Scraping detail film: https://tv12.lk21official.cc/dream-you-2026
+2026-08-20 00:01:23,915 - INFO - Berhasil scrape: N/A
+2026-08-20 00:01:25,917 - INFO - Scraping detail film: https://tv12.lk21official.cc/chilling-romance-2026
+2026-08-20 00:01:26,018 - INFO - Berhasil scrape: N/A
+2026-08-20 00:01:28,019 - INFO - Scraping detail film: https://tv12.lk21official.cc/spider-man-brand-new-day-2026
+2026-08-20 00:01:28,114 - INFO - Berhasil scrape: Spider-Man: Brand New Day (2026)
+2026-08-20 00:01:30,118 - INFO - Scraping detail film: https://tv12.lk21official.cc/agent-kim-reactivated-2026
+2026-08-20 00:01:30,202 - INFO - Berhasil scrape: N/A
+2026-08-20 00:01:32,203 - INFO - Scraping detail film: https://tv12.lk21official.cc/flexxcop-2024
+2026-08-20 00:01:32,300 - INFO - Berhasil scrape: N/A
+2026-08-20 00:01:34,302 - INFO - Scraping detail film: https://tv12.lk21official.cc/apartment-job-2026
+2026-08-20 00:01:34,777 - INFO - Berhasil scrape: N/A
+2026-08-20 00:01:36,778 - INFO - Scraping detail film: https://tv12.lk21official.cc/minions-monsters-2026
+2026-08-20 00:01:36,891 - INFO - Berhasil scrape: Minions & Monsters (2026)
+2026-08-20 00:01:38,891 - INFO - Scraping detail film: https://tv12.lk21official.cc/freefall-reckoning-boeing-2026
+2026-08-20 00:01:39,038 - INFO - Berhasil scrape: Freefall: A Reckoning for Boeing (2026)
+2026-08-20 00:01:41,040 - INFO - Scraping detail film: https://tv12.lk21official.cc/aussie-heart-2026
+2026-08-20 00:01:41,149 - INFO - Berhasil scrape: Aussie at Heart (2026)
+2026-08-20 00:01:43,149 - INFO - Scraping detail film: https://tv12.lk21official.cc/anak-perjanjian-syaitan-2019
+2026-08-20 00:01:43,239 - INFO - Berhasil scrape: Anak Perjanjian Syaitan (2019)
+2026-08-20 00:01:45,240 - INFO - Scraping detail film: https://tv12.lk21official.cc/yellow-eyes-2026
+2026-08-20 00:01:45,349 - INFO - Berhasil scrape: Yellow Eyes (2026)
+2026-08-20 00:01:47,351 - INFO - Scraping detail film: https://tv12.lk21official.cc/i-live-here-now-2025
+2026-08-20 00:01:47,671 - INFO - Berhasil scrape: I Live Here Now (2025)
+2026-08-20 00:01:49,672 - INFO - Scraping detail film: https://tv12.lk21official.cc/horsegirls-2025
+2026-08-20 00:01:49,770 - INFO - Berhasil scrape: Horsegirls (2025)
+2026-08-20 00:01:51,772 - INFO - Scraping detail film: https://tv12.lk21official.cc/shrouds-2024
+2026-08-20 00:01:51,886 - INFO - Berhasil scrape: The Shrouds (2024)
+2026-08-20 00:01:53,888 - INFO - Scraping detail film: https://tv12.lk21official.cc/born-innocent-redd-kross-story-2024
+2026-08-20 00:01:54,001 - INFO - Berhasil scrape: Born Innocent: The Redd Kross Story (2024)
+2026-08-20 00:01:56,002 - INFO - Scraping detail film: https://tv12.lk21official.cc/wolf-fox-leopard-2025
+2026-08-20 00:01:56,153 - INFO - Berhasil scrape: The Wolf, the Fox and the Leopard (2025)
+2026-08-20 00:01:58,154 - INFO - Scraping detail film: https://tv12.lk21official.cc/kiss-me-my-ghost-friend-2026
+2026-08-20 00:01:58,597 - INFO - Berhasil scrape: Kiss Me My Ghost Friend (2026)
+2026-08-20 00:02:00,597 - INFO - Scraping detail film: https://tv12.lk21official.cc/dark-face-2026
+2026-08-20 00:02:00,705 - INFO - Berhasil scrape: Dark face (2026)
+2026-08-20 00:02:02,706 - INFO - Scraping detail film: https://tv12.lk21official.cc/bohurupi-2024
+2026-08-20 00:02:02,804 - INFO - Berhasil scrape: Bohurupi (2024)
+2026-08-20 00:02:04,805 - INFO - Scraping detail film: https://tv12.lk21official.cc/nontondrama?page=reacher-2022
+2026-08-20 00:02:06,231 - INFO - Berhasil scrape: N/A
+2026-08-20 00:02:08,232 - INFO - Scraping detail film: https://tv12.lk21official.cc/nontondrama?page=a-shop-for-killers-2024
+2026-08-20 00:02:08,276 - INFO - Berhasil scrape: N/A
+2026-08-20 00:02:10,277 - INFO - Scraping detail film: https://tv12.lk21official.cc/nontondrama?page=our-sticky-love-2026
+2026-08-20 00:02:10,334 - INFO - Berhasil scrape: N/A
+2026-08-20 00:02:12,335 - INFO - Scraping detail film: https://tv12.lk21official.cc/nontondrama?page=my-bias-my-boss-2026
+2026-08-20 00:02:12,402 - INFO - Berhasil scrape: N/A
+2026-08-20 00:02:14,406 - INFO - Scraping detail film: https://tv12.lk21official.cc/nontondrama?page=bona-fide-killer-2026
+2026-08-20 00:02:14,468 - INFO - Berhasil scrape: N/A
+2026-08-20 00:02:16,469 - INFO - Scraping detail film: https://tv12.lk21official.cc/nontondrama?page=dream-you-2026
+2026-08-20 00:02:17,172 - INFO - Berhasil scrape: N/A
+2026-08-20 00:02:19,173 - INFO - Scraping detail film: https://tv12.lk21official.cc/nontondrama?page=chilling-romance-2026
+2026-08-20 00:02:19,226 - INFO - Berhasil scrape: N/A
+2026-08-20 00:02:21,227 - INFO - Scraping detail film: https://tv12.lk21official.cc/nontondrama?page=agent-kim-reactivated-2026
+2026-08-20 00:02:21,274 - INFO - Berhasil scrape: N/A
+2026-08-20 00:02:23,275 - INFO - Scraping detail film: https://tv12.lk21official.cc/nontondrama?page=flexxcop-2024
+2026-08-20 00:02:23,335 - INFO - Berhasil scrape: N/A
+2026-08-20 00:02:25,337 - INFO - Scraping detail film: https://tv12.lk21official.cc/nontondrama?page=apartment-job-2026
+2026-08-20 00:02:25,389 - INFO - Berhasil scrape: N/A
+2026-08-20 00:02:27,391 - INFO - Scraping detail film: https://tv12.lk21official.cc/nontondrama?page=teach-you-lesson-2026
+2026-08-20 00:02:27,631 - INFO - Berhasil scrape: N/A
+2026-08-20 00:02:29,632 - INFO - Scraping detail film: https://tv12.lk21official.cc/nontondrama?page=the-mentalist-2008
+2026-08-20 00:02:29,688 - INFO - Berhasil scrape: N/A
+2026-08-20 00:02:31,692 - INFO - Scraping detail film: https://tv12.lk21official.cc/nontondrama?page=map-nct-wish-2026
+2026-08-20 00:02:31,750 - INFO - Berhasil scrape: N/A
+2026-08-20 00:02:33,751 - INFO - Scraping detail film: https://tv12.lk21official.cc/nontondrama?page=women-in-blue-2024
+2026-08-20 00:02:33,796 - INFO - Berhasil scrape: N/A
+2026-08-20 00:02:35,798 - INFO - Scraping detail film: https://tv12.lk21official.cc/nontondrama?page=game-day-murders-2026
+2026-08-20 00:02:35,885 - INFO - Berhasil scrape: N/A
+2026-08-20 00:02:37,887 - INFO - Scraping detail film: https://tv12.lk21official.cc/nontondrama?page=under-rainbow-2026
+2026-08-20 00:02:38,122 - INFO - Berhasil scrape: N/A
+2026-08-20 00:02:40,125 - INFO - Scraping detail film: https://tv12.lk21official.cc/nontondrama?page=homestead-rescue-intervention-2026
+2026-08-20 00:02:40,172 - INFO - Berhasil scrape: N/A
+2026-08-20 00:02:42,173 - INFO - Scraping detail film: https://tv12.lk21official.cc/nontondrama?page=sumbakkokjil-2025
+2026-08-20 00:02:42,229 - INFO - Berhasil scrape: N/A
+2026-08-20 00:02:44,230 - INFO - Scraping detail film: https://tv12.lk21official.cc/nontondrama?page=prince-tennis-match-tennis-juniors-2019
+2026-08-20 00:02:44,291 - INFO - Berhasil scrape: N/A
+2026-08-20 00:02:46,293 - INFO - Scraping detail film: https://tv12.lk21official.cc/nontondrama?page=killer-among-friends-2025
+2026-08-20 00:02:46,423 - INFO - Berhasil scrape: N/A
+2026-08-20 00:02:48,430 - INFO - Scraping detail film: https://tv12.lk21official.cc/nontondrama?page=family-register-2026
+2026-08-20 00:02:48,477 - INFO - Berhasil scrape: N/A
+2026-08-20 00:02:50,479 - INFO - Scraping detail film: https://tv12.lk21official.cc/nontondrama?page=somebody-knows-something-2026
+2026-08-20 00:02:50,530 - INFO - Berhasil scrape: N/A
+2026-08-20 00:02:52,532 - INFO - Scraping detail film: https://tv12.lk21official.cc/nontondrama?page=librarians-next-chapter-2025
+2026-08-20 00:02:52,591 - INFO - Berhasil scrape: N/A
+2026-08-20 00:02:54,592 - INFO - Scraping detail film: https://tv12.lk21official.cc/colony-2026
+2026-08-20 00:02:54,789 - INFO - Berhasil scrape: Colony (2026)
+2026-08-20 00:02:56,790 - INFO - Scraping detail film: https://tv12.lk21official.cc/evil-dead-burn-2026
+2026-08-20 00:02:58,078 - INFO - Berhasil scrape: Evil Dead Burn (2026)
+2026-08-20 00:03:00,080 - INFO - Scraping detail film: https://tv12.lk21official.cc/spider-man-no-way-home-2021
+2026-08-20 00:03:00,189 - INFO - Berhasil scrape: Spider-Man: No Way Home (2021)
+2026-08-20 00:03:02,190 - INFO - Scraping detail film: https://tv12.lk21official.cc/last-house-2026
+2026-08-20 00:03:02,308 - INFO - Berhasil scrape: The Last House (2026)
+2026-08-20 00:03:04,310 - INFO - Scraping detail film: https://tv12.lk21official.cc/avengers-endgame-2019
+2026-08-20 00:03:04,437 - INFO - Berhasil scrape: Avengers: Endgame (2019)
+2026-08-20 00:03:05,027 - WARNING - Proses dihentikan secara manual (KeyboardInterrupt).
+2026-08-20 00:03:05,029 - INFO - === Aplikasi Movie Scraper Selesai ===
+2026-08-20 00:09:03,913 - INFO - === Aplikasi Movie Scraper Dimulai ===
+2026-08-20 00:09:03,947 - INFO - Memulai proses scraping...
+2026-08-20 00:09:03,947 - INFO - Mengekstrak URL dari halaman: https://tv12.lk21official.cc//movies
+2026-08-20 00:09:04,488 - INFO - Ditemukan 198 film baru di halaman 1
+2026-08-20 00:09:04,488 - INFO - Scraping detail film: https://tv12.lk21official.cc/reacher-2022
+2026-08-20 00:09:04,578 - INFO - Berhasil scrape: N/A
+2026-08-20 00:09:06,579 - INFO - Scraping detail film: https://tv12.lk21official.cc/a-shop-for-killers-2024
+2026-08-20 00:09:08,173 - INFO - Berhasil scrape: N/A
+2026-08-20 00:09:10,174 - INFO - Scraping detail film: https://tv12.lk21official.cc/our-sticky-love-2026
+2026-08-20 00:09:10,256 - INFO - Berhasil scrape: N/A
+2026-08-20 00:09:12,256 - INFO - Scraping detail film: https://tv12.lk21official.cc/my-bias-my-boss-2026
+2026-08-20 00:09:12,339 - INFO - Berhasil scrape: N/A
+2026-08-20 00:09:14,341 - INFO - Scraping detail film: https://tv12.lk21official.cc/bona-fide-killer-2026
+2026-08-20 00:09:14,428 - INFO - Berhasil scrape: N/A
+2026-08-20 00:09:16,429 - INFO - Scraping detail film: https://tv12.lk21official.cc/dream-you-2026
+2026-08-20 00:09:17,488 - INFO - Berhasil scrape: N/A
+2026-08-20 00:09:19,488 - INFO - Scraping detail film: https://tv12.lk21official.cc/chilling-romance-2026
+2026-08-20 00:09:19,569 - INFO - Berhasil scrape: N/A
+2026-08-20 00:09:21,570 - INFO - Scraping detail film: https://tv12.lk21official.cc/spider-man-brand-new-day-2026
+2026-08-20 00:09:21,667 - INFO - Berhasil scrape: Spider-Man: Brand New Day (2026)
+2026-08-20 00:09:23,668 - INFO - Scraping detail film: https://tv12.lk21official.cc/agent-kim-reactivated-2026
+2026-08-20 00:09:23,748 - INFO - Berhasil scrape: N/A
+2026-08-20 00:09:25,749 - INFO - Scraping detail film: https://tv12.lk21official.cc/flexxcop-2024
+2026-08-20 00:09:25,834 - INFO - Berhasil scrape: N/A
+2026-08-20 00:09:27,835 - INFO - Scraping detail film: https://tv12.lk21official.cc/apartment-job-2026
+2026-08-20 00:09:27,924 - INFO - Berhasil scrape: N/A
+2026-08-20 00:09:29,925 - INFO - Scraping detail film: https://tv12.lk21official.cc/minions-monsters-2026
+2026-08-20 00:09:30,054 - INFO - Berhasil scrape: Minions & Monsters (2026)
+2026-08-20 00:09:32,054 - INFO - Scraping detail film: https://tv12.lk21official.cc/freefall-reckoning-boeing-2026
+2026-08-20 00:09:32,154 - INFO - Berhasil scrape: Freefall: A Reckoning for Boeing (2026)
+2026-08-20 00:09:34,154 - INFO - Scraping detail film: https://tv12.lk21official.cc/aussie-heart-2026
+2026-08-20 00:09:34,259 - INFO - Berhasil scrape: Aussie at Heart (2026)
+2026-08-20 00:09:36,259 - INFO - Scraping detail film: https://tv12.lk21official.cc/anak-perjanjian-syaitan-2019
+2026-08-20 00:09:37,029 - INFO - Berhasil scrape: Anak Perjanjian Syaitan (2019)
+2026-08-20 00:09:39,030 - INFO - Scraping detail film: https://tv12.lk21official.cc/yellow-eyes-2026
+2026-08-20 00:09:39,185 - INFO - Berhasil scrape: Yellow Eyes (2026)
+2026-08-20 00:09:41,186 - INFO - Scraping detail film: https://tv12.lk21official.cc/i-live-here-now-2025
+2026-08-20 00:09:41,296 - INFO - Berhasil scrape: I Live Here Now (2025)
+2026-08-20 00:09:43,298 - INFO - Scraping detail film: https://tv12.lk21official.cc/horsegirls-2025
+2026-08-20 00:09:43,469 - INFO - Berhasil scrape: Horsegirls (2025)
+2026-08-20 00:09:45,471 - INFO - Scraping detail film: https://tv12.lk21official.cc/shrouds-2024
+2026-08-20 00:09:46,389 - INFO - Berhasil scrape: The Shrouds (2024)
+2026-08-20 00:09:48,390 - INFO - Scraping detail film: https://tv12.lk21official.cc/born-innocent-redd-kross-story-2024
+2026-08-20 00:09:48,508 - INFO - Berhasil scrape: Born Innocent: The Redd Kross Story (2024)
+2026-08-20 00:09:50,509 - INFO - Scraping detail film: https://tv12.lk21official.cc/wolf-fox-leopard-2025
+2026-08-20 00:09:50,635 - INFO - Berhasil scrape: The Wolf, the Fox and the Leopard (2025)
+2026-08-20 00:09:52,636 - INFO - Scraping detail film: https://tv12.lk21official.cc/kiss-me-my-ghost-friend-2026
+2026-08-20 00:09:52,796 - INFO - Berhasil scrape: Kiss Me My Ghost Friend (2026)
+2026-08-20 00:09:54,798 - INFO - Scraping detail film: https://tv12.lk21official.cc/dark-face-2026
+2026-08-20 00:09:54,954 - INFO - Berhasil scrape: Dark face (2026)
+2026-08-20 00:09:56,955 - INFO - Scraping detail film: https://tv12.lk21official.cc/bohurupi-2024
+2026-08-20 00:09:57,504 - INFO - Berhasil scrape: Bohurupi (2024)
+2026-08-20 00:09:59,506 - INFO - Scraping detail film: https://tv12.lk21official.cc/nontondrama?page=reacher-2022
+2026-08-20 00:09:59,563 - INFO - Berhasil scrape: N/A
+2026-08-20 00:10:01,564 - INFO - Scraping detail film: https://tv12.lk21official.cc/nontondrama?page=a-shop-for-killers-2024
+2026-08-20 00:10:01,626 - INFO - Berhasil scrape: N/A
+2026-08-20 00:10:03,627 - INFO - Scraping detail film: https://tv12.lk21official.cc/nontondrama?page=our-sticky-love-2026
+2026-08-20 00:10:03,685 - INFO - Berhasil scrape: N/A
+2026-08-20 00:10:05,685 - INFO - Scraping detail film: https://tv12.lk21official.cc/nontondrama?page=my-bias-my-boss-2026
+2026-08-20 00:10:05,739 - INFO - Berhasil scrape: N/A
+2026-08-20 00:10:07,741 - INFO - Scraping detail film: https://tv12.lk21official.cc/nontondrama?page=bona-fide-killer-2026
+2026-08-20 00:10:07,787 - INFO - Berhasil scrape: N/A
+2026-08-20 00:10:09,789 - INFO - Scraping detail film: https://tv12.lk21official.cc/nontondrama?page=dream-you-2026
+2026-08-20 00:10:09,882 - INFO - Berhasil scrape: N/A
+2026-08-20 00:10:11,884 - INFO - Scraping detail film: https://tv12.lk21official.cc/nontondrama?page=chilling-romance-2026
+2026-08-20 00:10:11,939 - INFO - Berhasil scrape: N/A
+2026-08-20 00:10:13,941 - INFO - Scraping detail film: https://tv12.lk21official.cc/nontondrama?page=agent-kim-reactivated-2026
+2026-08-20 00:10:13,992 - INFO - Berhasil scrape: N/A
+2026-08-20 00:10:15,993 - INFO - Scraping detail film: https://tv12.lk21official.cc/nontondrama?page=flexxcop-2024
+2026-08-20 00:10:16,039 - INFO - Berhasil scrape: N/A
+2026-08-20 00:10:18,041 - INFO - Scraping detail film: https://tv12.lk21official.cc/nontondrama?page=apartment-job-2026
+2026-08-20 00:10:18,312 - INFO - Berhasil scrape: N/A
+2026-08-20 00:10:20,312 - INFO - Scraping detail film: https://tv12.lk21official.cc/nontondrama?page=teach-you-lesson-2026
+2026-08-20 00:10:20,367 - INFO - Berhasil scrape: N/A
+2026-08-20 00:10:22,368 - INFO - Scraping detail film: https://tv12.lk21official.cc/nontondrama?page=the-mentalist-2008
+2026-08-20 00:10:22,418 - INFO - Berhasil scrape: N/A
+2026-08-20 00:10:24,420 - INFO - Scraping detail film: https://tv12.lk21official.cc/nontondrama?page=map-nct-wish-2026
+2026-08-20 00:10:24,498 - INFO - Berhasil scrape: N/A
+2026-08-20 00:10:26,501 - INFO - Scraping detail film: https://tv12.lk21official.cc/nontondrama?page=women-in-blue-2024
+2026-08-20 00:10:26,545 - INFO - Berhasil scrape: N/A
+2026-08-20 00:10:28,546 - INFO - Scraping detail film: https://tv12.lk21official.cc/nontondrama?page=game-day-murders-2026
+2026-08-20 00:10:29,311 - INFO - Berhasil scrape: N/A
+2026-08-20 00:10:31,313 - INFO - Scraping detail film: https://tv12.lk21official.cc/nontondrama?page=under-rainbow-2026
+2026-08-20 00:10:31,356 - INFO - Berhasil scrape: N/A
+2026-08-20 00:10:33,357 - INFO - Scraping detail film: https://tv12.lk21official.cc/nontondrama?page=homestead-rescue-intervention-2026
+2026-08-20 00:10:33,398 - INFO - Berhasil scrape: N/A
+2026-08-20 00:10:35,399 - INFO - Scraping detail film: https://tv12.lk21official.cc/nontondrama?page=sumbakkokjil-2025
+2026-08-20 00:10:35,443 - INFO - Berhasil scrape: N/A
+2026-08-20 00:10:37,444 - INFO - Scraping detail film: https://tv12.lk21official.cc/nontondrama?page=prince-tennis-match-tennis-juniors-2019
+2026-08-20 00:10:37,486 - INFO - Berhasil scrape: N/A
+2026-08-20 00:10:39,487 - INFO - Scraping detail film: https://tv12.lk21official.cc/nontondrama?page=killer-among-friends-2025
+2026-08-20 00:10:39,538 - INFO - Berhasil scrape: N/A
+2026-08-20 00:10:41,539 - INFO - Scraping detail film: https://tv12.lk21official.cc/nontondrama?page=family-register-2026
+2026-08-20 00:10:41,585 - INFO - Berhasil scrape: N/A
+2026-08-20 00:10:43,586 - INFO - Scraping detail film: https://tv12.lk21official.cc/nontondrama?page=somebody-knows-something-2026
+2026-08-20 00:10:43,637 - INFO - Berhasil scrape: N/A
+2026-08-20 00:10:45,638 - INFO - Scraping detail film: https://tv12.lk21official.cc/nontondrama?page=librarians-next-chapter-2025
+2026-08-20 00:10:45,683 - INFO - Berhasil scrape: N/A
+2026-08-20 00:10:47,684 - INFO - Scraping detail film: https://tv12.lk21official.cc/colony-2026
+2026-08-20 00:10:47,821 - INFO - Berhasil scrape: Colony (2026)
+2026-08-20 00:10:49,822 - INFO - Scraping detail film: https://tv12.lk21official.cc/evil-dead-burn-2026
+2026-08-20 00:10:49,987 - INFO - Berhasil scrape: Evil Dead Burn (2026)
+2026-08-20 00:10:51,989 - INFO - Scraping detail film: https://tv12.lk21official.cc/spider-man-no-way-home-2021
+2026-08-20 00:10:52,154 - INFO - Berhasil scrape: Spider-Man: No Way Home (2021)
+2026-08-20 00:10:54,154 - INFO - Scraping detail film: https://tv12.lk21official.cc/last-house-2026
+2026-08-20 00:10:54,290 - INFO - Berhasil scrape: The Last House (2026)
+2026-08-20 00:10:56,291 - INFO - Scraping detail film: https://tv12.lk21official.cc/avengers-endgame-2019
+2026-08-20 00:10:57,289 - INFO - Berhasil scrape: Avengers: Endgame (2019)
+2026-08-20 00:10:59,291 - INFO - Scraping detail film: https://tv12.lk21official.cc/toy-story-5-2026
+2026-08-20 00:10:59,451 - INFO - Berhasil scrape: Toy Story 5 (2026)
+2026-08-20 00:11:01,452 - INFO - Scraping detail film: https://tv12.lk21official.cc/avengers-infinity-war-2018
+2026-08-20 00:11:01,609 - INFO - Berhasil scrape: Avengers: Infinity War (2018)
+2026-08-20 00:11:03,611 - INFO - Scraping detail film: https://tv12.lk21official.cc/obsession-2025
+2026-08-20 00:11:03,844 - INFO - Berhasil scrape: Obsession (2026)
+2026-08-20 00:11:05,845 - INFO - Scraping detail film: https://tv12.lk21official.cc/lucky-strike-2026
+2026-08-20 00:11:06,526 - INFO - Berhasil scrape: Lucky Strike (2026)
+2026-08-20 00:11:08,527 - INFO - Scraping detail film: https://tv12.lk21official.cc/supergirl-2026
+2026-08-20 00:11:08,701 - INFO - Berhasil scrape: Supergirl (2026)
+2026-08-20 00:11:10,701 - INFO - Scraping detail film: https://tv12.lk21official.cc/odyssey-2026
+2026-08-20 00:11:10,819 - INFO - Berhasil scrape: The Odyssey (2026)
+2026-08-20 00:11:12,821 - INFO - Scraping detail film: https://tv12.lk21official.cc/spider-man-homecoming-2017
+2026-08-20 00:11:12,924 - INFO - Berhasil scrape: Spider-Man: Homecoming (2017)
+2026-08-20 00:11:14,926 - INFO - Scraping detail film: https://tv12.lk21official.cc/deep-water-2026
+2026-08-20 00:11:15,084 - INFO - Berhasil scrape: Deep Water (2026)
+2026-08-20 00:11:17,085 - INFO - Scraping detail film: https://tv12.lk21official.cc/amazing-spider-man-2012
+2026-08-20 00:11:17,243 - INFO - Berhasil scrape: The Amazing Spider-Man (2012)
+2026-08-20 00:11:19,244 - INFO - Scraping detail film: https://tv12.lk21official.cc/captain-america-civil-war-2016-2
+2026-08-20 00:11:19,406 - INFO - Berhasil scrape: Captain America: Civil War (2016)
+2026-08-20 00:11:21,410 - INFO - Scraping detail film: https://tv12.lk21official.cc/spider-man-far-from-home-2019
+2026-08-20 00:11:21,633 - INFO - Berhasil scrape: Spider-Man: Far from Home (2019)
+2026-08-20 00:11:23,636 - INFO - Scraping detail film: https://tv12.lk21official.cc/amazing-spider-man-2-2014
+2026-08-20 00:11:23,746 - INFO - Berhasil scrape: The Amazing Spider-Man 2 (2014)
+2026-08-20 00:11:25,748 - INFO - Scraping detail film: https://tv12.lk21official.cc/malaikat-malam-2026
+2026-08-20 00:11:27,023 - INFO - Berhasil scrape: Malaikat Malam (2026)
+2026-08-20 00:11:29,024 - INFO - Scraping detail film: https://tv12.lk21official.cc/devils-mouth-2026
+2026-08-20 00:11:29,154 - INFO - Berhasil scrape: The Devil's Mouth (2026)
+2026-08-20 00:11:31,156 - INFO - Scraping detail film: https://tv12.lk21official.cc/the-avengers-2012
+2026-08-20 00:11:31,284 - INFO - Berhasil scrape: The Avengers (2012)
+2026-08-20 00:11:33,284 - INFO - Scraping detail film: https://tv12.lk21official.cc/kung-fu-soccer-gong-fu-nv-zu-2026
+2026-08-20 00:11:33,387 - INFO - Berhasil scrape: Kung Fu Soccer: Gong fu nv zu (2026)
+2026-08-20 00:11:35,388 - INFO - Scraping detail film: https://tv12.lk21official.cc/legend-aang-last-airbender-2026
+2026-08-20 00:11:35,522 - INFO - Berhasil scrape: Avatar Aang: The Last Airbender (2026)
+2026-08-20 00:11:37,523 - INFO - Scraping detail film: https://tv12.lk21official.cc/bloody-chainsaw-girl-chimamire-sukeban-chaansa-2016
+2026-08-20 00:11:37,683 - INFO - Berhasil scrape: Bloody Chainsaw Girl (Chimamire sukeban chAansA´) (2016)
+2026-08-20 00:11:39,684 - INFO - Scraping detail film: https://tv12.lk21official.cc/elevator-2011
+2026-08-20 00:11:39,810 - INFO - Berhasil scrape: Elevator (2011)
+2026-08-20 00:11:41,812 - INFO - Scraping detail film: https://tv12.lk21official.cc/the-coed-and-the-zombie-stoner-2014
+2026-08-20 00:11:41,915 - INFO - Berhasil scrape: The Coed and the Zombie Stoner (2014)
+2026-08-20 00:11:43,916 - INFO - Scraping detail film: https://tv12.lk21official.cc/the-last-frontier-podolskiye-kursanty-2020
+2026-08-20 00:11:44,018 - INFO - Berhasil scrape: The Last Frontier (Podolskiye kursanty) (2020)
+2026-08-20 00:11:46,020 - INFO - Scraping detail film: https://tv12.lk21official.cc/jason-x-2001
+2026-08-20 00:11:46,125 - INFO - Berhasil scrape: Jason X (2001)
+2026-08-20 00:11:48,126 - INFO - Scraping detail film: https://tv12.lk21official.cc/gintama-the-movie-2010
+2026-08-20 00:11:48,248 - INFO - Berhasil scrape: Gintama: The Movie (Gekijouban Gintama: Shin'yaku benizakura hen) (2010)
+2026-08-20 00:11:50,249 - INFO - Scraping detail film: https://tv12.lk21official.cc/babysitter-2022
+2026-08-20 00:11:50,376 - INFO - Berhasil scrape: Babysitter (2022)
+2026-08-20 00:11:52,377 - INFO - Scraping detail film: https://tv12.lk21official.cc/the-beyond-2017
+2026-08-20 00:11:52,545 - INFO - Berhasil scrape: The Beyond (2017)
+2026-08-20 00:11:54,546 - INFO - Scraping detail film: https://tv12.lk21official.cc/dance-camp-2016
+2026-08-20 00:11:54,695 - INFO - Berhasil scrape: Dance Camp (2016)
+2026-08-20 00:11:56,696 - INFO - Scraping detail film: https://tv12.lk21official.cc/zodiac-signs-of-the-apocalypse-2014
+2026-08-20 00:11:56,874 - INFO - Berhasil scrape: Zodiac: Signs of the Apocalypse (2014)
+2026-08-20 00:11:58,875 - INFO - Scraping detail film: https://tv12.lk21official.cc/afterlife-of-the-party-2021
+2026-08-20 00:11:58,980 - INFO - Berhasil scrape: Afterlife of the Party (2021)
+2026-08-20 00:12:00,982 - INFO - Scraping detail film: https://tv12.lk21official.cc/yellowbeard-1983
+2026-08-20 00:12:01,191 - INFO - Berhasil scrape: Yellowbeard (1983)
+2026-08-20 00:12:03,192 - INFO - Scraping detail film: https://tv12.lk21official.cc/in-time-2011
+2026-08-20 00:12:03,308 - INFO - Berhasil scrape: In Time (2011)
+2026-08-20 00:12:05,309 - INFO - Scraping detail film: https://tv12.lk21official.cc/rouge-1987
+2026-08-20 00:12:05,450 - INFO - Berhasil scrape: Rouge (1987)
+2026-08-20 00:12:07,452 - INFO - Scraping detail film: https://tv12.lk21official.cc/it-is-night-in-america-2022
+2026-08-20 00:12:07,594 - INFO - Berhasil scrape: It Is Night in America (2022)
+2026-08-20 00:12:09,596 - INFO - Scraping detail film: https://tv12.lk21official.cc/cabin-fever-2002
+2026-08-20 00:12:09,758 - INFO - Berhasil scrape: Cabin Fever (2002)
+2026-08-20 00:12:11,759 - INFO - Scraping detail film: https://tv12.lk21official.cc/kopitiam-days-2025
+2026-08-20 00:12:11,930 - INFO - Berhasil scrape: Kopitiam Days (2025)
+2026-08-20 00:12:13,931 - INFO - Scraping detail film: https://tv12.lk21official.cc/robogeisha-2009
+2026-08-20 00:12:14,106 - INFO - Berhasil scrape: RoboGeisha (Robo-geisha) (2009)
+2026-08-20 00:12:16,108 - INFO - Scraping detail film: https://tv12.lk21official.cc/sword-doom-1966
+2026-08-20 00:12:16,237 - INFO - Berhasil scrape: The Sword of Doom (1966)
+2026-08-20 00:12:18,238 - INFO - Scraping detail film: https://tv12.lk21official.cc/double-threat-2022
+2026-08-20 00:12:18,407 - INFO - Berhasil scrape: Double Threat (2022)
+2026-08-20 00:12:20,408 - INFO - Scraping detail film: https://tv12.lk21official.cc/8-jam-2012
+2026-08-20 00:12:20,576 - INFO - Berhasil scrape: 8 Jam (2012)
+2026-08-20 00:12:22,577 - INFO - Scraping detail film: https://tv12.lk21official.cc/the-break-up-2006
+2026-08-20 00:12:22,791 - INFO - Berhasil scrape: The Break-Up (2006)
+2026-08-20 00:12:24,792 - INFO - Scraping detail film: https://tv12.lk21official.cc/ghost-in-the-graveyard-2019
+2026-08-20 00:12:24,932 - INFO - Berhasil scrape: Ghost in the Graveyard (2019)
+2026-08-20 00:12:26,933 - INFO - Scraping detail film: https://tv12.lk21official.cc/la-haine-1995
+2026-08-20 00:12:27,054 - INFO - Berhasil scrape: La Haine (La haine) (1995)
+2026-08-20 00:12:29,055 - INFO - Scraping detail film: https://tv12.lk21official.cc/despicable-3-2017-lk21
+2026-08-20 00:12:29,189 - INFO - Berhasil scrape: Despicable Me 3 (2017)
+2026-08-20 00:12:31,189 - INFO - Scraping detail film: https://tv12.lk21official.cc/ivy-bean-doomed-to-dance-2022
+2026-08-20 00:12:31,331 - INFO - Berhasil scrape: Ivy + Bean: Doomed to Dance (2022)
+2026-08-20 00:12:33,333 - INFO - Scraping detail film: https://tv12.lk21official.cc/high-school-musical-the-musical-the-holiday-special-2020
+2026-08-20 00:12:33,454 - INFO - Berhasil scrape: High School Musical: The Musical: The Holiday Special (2020)
+2026-08-20 00:12:35,456 - INFO - Scraping detail film: https://tv12.lk21official.cc/a-second-chance-rivals-2019-2
+2026-08-20 00:12:35,555 - INFO - Berhasil scrape: A Second Chance: Rivals! (2019)
+2026-08-20 00:12:37,556 - INFO - Scraping detail film: https://tv12.lk21official.cc/my-octopus-teacher-2020
+2026-08-20 00:12:37,688 - INFO - Berhasil scrape: My Octopus Teacher (2020)
+2026-08-20 00:12:39,688 - INFO - Scraping detail film: https://tv12.lk21official.cc/americano-2016
+2026-08-20 00:12:39,795 - INFO - Berhasil scrape: Americano (2016)
+2026-08-20 00:12:41,796 - INFO - Scraping detail film: https://tv12.lk21official.cc/bunyan-babe-2017
+2026-08-20 00:12:41,898 - INFO - Berhasil scrape: Bunyan and Babe (2017)
+2026-08-20 00:12:43,900 - INFO - Scraping detail film: https://tv12.lk21official.cc/feel-the-beat-2020
+2026-08-20 00:12:44,018 - INFO - Berhasil scrape: Feel the Beat (2020)
+2026-08-20 00:12:46,021 - INFO - Scraping detail film: https://tv12.lk21official.cc/born-china-2017
+2026-08-20 00:12:46,132 - INFO - Berhasil scrape: Born in China (2016)
+2026-08-20 00:12:48,134 - INFO - Scraping detail film: https://tv12.lk21official.cc/batman-unlimited-monster-mayhem-2015
+2026-08-20 00:12:48,254 - INFO - Berhasil scrape: Batman Unlimited: Monster Mayhem (2015)
+2026-08-20 00:12:50,256 - INFO - Scraping detail film: https://tv12.lk21official.cc/home-team-2022
+2026-08-20 00:12:50,368 - INFO - Berhasil scrape: Home Team (2022)
+2026-08-20 00:12:52,369 - INFO - Scraping detail film: https://tv12.lk21official.cc/how-to-train-your-dragon-2025
+2026-08-20 00:12:52,467 - INFO - Berhasil scrape: How to Train Your Dragon (2025)
+2026-08-20 00:12:53,600 - WARNING - Scraping dihentikan secara manual (CTRL+C). Menyimpan data yang sudah didapat...
+2026-08-20 00:12:53,601 - INFO - Scraping selesai. Total film berhasil di-scrape: 105
+2026-08-20 00:12:53,614 - INFO - Data disimpan ke output\movies.json
+2026-08-20 00:12:53,619 - INFO - Data disimpan ke output\movies.csv
+2026-08-20 00:12:53,619 - INFO - === Aplikasi Movie Scraper Selesai ===
+2026-08-20 01:01:12,324 - INFO - === Aplikasi Movie Scraper Dimulai ===
+2026-08-20 01:01:12,396 - INFO - Berhasil memuat 105 histori URL dari eksekusi sebelumnya.
+2026-08-20 01:01:12,397 - INFO - Memulai proses scraping...
+2026-08-20 01:01:12,397 - INFO - Mengekstrak URL dari halaman: https://z2.idlixku.com//movies
+2026-08-20 01:01:13,591 - ERROR - Gagal mengakses URL https://z2.idlixku.com//movies: 404 Client Error: Not Found for url: https://z2.idlixku.com//movies
+2026-08-20 01:01:13,596 - INFO - Ditemukan 0 film baru di halaman 1
+2026-08-20 01:01:13,597 - WARNING - Tidak ada URL film ditemukan, menghentikan scraping katalog.
+2026-08-20 01:01:13,597 - WARNING - Tidak ada data yang berhasil diekstrak.
+2026-08-20 01:01:13,597 - INFO - === Aplikasi Movie Scraper Selesai ===
+2026-08-20 01:02:13,172 - INFO - === Aplikasi Movie Scraper Dimulai ===
+2026-08-20 01:02:13,195 - INFO - Berhasil memuat 105 histori URL dari eksekusi sebelumnya.
+2026-08-20 01:02:13,196 - ERROR - Terjadi error fatal: module 'config' has no attribute 'START_PAGE_URL'
+2026-08-20 01:02:13,196 - INFO - === Aplikasi Movie Scraper Selesai ===
+2026-08-20 01:05:00,531 - INFO - === Aplikasi Movie Scraper Dimulai ===
+2026-08-20 01:05:00,557 - INFO - Berhasil memuat 105 histori URL dari eksekusi sebelumnya.
+2026-08-20 01:05:00,558 - INFO - Memulai proses scraping...
+2026-08-20 01:05:00,558 - INFO - Mengekstrak URL dari halaman: https://z2.idlixku.com/movie
+2026-08-20 01:05:01,805 - INFO - Ditemukan 0 film baru di halaman 1
+2026-08-20 01:05:01,806 - WARNING - Tidak ada URL film ditemukan, menghentikan scraping katalog.
+2026-08-20 01:05:01,806 - WARNING - Tidak ada data yang berhasil diekstrak.
+2026-08-20 01:05:01,806 - INFO - === Aplikasi Movie Scraper Selesai ===
+2026-08-20 01:07:05,382 - INFO - === Aplikasi Movie Scraper Dimulai ===
+2026-08-20 01:07:05,407 - INFO - Berhasil memuat 105 histori URL dari eksekusi sebelumnya.
+2026-08-20 01:07:05,407 - INFO - Memulai proses scraping...
+2026-08-20 01:07:05,407 - INFO - Mengekstrak URL dari halaman: https://z2.idlixku.com/movie
+2026-08-20 01:07:06,291 - INFO - Ditemukan 30 film baru di halaman 1
+2026-08-20 01:07:06,292 - INFO - Scraping detail film: https://z2.idlixku.com/movie/mystery-arena-2026
+2026-08-20 01:07:06,828 - INFO - Berhasil scrape: N/A
+2026-08-20 01:07:08,830 - INFO - Scraping detail film: https://z2.idlixku.com/movie/all-that-we-never-were-2026
+2026-08-20 01:07:09,348 - INFO - Berhasil scrape: N/A
+2026-08-20 01:07:11,349 - INFO - Scraping detail film: https://z2.idlixku.com/movie/the-session-man-2025
+2026-08-20 01:07:11,932 - INFO - Berhasil scrape: N/A
+2026-08-20 01:07:13,934 - INFO - Scraping detail film: https://z2.idlixku.com/movie/hellcat-2025
+2026-08-20 01:07:14,541 - INFO - Berhasil scrape: N/A
+2026-08-20 01:07:16,543 - INFO - Scraping detail film: https://z2.idlixku.com/movie/to-the-max-2026
+2026-08-20 01:07:17,451 - INFO - Berhasil scrape: N/A
+2026-08-20 01:07:19,452 - INFO - Scraping detail film: https://z2.idlixku.com/movie/daddys-in-trouble-2026
+2026-08-20 01:07:20,231 - INFO - Berhasil scrape: N/A
+2026-08-20 01:07:22,233 - INFO - Scraping detail film: https://z2.idlixku.com/movie/camp-rock-3-2026
+2026-08-20 01:07:22,772 - INFO - Berhasil scrape: N/A
+2026-08-20 01:07:24,774 - INFO - Scraping detail film: https://z2.idlixku.com/movie/camp-rock-2-the-final-jam-2010
+2026-08-20 01:07:25,366 - INFO - Berhasil scrape: N/A
+2026-08-20 01:07:27,367 - INFO - Scraping detail film: https://z2.idlixku.com/movie/camp-rock-2008
+2026-08-20 01:07:28,198 - INFO - Berhasil scrape: N/A
+2026-08-20 01:07:30,200 - INFO - Scraping detail film: https://z2.idlixku.com/movie/the-birthday-party-2026
+2026-08-20 01:07:30,782 - INFO - Berhasil scrape: N/A
+2026-08-20 01:07:32,783 - INFO - Scraping detail film: https://z2.idlixku.com/movie/all-night-wrong-2026
+2026-08-20 01:07:33,901 - INFO - Berhasil scrape: N/A
+2026-08-20 01:07:35,902 - INFO - Scraping detail film: https://z2.idlixku.com/movie/my-best-friend-his-girlfriend-and-me-2026
+2026-08-20 01:07:36,447 - INFO - Berhasil scrape: N/A
+2026-08-20 01:07:38,448 - INFO - Scraping detail film: https://z2.idlixku.com/movie/dont-say-good-luck-2026
+2026-08-20 01:07:40,439 - INFO - Berhasil scrape: N/A
+2026-08-20 01:07:42,439 - INFO - Scraping detail film: https://z2.idlixku.com/movie/lost-2025
+2026-08-20 01:07:43,029 - INFO - Berhasil scrape: N/A
+2026-08-20 01:07:45,030 - INFO - Scraping detail film: https://z2.idlixku.com/movie/piranha-3dd-2012
+2026-08-20 01:07:47,169 - INFO - Berhasil scrape: N/A
+2026-08-20 01:07:49,171 - INFO - Scraping detail film: https://z2.idlixku.com/movie/make-me-shudder-3-2015
+2026-08-20 01:07:49,859 - INFO - Berhasil scrape: N/A
+2026-08-20 01:07:51,860 - INFO - Scraping detail film: https://z2.idlixku.com/movie/make-me-shudder-2-shudder-me-mae-nak-2014
+2026-08-20 01:07:52,392 - INFO - Berhasil scrape: N/A
+2026-08-20 01:07:54,392 - INFO - Scraping detail film: https://z2.idlixku.com/movie/make-me-shudder-2013
+2026-08-20 01:07:54,929 - INFO - Berhasil scrape: N/A
+2026-08-20 01:07:56,931 - INFO - Scraping detail film: https://z2.idlixku.com/movie/euphoria-a-look-back-2026
+2026-08-20 01:07:57,555 - INFO - Berhasil scrape: N/A
+2026-08-20 01:07:58,464 - WARNING - Scraping dihentikan secara manual (CTRL+C). Menyimpan data yang sudah didapat...
+2026-08-20 01:07:58,465 - INFO - Scraping selesai. Total film berhasil di-scrape: 19
+2026-08-20 01:07:58,472 - INFO - Data disimpan ke output\movies.json
+2026-08-20 01:07:58,475 - INFO - Data disimpan ke output\movies.csv
+2026-08-20 01:07:58,476 - INFO - === Aplikasi Movie Scraper Selesai ===
+2026-08-20 01:28:13,353 - INFO - === Aplikasi Movie Scraper Dimulai ===
+2026-08-20 01:28:13,383 - INFO - Berhasil memuat 124 histori URL dari eksekusi sebelumnya.
+2026-08-20 01:28:13,383 - INFO - Memulai proses scraping...
+2026-08-20 01:28:13,383 - INFO - Mengekstrak URL dari halaman: https://z2.idlixku.com/movie
+2026-08-20 01:28:16,245 - INFO - Ditemukan 11 film baru di halaman 1
+2026-08-20 01:28:16,245 - INFO - Scraping detail film: https://z2.idlixku.com/movie/swiss-family-robinson-1960
+2026-08-20 01:28:18,474 - ERROR - Terjadi error fatal: cannot access local variable 'soup' where it is not associated with a value
+2026-08-20 01:28:18,475 - INFO - === Aplikasi Movie Scraper Selesai ===
+2026-08-20 01:29:12,596 - INFO - === Aplikasi Movie Scraper Dimulai ===
+2026-08-20 01:29:12,623 - INFO - Berhasil memuat 124 histori URL dari eksekusi sebelumnya.
+2026-08-20 01:29:12,623 - INFO - Memulai proses scraping...
+2026-08-20 01:29:12,623 - INFO - Mengekstrak URL dari halaman: https://z2.idlixku.com/movie
+2026-08-20 01:29:13,421 - INFO - Ditemukan 11 film baru di halaman 1
+2026-08-20 01:29:13,423 - INFO - Scraping detail film: https://z2.idlixku.com/movie/swiss-family-robinson-1960
+2026-08-20 01:29:14,017 - INFO - Berhasil scrape: Swiss Family Robinson (1960)
+2026-08-20 01:29:16,019 - INFO - Scraping detail film: https://z2.idlixku.com/movie/changing-lanes-2002
+2026-08-20 01:29:16,523 - INFO - Berhasil scrape: Changing Lanes (2002)
+2026-08-20 01:29:18,524 - INFO - Scraping detail film: https://z2.idlixku.com/movie/the-lord-of-the-rings-1978
+2026-08-20 01:29:19,063 - INFO - Berhasil scrape: The Lord of the Rings (1978)
+2026-08-20 01:29:21,064 - INFO - Scraping detail film: https://z2.idlixku.com/movie/the-1517-to-paris-2018
+2026-08-20 01:29:21,888 - INFO - Berhasil scrape: The 15:17 to Paris (2018)
+2026-08-20 01:29:23,890 - INFO - Scraping detail film: https://z2.idlixku.com/movie/acod-2013
+2026-08-20 01:29:24,441 - INFO - Berhasil scrape: A.C.O.D. (2013)
+2026-08-20 01:29:26,443 - INFO - Scraping detail film: https://z2.idlixku.com/movie/run-and-gun-2022
+2026-08-20 01:29:27,042 - INFO - Berhasil scrape: Run & Gun (2022)
+2026-08-20 01:29:29,044 - INFO - Scraping detail film: https://z2.idlixku.com/movie/practical-magic-1998
+2026-08-20 01:29:30,262 - INFO - Berhasil scrape: Practical Magic (1998)
+2026-08-20 01:29:32,263 - INFO - Scraping detail film: https://z2.idlixku.com/movie/ip-man-kung-fu-legend-2026
+2026-08-20 01:29:32,827 - INFO - Berhasil scrape: Ip Man: Kung Fu Legend (2026)
+2026-08-20 01:29:34,828 - INFO - Scraping detail film: https://z2.idlixku.com/movie/this-that-and-everything-in-between-2026
+2026-08-20 01:29:35,404 - INFO - Berhasil scrape: This, That, and Everything in Between (2026)
+2026-08-20 01:29:36,658 - WARNING - Scraping dihentikan secara manual (CTRL+C). Menyimpan data yang sudah didapat...
+2026-08-20 01:29:36,658 - INFO - Scraping selesai. Total film berhasil di-scrape: 9
+2026-08-20 01:29:36,670 - INFO - Data disimpan ke output\movies.json
+2026-08-20 01:29:36,671 - INFO - Data disimpan ke output\movies.csv
+2026-08-20 01:29:36,672 - INFO - === Aplikasi Movie Scraper Selesai ===
+2026-08-20 01:30:19,740 - INFO - === Aplikasi Movie Scraper Dimulai ===
+2026-08-20 01:30:19,765 - WARNING - Tidak dapat memuat histori dari JSON: Expecting value: line 1 column 1 (char 0)
+2026-08-20 01:30:19,766 - INFO - Memulai proses scraping...
+2026-08-20 01:30:19,766 - INFO - Mengekstrak URL dari halaman: https://z2.idlixku.com/movie
+2026-08-20 01:30:20,630 - INFO - Ditemukan 30 film baru di halaman 1
+2026-08-20 01:30:20,630 - INFO - Scraping detail film: https://z2.idlixku.com/movie/mystery-arena-2026
+2026-08-20 01:30:21,177 - INFO - Berhasil scrape: MYSTERY ARENA (2026)
+2026-08-20 01:30:23,178 - INFO - Scraping detail film: https://z2.idlixku.com/movie/all-that-we-never-were-2026
+2026-08-20 01:30:23,878 - INFO - Berhasil scrape: All That We Never Were (2026)
+2026-08-20 01:30:25,879 - INFO - Scraping detail film: https://z2.idlixku.com/movie/the-session-man-2025
+2026-08-20 01:30:27,245 - INFO - Berhasil scrape: The Session Man (2025)
+2026-08-20 01:30:29,245 - INFO - Scraping detail film: https://z2.idlixku.com/movie/hellcat-2025
+2026-08-20 01:30:29,816 - INFO - Berhasil scrape: Hellcat (2025)
+2026-08-20 01:30:31,818 - INFO - Scraping detail film: https://z2.idlixku.com/movie/to-the-max-2026
+2026-08-20 01:30:32,458 - INFO - Berhasil scrape: To the Max (2026)
+2026-08-20 01:30:34,461 - INFO - Scraping detail film: https://z2.idlixku.com/movie/daddys-in-trouble-2026
+2026-08-20 01:30:35,002 - INFO - Berhasil scrape: Daddy's in Trouble (2026)
+2026-08-20 01:30:37,003 - INFO - Scraping detail film: https://z2.idlixku.com/movie/camp-rock-3-2026
+2026-08-20 01:30:39,531 - INFO - Berhasil scrape: Camp Rock 3 (2026)
+2026-08-20 01:30:41,532 - INFO - Scraping detail film: https://z2.idlixku.com/movie/camp-rock-2-the-final-jam-2010
+2026-08-20 01:30:42,583 - INFO - Berhasil scrape: Camp Rock 2: The Final Jam (2010)
+2026-08-20 01:30:44,584 - INFO - Scraping detail film: https://z2.idlixku.com/movie/camp-rock-2008
+2026-08-20 01:30:45,154 - INFO - Berhasil scrape: Camp Rock (2008)
+2026-08-20 01:30:47,155 - INFO - Scraping detail film: https://z2.idlixku.com/movie/the-birthday-party-2026
+2026-08-20 01:30:48,248 - INFO - Berhasil scrape: The Birthday Party (2026)
+2026-08-20 01:30:50,249 - INFO - Scraping detail film: https://z2.idlixku.com/movie/all-night-wrong-2026
+2026-08-20 01:30:50,788 - INFO - Berhasil scrape: All Night Wrong (2026)
+2026-08-20 01:30:52,789 - INFO - Scraping detail film: https://z2.idlixku.com/movie/my-best-friend-his-girlfriend-and-me-2026
+2026-08-20 01:30:53,327 - INFO - Berhasil scrape: My Best Friend, His Girlfriend and Me (2026)
+2026-08-20 01:30:55,328 - INFO - Scraping detail film: https://z2.idlixku.com/movie/dont-say-good-luck-2026
+2026-08-20 01:30:55,843 - INFO - Berhasil scrape: Don't Say Good Luck (2026)
+2026-08-20 01:30:57,845 - INFO - Scraping detail film: https://z2.idlixku.com/movie/lost-2025
+2026-08-20 01:30:58,307 - INFO - Berhasil scrape: Lost (2025)
+2026-08-20 01:31:00,308 - INFO - Scraping detail film: https://z2.idlixku.com/movie/piranha-3dd-2012
+2026-08-20 01:31:00,870 - INFO - Berhasil scrape: Piranha 3DD (2012)
+2026-08-20 01:31:02,872 - INFO - Scraping detail film: https://z2.idlixku.com/movie/make-me-shudder-3-2015
+2026-08-20 01:31:03,706 - INFO - Berhasil scrape: Make Me Shudder 3 (2015)
+2026-08-20 01:31:05,708 - INFO - Scraping detail film: https://z2.idlixku.com/movie/make-me-shudder-2-shudder-me-mae-nak-2014
+2026-08-20 01:31:06,269 - INFO - Berhasil scrape: Make Me Shudder 2: Shudder Me Mae Nak (2014)
+2026-08-20 01:31:08,272 - INFO - Scraping detail film: https://z2.idlixku.com/movie/make-me-shudder-2013
+2026-08-20 01:31:08,906 - INFO - Berhasil scrape: Make Me Shudder (2013)
+2026-08-20 01:31:10,907 - INFO - Scraping detail film: https://z2.idlixku.com/movie/euphoria-a-look-back-2026
+2026-08-20 01:31:11,471 - INFO - Berhasil scrape: Euphoria: A Look Back (2026)
+2026-08-20 01:31:13,472 - INFO - Scraping detail film: https://z2.idlixku.com/movie/swiss-family-robinson-1960
+2026-08-20 01:31:14,006 - INFO - Berhasil scrape: Swiss Family Robinson (1960)
+2026-08-20 01:31:16,007 - INFO - Scraping detail film: https://z2.idlixku.com/movie/changing-lanes-2002
+2026-08-20 01:31:16,540 - INFO - Berhasil scrape: Changing Lanes (2002)
+2026-08-20 01:31:18,540 - INFO - Scraping detail film: https://z2.idlixku.com/movie/the-lord-of-the-rings-1978
+2026-08-20 01:31:19,107 - INFO - Berhasil scrape: The Lord of the Rings (1978)
+2026-08-20 01:31:21,109 - INFO - Scraping detail film: https://z2.idlixku.com/movie/the-1517-to-paris-2018
+2026-08-20 01:31:21,587 - INFO - Berhasil scrape: The 15:17 to Paris (2018)
+2026-08-20 01:31:23,590 - INFO - Scraping detail film: https://z2.idlixku.com/movie/acod-2013
+2026-08-20 01:31:24,557 - INFO - Berhasil scrape: A.C.O.D. (2013)
+2026-08-20 01:31:26,560 - INFO - Scraping detail film: https://z2.idlixku.com/movie/run-and-gun-2022
+2026-08-20 01:31:27,052 - INFO - Berhasil scrape: Run & Gun (2022)
+2026-08-20 01:31:29,053 - INFO - Scraping detail film: https://z2.idlixku.com/movie/practical-magic-1998
+2026-08-20 01:31:29,947 - INFO - Berhasil scrape: Practical Magic (1998)
+2026-08-20 01:31:30,624 - WARNING - Scraping dihentikan secara manual (CTRL+C). Menyimpan data yang sudah didapat...
+2026-08-20 01:31:30,624 - INFO - Scraping selesai. Total film berhasil di-scrape: 26
+2026-08-20 01:31:30,626 - INFO - Data disimpan ke output\movies.json
+2026-08-20 01:31:30,628 - INFO - Data disimpan ke output\movies.csv
+2026-08-20 01:31:30,628 - INFO - === Aplikasi Movie Scraper Selesai ===
+2026-08-20 01:47:30,543 - INFO - === Aplikasi Movie Scraper Dimulai ===
+2026-08-20 01:47:30,571 - WARNING - Tidak dapat memuat histori dari JSON: Expecting value: line 1 column 1 (char 0)
+2026-08-20 01:47:30,571 - INFO - Memulai proses scraping...
+2026-08-20 01:47:30,571 - INFO - Mengekstrak URL dari halaman: https://z2.idlixku.com/movie
+2026-08-20 01:47:31,476 - INFO - Ditemukan 30 film baru di halaman 1
+2026-08-20 01:47:31,476 - INFO - Scraping detail film: https://z2.idlixku.com/movie/mystery-arena-2026
+2026-08-20 01:47:31,948 - INFO - Berhasil scrape: MYSTERY ARENA (2026)
+2026-08-20 01:47:33,950 - INFO - Scraping detail film: https://z2.idlixku.com/movie/all-that-we-never-were-2026
+2026-08-20 01:47:34,413 - INFO - Berhasil scrape: All That We Never Were (2026)
+2026-08-20 01:47:36,414 - INFO - Scraping detail film: https://z2.idlixku.com/movie/the-session-man-2025
+2026-08-20 01:47:36,884 - INFO - Berhasil scrape: The Session Man (2025)
+2026-08-20 01:47:38,886 - INFO - Scraping detail film: https://z2.idlixku.com/movie/hellcat-2025
+2026-08-20 01:47:39,530 - INFO - Berhasil scrape: Hellcat (2025)
+2026-08-20 01:47:41,531 - INFO - Scraping detail film: https://z2.idlixku.com/movie/to-the-max-2026
+2026-08-20 01:47:42,634 - INFO - Berhasil scrape: To the Max (2026)
+2026-08-20 01:47:44,636 - INFO - Scraping detail film: https://z2.idlixku.com/movie/daddys-in-trouble-2026
+2026-08-20 01:47:45,180 - INFO - Berhasil scrape: Daddy's in Trouble (2026)
+2026-08-20 01:47:47,184 - INFO - Scraping detail film: https://z2.idlixku.com/movie/camp-rock-3-2026
+2026-08-20 01:47:47,740 - INFO - Berhasil scrape: Camp Rock 3 (2026)
+2026-08-20 01:47:49,741 - INFO - Scraping detail film: https://z2.idlixku.com/movie/camp-rock-2-the-final-jam-2010
+2026-08-20 01:47:50,198 - INFO - Berhasil scrape: Camp Rock 2: The Final Jam (2010)
+2026-08-20 01:47:52,200 - INFO - Scraping detail film: https://z2.idlixku.com/movie/camp-rock-2008
+2026-08-20 01:47:52,844 - INFO - Berhasil scrape: Camp Rock (2008)
+2026-08-20 01:47:54,845 - INFO - Scraping detail film: https://z2.idlixku.com/movie/the-birthday-party-2026
+2026-08-20 01:47:55,310 - INFO - Berhasil scrape: The Birthday Party (2026)
+2026-08-20 01:47:57,312 - INFO - Scraping detail film: https://z2.idlixku.com/movie/all-night-wrong-2026
+2026-08-20 01:47:57,794 - INFO - Berhasil scrape: All Night Wrong (2026)
+2026-08-20 01:47:59,797 - INFO - Scraping detail film: https://z2.idlixku.com/movie/my-best-friend-his-girlfriend-and-me-2026
+2026-08-20 01:48:00,345 - INFO - Berhasil scrape: My Best Friend, His Girlfriend and Me (2026)
+2026-08-20 01:48:02,349 - INFO - Scraping detail film: https://z2.idlixku.com/movie/dont-say-good-luck-2026
+2026-08-20 01:48:02,807 - INFO - Berhasil scrape: Don't Say Good Luck (2026)
+2026-08-20 01:48:04,808 - INFO - Scraping detail film: https://z2.idlixku.com/movie/lost-2025
+2026-08-20 01:48:05,704 - INFO - Berhasil scrape: Lost (2025)
+2026-08-20 01:48:07,707 - INFO - Scraping detail film: https://z2.idlixku.com/movie/piranha-3dd-2012
+2026-08-20 01:48:08,255 - INFO - Berhasil scrape: Piranha 3DD (2012)
+2026-08-20 01:48:10,273 - INFO - Scraping detail film: https://z2.idlixku.com/movie/make-me-shudder-3-2015
+2026-08-20 01:48:10,901 - INFO - Berhasil scrape: Make Me Shudder 3 (2015)
+2026-08-20 01:48:12,902 - INFO - Scraping detail film: https://z2.idlixku.com/movie/make-me-shudder-2-shudder-me-mae-nak-2014
+2026-08-20 01:48:13,377 - INFO - Berhasil scrape: Make Me Shudder 2: Shudder Me Mae Nak (2014)
+2026-08-20 01:48:15,379 - INFO - Scraping detail film: https://z2.idlixku.com/movie/make-me-shudder-2013
+2026-08-20 01:48:16,027 - INFO - Berhasil scrape: Make Me Shudder (2013)
+2026-08-20 01:48:18,028 - INFO - Scraping detail film: https://z2.idlixku.com/movie/euphoria-a-look-back-2026
+2026-08-20 01:48:18,518 - INFO - Berhasil scrape: Euphoria: A Look Back (2026)
+2026-08-20 01:48:20,519 - INFO - Scraping detail film: https://z2.idlixku.com/movie/swiss-family-robinson-1960
+2026-08-20 01:48:21,005 - INFO - Berhasil scrape: Swiss Family Robinson (1960)
+2026-08-20 01:48:23,005 - INFO - Scraping detail film: https://z2.idlixku.com/movie/changing-lanes-2002
+2026-08-20 01:48:23,484 - INFO - Berhasil scrape: Changing Lanes (2002)
+2026-08-20 01:48:25,485 - INFO - Scraping detail film: https://z2.idlixku.com/movie/the-lord-of-the-rings-1978
+2026-08-20 01:48:25,936 - INFO - Berhasil scrape: The Lord of the Rings (1978)
+2026-08-20 01:48:27,937 - INFO - Scraping detail film: https://z2.idlixku.com/movie/the-1517-to-paris-2018
+2026-08-20 01:48:28,446 - INFO - Berhasil scrape: The 15:17 to Paris (2018)
+2026-08-20 01:48:30,448 - INFO - Scraping detail film: https://z2.idlixku.com/movie/acod-2013
+2026-08-20 01:48:31,605 - INFO - Berhasil scrape: A.C.O.D. (2013)
+2026-08-20 01:48:33,608 - INFO - Scraping detail film: https://z2.idlixku.com/movie/run-and-gun-2022
+2026-08-20 01:48:34,127 - INFO - Berhasil scrape: Run & Gun (2022)
+2026-08-20 01:48:36,128 - INFO - Scraping detail film: https://z2.idlixku.com/movie/practical-magic-1998
+2026-08-20 01:48:36,665 - INFO - Berhasil scrape: Practical Magic (1998)
+2026-08-20 01:48:38,667 - INFO - Scraping detail film: https://z2.idlixku.com/movie/ip-man-kung-fu-legend-2026
+2026-08-20 01:48:39,179 - INFO - Berhasil scrape: Ip Man: Kung Fu Legend (2026)
+2026-08-20 01:48:41,181 - INFO - Scraping detail film: https://z2.idlixku.com/movie/this-that-and-everything-in-between-2026
+2026-08-20 01:48:41,664 - INFO - Berhasil scrape: This, That, and Everything in Between (2026)
+2026-08-20 01:48:43,665 - INFO - Scraping detail film: https://z2.idlixku.com/movie/ashes-2026
+2026-08-20 01:48:44,167 - INFO - Berhasil scrape: Ashes (2026)
+2026-08-20 01:48:46,169 - INFO - Scraping detail film: https://z2.idlixku.com/movie/nando-between-two-worlds-a-sintonia-film-2026
+2026-08-20 01:48:46,660 - INFO - Berhasil scrape: Nando Between Two Worlds - A Sintonia Film (2026)
+2026-08-20 01:48:48,662 - INFO - Scraping selesai. Total film berhasil di-scrape: 30
+2026-08-20 01:48:48,670 - INFO - Data disimpan ke output\movies.json
+2026-08-20 01:48:48,672 - INFO - Data disimpan ke output\movies.csv
+2026-08-20 01:48:48,672 - INFO - === Aplikasi Movie Scraper Selesai ===
+2026-08-20 01:56:22,483 - INFO - === Aplikasi Movie Scraper Dimulai ===
+2026-08-20 01:56:22,507 - INFO - Berhasil memuat 30 histori URL dari eksekusi sebelumnya.
+2026-08-20 01:56:22,507 - INFO - Memulai proses scraping...
+2026-08-20 01:56:22,507 - INFO - Mengekstrak URL dari halaman: https://z2.idlixku.com/movie
+2026-08-20 01:56:23,518 - INFO - Ditemukan 0 film baru di halaman 1
+2026-08-20 01:56:23,518 - WARNING - Tidak ada URL film ditemukan, menghentikan scraping katalog.
+2026-08-20 01:56:23,520 - WARNING - Tidak ada data yang berhasil diekstrak.
+2026-08-20 01:56:23,520 - INFO - === Aplikasi Movie Scraper Selesai ===
+2026-08-20 02:04:22,046 - INFO - === Aplikasi Movie Scraper Dimulai ===
+2026-08-20 02:04:22,093 - INFO - Berhasil memuat 30 histori URL dari eksekusi sebelumnya.
+2026-08-20 02:04:22,093 - INFO - Memulai proses scraping...
+2026-08-20 02:04:22,093 - INFO - Mengambil URL film dari Sitemap: https://z2.idlixku.com/sitemap/1.xml
+2026-08-20 02:04:23,818 - INFO - Ditemukan 7342 URL film baru di sitemap.
+2026-08-20 02:04:23,819 - INFO - Membatasi scrape hanya ke 100 film dari sitemap.
+2026-08-20 02:04:23,820 - INFO - Mengeksekusi (1/100)...
+2026-08-20 02:04:23,820 - INFO - Scraping detail film: https://z2.idlixku.com/movie/truly-naked-2026
+2026-08-20 02:04:24,448 - INFO - Berhasil scrape: Truly Naked (2026)
+2026-08-20 02:04:26,448 - INFO - Mengeksekusi (2/100)...
+2026-08-20 02:04:26,450 - INFO - Scraping detail film: https://z2.idlixku.com/movie/whisperings-of-the-moon-2025
+2026-08-20 02:04:26,975 - INFO - Berhasil scrape: Whisperings of the Moon (2025)
+2026-08-20 02:04:28,976 - INFO - Mengeksekusi (3/100)...
+2026-08-20 02:04:28,976 - INFO - Scraping detail film: https://z2.idlixku.com/movie/gail-daughtry-and-the-celebrity-sex-pass-2026
+2026-08-20 02:04:30,423 - INFO - Berhasil scrape: Gail Daughtry and the Celebrity Sex Pass (2026)
+2026-08-20 02:04:32,425 - INFO - Mengeksekusi (4/100)...
+2026-08-20 02:04:32,425 - INFO - Scraping detail film: https://z2.idlixku.com/movie/night-nurse-2026
+2026-08-20 02:04:32,989 - INFO - Berhasil scrape: Night Nurse (2026)
+2026-08-20 02:04:34,990 - INFO - Mengeksekusi (5/100)...
+2026-08-20 02:04:34,990 - INFO - Scraping detail film: https://z2.idlixku.com/movie/young-washington-2026
+2026-08-20 02:04:36,425 - INFO - Berhasil scrape: Young Washington (2026)
+2026-08-20 02:04:38,426 - INFO - Mengeksekusi (6/100)...
+2026-08-20 02:04:38,426 - INFO - Scraping detail film: https://z2.idlixku.com/movie/our-hero-balthazar-2026
+2026-08-20 02:04:39,130 - INFO - Berhasil scrape: Our Hero, Balthazar (2026)
+2026-08-20 02:04:41,132 - INFO - Mengeksekusi (7/100)...
+2026-08-20 02:04:41,132 - INFO - Scraping detail film: https://z2.idlixku.com/movie/minions-and-monsters-2026
+2026-08-20 02:04:41,730 - INFO - Berhasil scrape: Minions & Monsters (2026)
+2026-08-20 02:04:43,732 - INFO - Mengeksekusi (8/100)...
+2026-08-20 02:04:43,732 - INFO - Scraping detail film: https://z2.idlixku.com/movie/jackass-3d-2010
+2026-08-20 02:04:44,388 - INFO - Berhasil scrape: Jackass 3D (2010)
+2026-08-20 02:04:46,390 - INFO - Mengeksekusi (9/100)...
+2026-08-20 02:04:46,390 - INFO - Scraping detail film: https://z2.idlixku.com/movie/jackass-number-two-2006
+2026-08-20 02:04:46,937 - INFO - Berhasil scrape: Jackass Number Two (2006)
+2026-08-20 02:04:48,938 - INFO - Mengeksekusi (10/100)...
+2026-08-20 02:04:48,938 - INFO - Scraping detail film: https://z2.idlixku.com/movie/jackass-the-movie-2002
+2026-08-20 02:04:49,482 - INFO - Berhasil scrape: Jackass: The Movie (2002)
+2026-08-20 02:04:51,485 - INFO - Mengeksekusi (11/100)...
+2026-08-20 02:04:51,485 - INFO - Scraping detail film: https://z2.idlixku.com/movie/laddaland-2011
+2026-08-20 02:04:52,020 - INFO - Berhasil scrape: Laddaland (2011)
+2026-08-20 02:04:54,021 - INFO - Mengeksekusi (12/100)...
+2026-08-20 02:04:54,021 - INFO - Scraping detail film: https://z2.idlixku.com/movie/good-boy-2026
+2026-08-20 02:04:54,633 - INFO - Berhasil scrape: Good Boy (2026)
+2026-08-20 02:04:56,635 - INFO - Mengeksekusi (13/100)...
+2026-08-20 02:04:56,635 - INFO - Scraping detail film: https://z2.idlixku.com/movie/the-invite-2026
+2026-08-20 02:04:57,268 - INFO - Berhasil scrape: The Invite (2026)
+2026-08-20 02:04:59,269 - INFO - Mengeksekusi (14/100)...
+2026-08-20 02:04:59,270 - INFO - Scraping detail film: https://z2.idlixku.com/movie/jackass-best-and-last-2026
+2026-08-20 02:05:00,030 - INFO - Berhasil scrape: Jackass: Best and Last (2026)
+2026-08-20 02:05:02,032 - INFO - Mengeksekusi (15/100)...
+2026-08-20 02:05:02,032 - INFO - Scraping detail film: https://z2.idlixku.com/movie/holmes-and-watson-2018
+2026-08-20 02:05:02,614 - INFO - Berhasil scrape: Holmes & Watson (2018)
+2026-08-20 02:05:04,615 - INFO - Mengeksekusi (16/100)...
+2026-08-20 02:05:04,615 - INFO - Scraping detail film: https://z2.idlixku.com/movie/barbie-princess-charm-school-2011
+2026-08-20 02:05:06,071 - INFO - Berhasil scrape: Barbie: Princess Charm School (2011)
+2026-08-20 02:05:08,073 - INFO - Mengeksekusi (17/100)...
+2026-08-20 02:05:08,073 - INFO - Scraping detail film: https://z2.idlixku.com/movie/never-say-never-again-1983
+2026-08-20 02:05:08,596 - INFO - Berhasil scrape: Never Say Never Again (1983)
+2026-08-20 02:05:10,597 - INFO - Mengeksekusi (18/100)...
+2026-08-20 02:05:10,597 - INFO - Scraping detail film: https://z2.idlixku.com/movie/casino-royale-1967
+2026-08-20 02:05:11,105 - INFO - Berhasil scrape: Casino Royale (1967)
+2026-08-20 02:05:13,106 - INFO - Mengeksekusi (19/100)...
+2026-08-20 02:05:13,106 - INFO - Scraping detail film: https://z2.idlixku.com/movie/die-another-day-2002
+2026-08-20 02:05:13,616 - INFO - Berhasil scrape: Die Another Day (2002)
+2026-08-20 02:05:15,617 - INFO - Mengeksekusi (20/100)...
+2026-08-20 02:05:15,617 - INFO - Scraping detail film: https://z2.idlixku.com/movie/the-world-is-not-enough-1999
+2026-08-20 02:05:16,566 - INFO - Berhasil scrape: The World Is Not Enough (1999)
+2026-08-20 02:05:18,568 - INFO - Mengeksekusi (21/100)...
+2026-08-20 02:05:18,568 - INFO - Scraping detail film: https://z2.idlixku.com/movie/tomorrow-never-dies-1997
+2026-08-20 02:05:19,699 - INFO - Berhasil scrape: Tomorrow Never Dies (1997)
+2026-08-20 02:05:21,702 - INFO - Mengeksekusi (22/100)...
+2026-08-20 02:05:21,703 - INFO - Scraping detail film: https://z2.idlixku.com/movie/goldeneye-1995
+2026-08-20 02:05:22,787 - INFO - Berhasil scrape: GoldenEye (1995)
+2026-08-20 02:05:24,788 - INFO - Mengeksekusi (23/100)...
+2026-08-20 02:05:24,788 - INFO - Scraping detail film: https://z2.idlixku.com/movie/licence-to-kill-1989
+2026-08-20 02:05:25,317 - INFO - Berhasil scrape: Licence to Kill (1989)
+2026-08-20 02:05:27,317 - INFO - Mengeksekusi (24/100)...
+2026-08-20 02:05:27,319 - INFO - Scraping detail film: https://z2.idlixku.com/movie/the-living-daylights-1987
+2026-08-20 02:05:27,896 - INFO - Berhasil scrape: The Living Daylights (1987)
+2026-08-20 02:05:29,897 - INFO - Mengeksekusi (25/100)...
+2026-08-20 02:05:29,897 - INFO - Scraping detail film: https://z2.idlixku.com/movie/a-view-to-a-kill-1985
+2026-08-20 02:05:30,489 - INFO - Berhasil scrape: A View to a Kill (1985)
+2026-08-20 02:05:32,490 - INFO - Mengeksekusi (26/100)...
+2026-08-20 02:05:32,490 - INFO - Scraping detail film: https://z2.idlixku.com/movie/octopussy-1983
+2026-08-20 02:05:33,103 - INFO - Berhasil scrape: Octopussy (1983)
+2026-08-20 02:05:35,106 - INFO - Mengeksekusi (27/100)...
+2026-08-20 02:05:35,106 - INFO - Scraping detail film: https://z2.idlixku.com/movie/for-your-eyes-only-1981
+2026-08-20 02:05:36,145 - INFO - Berhasil scrape: For Your Eyes Only (1981)
+2026-08-20 02:05:38,146 - INFO - Mengeksekusi (28/100)...
+2026-08-20 02:05:38,146 - INFO - Scraping detail film: https://z2.idlixku.com/movie/moonraker-1979
+2026-08-20 02:05:38,741 - INFO - Berhasil scrape: Moonraker (1979)
+2026-08-20 02:05:40,742 - INFO - Mengeksekusi (29/100)...
+2026-08-20 02:05:40,742 - INFO - Scraping detail film: https://z2.idlixku.com/movie/the-spy-who-loved-me-1977
+2026-08-20 02:05:41,340 - INFO - Berhasil scrape: The Spy Who Loved Me (1977)
+2026-08-20 02:05:43,341 - INFO - Mengeksekusi (30/100)...
+2026-08-20 02:05:43,341 - INFO - Scraping detail film: https://z2.idlixku.com/movie/the-man-with-the-golden-gun-1974
+2026-08-20 02:05:43,950 - INFO - Berhasil scrape: The Man with the Golden Gun (1974)
+2026-08-20 02:05:45,951 - INFO - Mengeksekusi (31/100)...
+2026-08-20 02:05:45,951 - INFO - Scraping detail film: https://z2.idlixku.com/movie/live-and-let-die-1973
+2026-08-20 02:05:46,534 - INFO - Berhasil scrape: Live and Let Die (1973)
+2026-08-20 02:05:48,535 - INFO - Mengeksekusi (32/100)...
+2026-08-20 02:05:48,535 - INFO - Scraping detail film: https://z2.idlixku.com/movie/diamonds-are-forever-1971
+2026-08-20 02:05:49,157 - INFO - Berhasil scrape: Diamonds Are Forever (1971)
+2026-08-20 02:05:51,158 - INFO - Mengeksekusi (33/100)...
+2026-08-20 02:05:51,159 - INFO - Scraping detail film: https://z2.idlixku.com/movie/on-her-majestys-secret-service-1969
+2026-08-20 02:05:52,401 - INFO - Berhasil scrape: On Her Majesty's Secret Service (1969)
+2026-08-20 02:05:54,402 - INFO - Mengeksekusi (34/100)...
+2026-08-20 02:05:54,402 - INFO - Scraping detail film: https://z2.idlixku.com/movie/you-only-live-twice-1967
+2026-08-20 02:05:55,095 - INFO - Berhasil scrape: You Only Live Twice (1967)
+2026-08-20 02:05:57,096 - INFO - Mengeksekusi (35/100)...
+2026-08-20 02:05:57,096 - INFO - Scraping detail film: https://z2.idlixku.com/movie/thunderball-1965
+2026-08-20 02:05:58,143 - INFO - Berhasil scrape: Thunderball (1965)
+2026-08-20 02:06:00,145 - INFO - Mengeksekusi (36/100)...
+2026-08-20 02:06:00,145 - INFO - Scraping detail film: https://z2.idlixku.com/movie/goldfinger-1964
+2026-08-20 02:06:00,750 - INFO - Berhasil scrape: Goldfinger (1964)
+2026-08-20 02:06:02,751 - INFO - Mengeksekusi (37/100)...
+2026-08-20 02:06:02,751 - INFO - Scraping detail film: https://z2.idlixku.com/movie/from-russia-with-love-1963
+2026-08-20 02:06:03,650 - INFO - Berhasil scrape: From Russia with Love (1963)
+2026-08-20 02:06:05,652 - INFO - Mengeksekusi (38/100)...
+2026-08-20 02:06:05,652 - INFO - Scraping detail film: https://z2.idlixku.com/movie/dr-no-1962
+2026-08-20 02:06:06,196 - INFO - Berhasil scrape: Dr. No (1962)
+2026-08-20 02:06:08,198 - INFO - Mengeksekusi (39/100)...
+2026-08-20 02:06:08,198 - INFO - Scraping detail film: https://z2.idlixku.com/movie/bleach-the-movie-hell-verse-2010
+2026-08-20 02:06:09,972 - INFO - Berhasil scrape: Bleach the Movie: Hell Verse (2010)
+2026-08-20 02:06:11,974 - INFO - Mengeksekusi (40/100)...
+2026-08-20 02:06:11,974 - INFO - Scraping detail film: https://z2.idlixku.com/movie/tamako-love-story-2014
+2026-08-20 02:06:12,611 - INFO - Berhasil scrape: Tamako Love Story (2014)
+2026-08-20 02:06:14,614 - INFO - Mengeksekusi (41/100)...
+2026-08-20 02:06:14,614 - INFO - Scraping detail film: https://z2.idlixku.com/movie/spider-man-brand-new-day-2026
+2026-08-20 02:06:15,234 - INFO - Berhasil scrape: Spider-Man: Brand New Day (2026)
+2026-08-20 02:06:17,236 - INFO - Mengeksekusi (42/100)...
+2026-08-20 02:06:17,236 - INFO - Scraping detail film: https://z2.idlixku.com/movie/the-odyssey-2026
+2026-08-20 02:06:20,038 - INFO - Berhasil scrape: The Odyssey (2026)
+2026-08-20 02:06:22,039 - INFO - Mengeksekusi (43/100)...
+2026-08-20 02:06:22,039 - INFO - Scraping detail film: https://z2.idlixku.com/movie/the-ribbon-hero-2026
+2026-08-20 02:06:22,664 - INFO - Berhasil scrape: THE RIBBON HERO (2026)
+2026-08-20 02:06:24,665 - INFO - Mengeksekusi (44/100)...
+2026-08-20 02:06:24,665 - INFO - Scraping detail film: https://z2.idlixku.com/movie/the-last-house-2026
+2026-08-20 02:06:25,280 - INFO - Berhasil scrape: The Last House (2026)
+2026-08-20 02:06:27,287 - INFO - Mengeksekusi (45/100)...
+2026-08-20 02:06:27,287 - INFO - Scraping detail film: https://z2.idlixku.com/movie/beast-race-2026
+2026-08-20 02:06:27,866 - INFO - Berhasil scrape: Beast Race (2026)
+2026-08-20 02:06:29,867 - INFO - Mengeksekusi (46/100)...
+2026-08-20 02:06:29,867 - INFO - Scraping detail film: https://z2.idlixku.com/movie/dragon-wars-d-war-2007
+2026-08-20 02:06:30,460 - INFO - Berhasil scrape: Dragon Wars: D-War (2007)
+2026-08-20 02:06:32,462 - INFO - Mengeksekusi (47/100)...
+2026-08-20 02:06:32,466 - INFO - Scraping detail film: https://z2.idlixku.com/movie/mor-lam-rhythm-2026
+2026-08-20 02:06:33,105 - INFO - Berhasil scrape: Mor Lam Rhythm (2026)
+2026-08-20 02:06:35,106 - INFO - Mengeksekusi (48/100)...
+2026-08-20 02:06:35,106 - INFO - Scraping detail film: https://z2.idlixku.com/movie/manilas-finest-2025
+2026-08-20 02:06:35,639 - INFO - Berhasil scrape: Manila's Finest (2025)
+2026-08-20 02:06:37,640 - INFO - Mengeksekusi (49/100)...
+2026-08-20 02:06:37,640 - INFO - Scraping detail film: https://z2.idlixku.com/movie/doctor-x-the-movie-final-2024
+2026-08-20 02:06:38,223 - INFO - Berhasil scrape: Doctor X: The Movie Final (2024)
+2026-08-20 02:06:40,228 - INFO - Mengeksekusi (50/100)...
+2026-08-20 02:06:40,228 - INFO - Scraping detail film: https://z2.idlixku.com/movie/long-distance-2024
+2026-08-20 02:06:40,775 - INFO - Berhasil scrape: Long Distance (2024)
+2026-08-20 02:06:42,776 - INFO - Mengeksekusi (51/100)...
+2026-08-20 02:06:42,776 - INFO - Scraping detail film: https://z2.idlixku.com/movie/la-chimera-2023
+2026-08-20 02:06:43,308 - INFO - Berhasil scrape: La Chimera (2023)
+2026-08-20 02:06:45,310 - INFO - Mengeksekusi (52/100)...
+2026-08-20 02:06:45,310 - INFO - Scraping detail film: https://z2.idlixku.com/movie/lockbox-2026
+2026-08-20 02:06:45,865 - INFO - Berhasil scrape: Lockbox (2026)
+2026-08-20 02:06:47,866 - INFO - Mengeksekusi (53/100)...
+2026-08-20 02:06:47,866 - INFO - Scraping detail film: https://z2.idlixku.com/movie/the-isolate-thief-2026
+2026-08-20 02:06:48,362 - INFO - Berhasil scrape: The Isolate Thief (2026)
+2026-08-20 02:06:50,363 - INFO - Mengeksekusi (54/100)...
+2026-08-20 02:06:50,364 - INFO - Scraping detail film: https://z2.idlixku.com/movie/evil-dead-burn-2026
+2026-08-20 02:06:50,907 - INFO - Berhasil scrape: Evil Dead Burn (2026)
+2026-08-20 02:06:52,908 - INFO - Mengeksekusi (55/100)...
+2026-08-20 02:06:52,908 - INFO - Scraping detail film: https://z2.idlixku.com/movie/lucky-strike-2026
+2026-08-20 02:06:53,892 - INFO - Berhasil scrape: Lucky Strike (2026)
+2026-08-20 02:06:55,892 - INFO - Mengeksekusi (56/100)...
+2026-08-20 02:06:55,892 - INFO - Scraping detail film: https://z2.idlixku.com/movie/another-world-2025
+2026-08-20 02:06:56,474 - INFO - Berhasil scrape: Another World (2025)
+2026-08-20 02:06:58,476 - INFO - Mengeksekusi (57/100)...
+2026-08-20 02:06:58,477 - INFO - Scraping detail film: https://z2.idlixku.com/movie/unansweredbutterfly-2026
+2026-08-20 02:06:58,984 - INFO - Berhasil scrape: Unanswered//butterfly (2026)
+2026-08-20 02:07:00,989 - INFO - Mengeksekusi (58/100)...
+2026-08-20 02:07:00,989 - INFO - Scraping detail film: https://z2.idlixku.com/movie/capps-crossing-wrong-side-of-dead-2026
+2026-08-20 02:07:02,874 - INFO - Berhasil scrape: Capps Crossing: Wrong Side of Dead (2026)
+2026-08-20 02:07:04,875 - INFO - Mengeksekusi (59/100)...
+2026-08-20 02:07:04,875 - INFO - Scraping detail film: https://z2.idlixku.com/movie/15-coming-of-age-2017
+2026-08-20 02:07:05,388 - INFO - Berhasil scrape: 15+ Coming of Age (2017)
+2026-08-20 02:07:07,390 - INFO - Mengeksekusi (60/100)...
+2026-08-20 02:07:07,390 - INFO - Scraping detail film: https://z2.idlixku.com/movie/hope-gap-2019
+2026-08-20 02:07:07,911 - INFO - Berhasil scrape: Hope Gap (2019)
+2026-08-20 02:07:09,915 - INFO - Mengeksekusi (61/100)...
+2026-08-20 02:07:09,916 - INFO - Scraping detail film: https://z2.idlixku.com/movie/soulm8te-2026
+2026-08-20 02:07:10,558 - INFO - Berhasil scrape: Soulm8te (2026)
+2026-08-20 02:07:12,560 - INFO - Mengeksekusi (62/100)...
+2026-08-20 02:07:12,560 - INFO - Scraping detail film: https://z2.idlixku.com/movie/nightborn-2026
+2026-08-20 02:07:13,112 - INFO - Berhasil scrape: Nightborn (2026)
+2026-08-20 02:07:15,115 - INFO - Mengeksekusi (63/100)...
+2026-08-20 02:07:15,115 - INFO - Scraping detail film: https://z2.idlixku.com/movie/maddies-secret-2026
+2026-08-20 02:07:15,684 - INFO - Berhasil scrape: Maddie's Secret (2026)
+2026-08-20 02:07:17,685 - INFO - Mengeksekusi (64/100)...
+2026-08-20 02:07:17,685 - INFO - Scraping detail film: https://z2.idlixku.com/movie/mikael-pemburu-dua-alam-2026
+2026-08-20 02:07:18,275 - INFO - Berhasil scrape: Mikael: Pemburu Dua Alam (2026)
+2026-08-20 02:07:20,276 - INFO - Mengeksekusi (65/100)...
+2026-08-20 02:07:20,277 - INFO - Scraping detail film: https://z2.idlixku.com/movie/wild-sing-2026
+2026-08-20 02:07:20,796 - INFO - Berhasil scrape: Wild Sing (2026)
+2026-08-20 02:07:22,797 - INFO - Mengeksekusi (66/100)...
+2026-08-20 02:07:22,797 - INFO - Scraping detail film: https://z2.idlixku.com/movie/shake-rattle-and-roll-evil-origins-2026
+2026-08-20 02:07:23,324 - INFO - Berhasil scrape: Shake, Rattle & Roll: Evil Origins (2026)
+2026-08-20 02:07:25,325 - INFO - Mengeksekusi (67/100)...
+2026-08-20 02:07:25,325 - INFO - Scraping detail film: https://z2.idlixku.com/movie/the-neighbors-2012
+2026-08-20 02:07:25,858 - INFO - Berhasil scrape: The Neighbors (2012)
+2026-08-20 02:07:27,860 - INFO - Mengeksekusi (68/100)...
+2026-08-20 02:07:27,860 - INFO - Scraping detail film: https://z2.idlixku.com/movie/jenny-juno-2005
+2026-08-20 02:07:28,566 - INFO - Berhasil scrape: Jenny, Juno (2005)
+2026-08-20 02:07:30,568 - INFO - Mengeksekusi (69/100)...
+2026-08-20 02:07:30,568 - INFO - Scraping detail film: https://z2.idlixku.com/movie/malaikat-malam-2026
+2026-08-20 02:07:31,195 - INFO - Berhasil scrape: Malaikat Malam (2026)
+2026-08-20 02:07:33,196 - INFO - Mengeksekusi (70/100)...
+2026-08-20 02:07:33,196 - INFO - Scraping detail film: https://z2.idlixku.com/movie/gayong-2-2026
+2026-08-20 02:07:35,031 - INFO - Berhasil scrape: Gayong 2 (2026)
+2026-08-20 02:07:37,035 - INFO - Mengeksekusi (71/100)...
+2026-08-20 02:07:37,035 - INFO - Scraping detail film: https://z2.idlixku.com/movie/the-devils-mouth-2026
+2026-08-20 02:07:37,727 - INFO - Berhasil scrape: The Devil's Mouth (2026)
+2026-08-20 02:07:39,728 - INFO - Mengeksekusi (72/100)...
+2026-08-20 02:07:39,729 - INFO - Scraping detail film: https://z2.idlixku.com/movie/fireflies-at-el-mozote-2025
+2026-08-20 02:07:40,835 - INFO - Berhasil scrape: Fireflies at El Mozote (2025)
+2026-08-20 02:07:42,836 - INFO - Mengeksekusi (73/100)...
+2026-08-20 02:07:42,836 - INFO - Scraping detail film: https://z2.idlixku.com/movie/leviticus-2026
+2026-08-20 02:07:43,351 - INFO - Berhasil scrape: Leviticus (2026)
+2026-08-20 02:07:45,353 - INFO - Mengeksekusi (74/100)...
+2026-08-20 02:07:45,354 - INFO - Scraping detail film: https://z2.idlixku.com/movie/second-sister-2025
+2026-08-20 02:07:45,947 - INFO - Berhasil scrape: Second Sister (2025)
+2026-08-20 02:07:47,947 - INFO - Mengeksekusi (75/100)...
+2026-08-20 02:07:47,947 - INFO - Scraping detail film: https://z2.idlixku.com/movie/pay-the-ghost-2015
+2026-08-20 02:07:48,638 - INFO - Berhasil scrape: Pay the Ghost (2015)
+2026-08-20 02:07:50,640 - INFO - Mengeksekusi (76/100)...
+2026-08-20 02:07:50,640 - INFO - Scraping detail film: https://z2.idlixku.com/movie/supergirl-2026
+2026-08-20 02:07:51,309 - INFO - Berhasil scrape: Supergirl (2026)
+2026-08-20 02:07:53,310 - INFO - Mengeksekusi (77/100)...
+2026-08-20 02:07:53,310 - INFO - Scraping detail film: https://z2.idlixku.com/movie/unidentified-2026
+2026-08-20 02:07:53,914 - INFO - Berhasil scrape: Unidentified (2026)
+2026-08-20 02:07:55,915 - INFO - Mengeksekusi (78/100)...
+2026-08-20 02:07:55,916 - INFO - Scraping detail film: https://z2.idlixku.com/movie/assassination-classroom-the-movie-our-time-2026
+2026-08-20 02:07:56,433 - INFO - Berhasil scrape: Assassination Classroom the Movie: Our Time (2026)
+2026-08-20 02:07:58,436 - INFO - Mengeksekusi (79/100)...
+2026-08-20 02:07:58,436 - INFO - Scraping detail film: https://z2.idlixku.com/movie/sixty-million-dollar-man-1995
+2026-08-20 02:08:00,987 - INFO - Berhasil scrape: Sixty Million Dollar Man (1995)
+2026-08-20 02:08:02,988 - INFO - Mengeksekusi (80/100)...
+2026-08-20 02:08:02,988 - INFO - Scraping detail film: https://z2.idlixku.com/movie/the-unlikely-pilgrimage-of-harold-fry-2023
+2026-08-20 02:08:03,606 - INFO - Berhasil scrape: The Unlikely Pilgrimage of Harold Fry (2023)
+2026-08-20 02:08:05,607 - INFO - Mengeksekusi (81/100)...
+2026-08-20 02:08:05,607 - INFO - Scraping detail film: https://z2.idlixku.com/movie/adopt-a-highway-2019
+2026-08-20 02:08:06,888 - INFO - Berhasil scrape: Adopt a Highway (2019)
+2026-08-20 02:08:08,890 - INFO - Mengeksekusi (82/100)...
+2026-08-20 02:08:08,890 - INFO - Scraping detail film: https://z2.idlixku.com/movie/gto-revival-2024
+2026-08-20 02:08:09,423 - INFO - Berhasil scrape: GTO Revival (2024)
+2026-08-20 02:08:11,424 - INFO - Mengeksekusi (83/100)...
+2026-08-20 02:08:11,424 - INFO - Scraping detail film: https://z2.idlixku.com/movie/gto-the-movie-1999
+2026-08-20 02:08:15,108 - INFO - Berhasil scrape: GTO: The Movie (1999)
+2026-08-20 02:08:17,108 - INFO - Mengeksekusi (84/100)...
+2026-08-20 02:08:17,108 - INFO - Scraping detail film: https://z2.idlixku.com/movie/newborn-2026
+2026-08-20 02:08:17,630 - INFO - Berhasil scrape: Newborn (2026)
+2026-08-20 02:08:19,631 - INFO - Mengeksekusi (85/100)...
+2026-08-20 02:08:19,631 - INFO - Scraping detail film: https://z2.idlixku.com/movie/72-hours-2026
+2026-08-20 02:08:20,224 - INFO - Berhasil scrape: 72 HOURS (2026)
+2026-08-20 02:08:22,225 - INFO - Mengeksekusi (86/100)...
+2026-08-20 02:08:22,225 - INFO - Scraping detail film: https://z2.idlixku.com/movie/the-truthers-2026
+2026-08-20 02:08:22,751 - INFO - Berhasil scrape: The Truthers (2026)
+2026-08-20 02:08:24,753 - INFO - Mengeksekusi (87/100)...
+2026-08-20 02:08:24,753 - INFO - Scraping detail film: https://z2.idlixku.com/movie/the-dink-2026
+2026-08-20 02:08:26,741 - INFO - Berhasil scrape: The Dink (2026)
+2026-08-20 02:08:28,744 - INFO - Mengeksekusi (88/100)...
+2026-08-20 02:08:28,745 - INFO - Scraping detail film: https://z2.idlixku.com/movie/colony-2026
+2026-08-20 02:08:29,291 - INFO - Berhasil scrape: Colony (2026)
+2026-08-20 02:08:31,293 - INFO - Mengeksekusi (89/100)...
+2026-08-20 02:08:31,293 - INFO - Scraping detail film: https://z2.idlixku.com/movie/bleach-thousand-year-blood-war-the-calamity-2026
+2026-08-20 02:08:31,921 - INFO - Berhasil scrape: Bleach: Thousand-Year Blood War - The Calamity (2026)
+2026-08-20 02:08:33,921 - INFO - Mengeksekusi (90/100)...
+2026-08-20 02:08:33,921 - INFO - Scraping detail film: https://z2.idlixku.com/movie/the-debt-collector-2026
+2026-08-20 02:08:34,454 - INFO - Berhasil scrape: The Debt Collector (2026)
+2026-08-20 02:08:36,456 - INFO - Mengeksekusi (91/100)...
+2026-08-20 02:08:36,456 - INFO - Scraping detail film: https://z2.idlixku.com/movie/love-in-slow-motion-2026
+2026-08-20 02:08:38,183 - INFO - Berhasil scrape: Love in Slow Motion (2026)
+2026-08-20 02:08:40,184 - INFO - Mengeksekusi (92/100)...
+2026-08-20 02:08:40,184 - INFO - Scraping detail film: https://z2.idlixku.com/movie/unmarry-2025
+2026-08-20 02:08:40,710 - INFO - Berhasil scrape: UnMarry (2025)
+2026-08-20 02:08:42,711 - INFO - Mengeksekusi (93/100)...
+2026-08-20 02:08:42,711 - INFO - Scraping detail film: https://z2.idlixku.com/movie/elize-shadows-of-a-woman-2026
+2026-08-20 02:08:43,513 - INFO - Berhasil scrape: Elize: Shadows of a Woman (2026)
+2026-08-20 02:08:45,514 - INFO - Mengeksekusi (94/100)...
+2026-08-20 02:08:45,514 - INFO - Scraping detail film: https://z2.idlixku.com/movie/masters-of-the-universe-2026
+2026-08-20 02:08:46,134 - INFO - Berhasil scrape: Masters of the Universe (2026)
+2026-08-20 02:08:48,135 - INFO - Mengeksekusi (95/100)...
+2026-08-20 02:08:48,135 - INFO - Scraping detail film: https://z2.idlixku.com/movie/masters-of-the-universe-1987
+2026-08-20 02:08:49,327 - INFO - Berhasil scrape: Masters of the Universe (1987)
+2026-08-20 02:08:51,329 - INFO - Mengeksekusi (96/100)...
+2026-08-20 02:08:51,329 - INFO - Scraping detail film: https://z2.idlixku.com/movie/the-death-of-robin-hood-2026
+2026-08-20 02:08:51,880 - INFO - Berhasil scrape: The Death of Robin Hood (2026)
+2026-08-20 02:08:53,882 - INFO - Mengeksekusi (97/100)...
+2026-08-20 02:08:53,883 - INFO - Scraping detail film: https://z2.idlixku.com/movie/feng-shui-2018
+2026-08-20 02:08:54,970 - INFO - Berhasil scrape: Feng Shui (2018)
+2026-08-20 02:08:56,972 - INFO - Mengeksekusi (98/100)...
+2026-08-20 02:08:56,972 - INFO - Scraping detail film: https://z2.idlixku.com/movie/girls-like-girls-2026
+2026-08-20 02:08:57,556 - INFO - Berhasil scrape: Girls Like Girls (2026)
+2026-08-20 02:08:59,557 - INFO - Mengeksekusi (99/100)...
+2026-08-20 02:08:59,557 - INFO - Scraping detail film: https://z2.idlixku.com/movie/disclosure-day-2026
+2026-08-20 02:09:00,175 - INFO - Berhasil scrape: Disclosure Day (2026)
+2026-08-20 02:09:02,176 - INFO - Mengeksekusi (100/100)...
+2026-08-20 02:09:02,176 - INFO - Scraping detail film: https://z2.idlixku.com/movie/the-mandalorian-and-grogu-2026
+2026-08-20 02:09:02,687 - INFO - Berhasil scrape: The Mandalorian and Grogu (2026)
+2026-08-20 02:09:04,688 - INFO - Scraping selesai. Total film berhasil di-scrape: 100
+2026-08-20 02:09:04,692 - INFO - Data disimpan ke output\movies.json
+2026-08-20 02:09:04,700 - INFO - Data disimpan ke output\movies.csv
+2026-08-20 02:09:04,700 - INFO - === Aplikasi Movie Scraper Selesai ===
+2026-08-20 02:18:03,997 - INFO - === Aplikasi Movie Scraper Dimulai ===
+2026-08-20 02:18:04,025 - INFO - Berhasil memuat 130 histori URL dari eksekusi sebelumnya.
+2026-08-20 02:18:04,025 - INFO - Memulai proses scraping...
+2026-08-20 02:18:04,025 - INFO - Mengambil URL film dari Sitemap: https://z2.idlixku.com/sitemap/1.xml
+2026-08-20 02:18:06,490 - INFO - Ditemukan 7242 URL film baru di sitemap.
+2026-08-20 02:18:06,491 - INFO - Membatasi scrape hanya ke 100 film dari sitemap.
+2026-08-20 02:18:06,491 - INFO - Mengeksekusi (1/100)...
+2026-08-20 02:18:06,491 - INFO - Scraping detail film: https://z2.idlixku.com/movie/scary-movie-2026
+2026-08-20 02:18:07,020 - INFO - Berhasil scrape: Scary Movie (2026)
+2026-08-20 02:18:09,021 - INFO - Mengeksekusi (2/100)...
+2026-08-20 02:18:09,021 - INFO - Scraping detail film: https://z2.idlixku.com/movie/under-the-shadow-2016
+2026-08-20 02:18:10,068 - INFO - Berhasil scrape: Under the Shadow (2016)
+2026-08-20 02:18:12,069 - INFO - Mengeksekusi (3/100)...
+2026-08-20 02:18:12,069 - INFO - Scraping detail film: https://z2.idlixku.com/movie/jinsei-2025
+2026-08-20 02:18:12,598 - INFO - Berhasil scrape: Jinsei (2025)
+2026-08-20 02:18:14,599 - INFO - Mengeksekusi (4/100)...
+2026-08-20 02:18:14,599 - INFO - Scraping detail film: https://z2.idlixku.com/movie/the-undertaker-2023
+2026-08-20 02:18:15,095 - INFO - Berhasil scrape: The Undertaker (2023)
+2026-08-20 02:18:17,097 - INFO - Mengeksekusi (5/100)...
+2026-08-20 02:18:17,097 - INFO - Scraping detail film: https://z2.idlixku.com/movie/dinner-for-schmucks-2010
+2026-08-20 02:18:18,763 - INFO - Berhasil scrape: Dinner for Schmucks (2010)
+2026-08-20 02:18:20,763 - INFO - Mengeksekusi (6/100)...
+2026-08-20 02:18:20,763 - INFO - Scraping detail film: https://z2.idlixku.com/movie/the-undertaker-2-afterlife-2026
+2026-08-20 02:18:23,360 - INFO - Berhasil scrape: The Undertaker 2: Afterlife (2026)
+2026-08-20 02:18:25,361 - INFO - Mengeksekusi (7/100)...
+2026-08-20 02:18:25,362 - INFO - Scraping detail film: https://z2.idlixku.com/movie/heartstopper-forever-2026
+2026-08-20 02:18:25,952 - INFO - Berhasil scrape: Heartstopper Forever (2026)
+2026-08-20 02:18:27,953 - INFO - Mengeksekusi (8/100)...
+2026-08-20 02:18:27,953 - INFO - Scraping detail film: https://z2.idlixku.com/movie/23-000-lives-2026
+2026-08-20 02:18:28,751 - INFO - Berhasil scrape: 23 000 Lives (2026)
+2026-08-20 02:18:30,751 - INFO - Mengeksekusi (9/100)...
+2026-08-20 02:18:30,752 - INFO - Scraping detail film: https://z2.idlixku.com/movie/desire-2026
+2026-08-20 02:18:31,262 - INFO - Berhasil scrape: Desire (2026)
+2026-08-20 02:18:33,264 - INFO - Mengeksekusi (10/100)...
+2026-08-20 02:18:33,265 - INFO - Scraping detail film: https://z2.idlixku.com/movie/descendants-wicked-wonderland-2026
+2026-08-20 02:18:33,825 - INFO - Berhasil scrape: Descendants: Wicked Wonderland (2026)
+2026-08-20 02:18:35,827 - INFO - Mengeksekusi (11/100)...
+2026-08-20 02:18:35,827 - INFO - Scraping detail film: https://z2.idlixku.com/movie/toy-story-5-2026
+2026-08-20 02:18:36,723 - INFO - Berhasil scrape: Toy Story 5 (2026)
+2026-08-20 02:18:38,725 - INFO - Mengeksekusi (12/100)...
+2026-08-20 02:18:38,725 - INFO - Scraping detail film: https://z2.idlixku.com/movie/the-odyssey-the-making-of-an-epic-2026
+2026-08-20 02:18:39,298 - INFO - Berhasil scrape: The Odyssey: The Making of an Epic (2026)
+2026-08-20 02:18:41,299 - INFO - Mengeksekusi (13/100)...
+2026-08-20 02:18:41,299 - INFO - Scraping detail film: https://z2.idlixku.com/movie/ghost-board-2026
+2026-08-20 02:18:42,373 - INFO - Berhasil scrape: Ghost Board (2026)
+2026-08-20 02:18:44,374 - INFO - Mengeksekusi (14/100)...
+2026-08-20 02:18:44,374 - INFO - Scraping detail film: https://z2.idlixku.com/movie/wonderful-nightmare-2026
+2026-08-20 02:18:45,175 - INFO - Berhasil scrape: Wonderful Nightmare (2026)
+2026-08-20 02:18:47,176 - INFO - Mengeksekusi (15/100)...
+2026-08-20 02:18:47,177 - INFO - Scraping detail film: https://z2.idlixku.com/movie/love-you-so-bad-2025
+2026-08-20 02:18:48,379 - INFO - Berhasil scrape: Love You So Bad (2025)
+2026-08-20 02:18:50,381 - INFO - Mengeksekusi (16/100)...
+2026-08-20 02:18:50,381 - INFO - Scraping detail film: https://z2.idlixku.com/movie/stop-that-train-2026
+2026-08-20 02:18:50,985 - INFO - Berhasil scrape: Stop! That! Train! (2026)
+2026-08-20 02:18:52,987 - INFO - Mengeksekusi (17/100)...
+2026-08-20 02:18:52,987 - INFO - Scraping detail film: https://z2.idlixku.com/movie/shiboyugi-playing-death-games-to-put-food-on-the-table-44-cloudy-beach-2026
+2026-08-20 02:18:53,541 - INFO - Berhasil scrape: SHIBOYUGI: Playing Death Games to Put Food on the Table - 44: CLOUDY BEACH (2026)
+2026-08-20 02:18:55,543 - INFO - Mengeksekusi (18/100)...
+2026-08-20 02:18:55,543 - INFO - Scraping detail film: https://z2.idlixku.com/movie/camp-2026
+2026-08-20 02:18:56,191 - INFO - Berhasil scrape: CAMP (2026)
+2026-08-20 02:18:58,192 - INFO - Mengeksekusi (19/100)...
+2026-08-20 02:18:58,192 - INFO - Scraping detail film: https://z2.idlixku.com/movie/sunset-strip-killers-2026
+2026-08-20 02:18:59,242 - INFO - Berhasil scrape: Sunset Strip Killers (2026)
+2026-08-20 02:19:01,243 - INFO - Mengeksekusi (20/100)...
+2026-08-20 02:19:01,243 - INFO - Scraping detail film: https://z2.idlixku.com/movie/the-breadwinner-2026
+2026-08-20 02:19:03,211 - INFO - Berhasil scrape: The Breadwinner (2026)
+2026-08-20 02:19:05,213 - INFO - Mengeksekusi (21/100)...
+2026-08-20 02:19:05,213 - INFO - Scraping detail film: https://z2.idlixku.com/movie/backrooms-2026
+2026-08-20 02:19:05,759 - INFO - Berhasil scrape: Backrooms (2026)
+2026-08-20 02:19:07,760 - INFO - Mengeksekusi (22/100)...
+2026-08-20 02:19:07,760 - INFO - Scraping detail film: https://z2.idlixku.com/movie/golden-kamuy-the-abashiri-prison-raid-2026
+2026-08-20 02:19:08,488 - INFO - Berhasil scrape: Golden Kamuy -The Abashiri Prison Raid- (2026)
+2026-08-20 02:19:10,490 - INFO - Mengeksekusi (23/100)...
+2026-08-20 02:19:10,490 - INFO - Scraping detail film: https://z2.idlixku.com/movie/rekonek-2025
+2026-08-20 02:19:12,331 - INFO - Berhasil scrape: Rekonek (2025)
+2026-08-20 02:19:14,332 - INFO - Mengeksekusi (24/100)...
+2026-08-20 02:19:14,332 - INFO - Scraping detail film: https://z2.idlixku.com/movie/protector-2026
+2026-08-20 02:19:14,998 - INFO - Berhasil scrape: Protector (2026)
+2026-08-20 02:19:17,001 - INFO - Mengeksekusi (25/100)...
+2026-08-20 02:19:17,001 - INFO - Scraping detail film: https://z2.idlixku.com/movie/the-outer-threat-2026
+2026-08-20 02:19:17,896 - INFO - Berhasil scrape: The Outer Threat (2026)
+2026-08-20 02:19:19,897 - INFO - Mengeksekusi (26/100)...
+2026-08-20 02:19:19,897 - INFO - Scraping detail film: https://z2.idlixku.com/movie/ikka-2026
+2026-08-20 02:19:20,736 - INFO - Berhasil scrape: Ikka (2026)
+2026-08-20 02:19:22,737 - INFO - Mengeksekusi (27/100)...
+2026-08-20 02:19:22,738 - INFO - Scraping detail film: https://z2.idlixku.com/movie/one-piece-heroines-2026
+2026-08-20 02:19:23,329 - INFO - Berhasil scrape: ONE PIECE HEROINES (2026)
+2026-08-20 02:19:25,330 - INFO - Mengeksekusi (28/100)...
+2026-08-20 02:19:25,330 - INFO - Scraping detail film: https://z2.idlixku.com/movie/simpsley-2026
+2026-08-20 02:19:27,098 - INFO - Berhasil scrape: Simpsley (2026)
+2026-08-20 02:19:29,099 - INFO - Mengeksekusi (29/100)...
+2026-08-20 02:19:29,099 - INFO - Scraping detail film: https://z2.idlixku.com/movie/boulevard-2026
+2026-08-20 02:19:29,698 - INFO - Berhasil scrape: Boulevard (2026)
+2026-08-20 02:19:31,699 - INFO - Mengeksekusi (30/100)...
+2026-08-20 02:19:31,699 - INFO - Scraping detail film: https://z2.idlixku.com/movie/nothing-to-lose-2026
+2026-08-20 02:19:33,220 - INFO - Berhasil scrape: Nothing to Lose (2026)
+2026-08-20 02:19:35,222 - INFO - Mengeksekusi (31/100)...
+2026-08-20 02:19:35,222 - INFO - Scraping detail film: https://z2.idlixku.com/movie/the-world-of-love-2025
+2026-08-20 02:19:35,813 - INFO - Berhasil scrape: The World of Love (2025)
+2026-08-20 02:19:37,813 - INFO - Mengeksekusi (32/100)...
+2026-08-20 02:19:37,814 - INFO - Scraping detail film: https://z2.idlixku.com/movie/the-son-2022
+2026-08-20 02:19:38,435 - INFO - Berhasil scrape: The Son (2022)
+2026-08-20 02:19:40,437 - INFO - Mengeksekusi (33/100)...
+2026-08-20 02:19:40,437 - INFO - Scraping detail film: https://z2.idlixku.com/movie/deleter-2022
+2026-08-20 02:19:41,204 - INFO - Berhasil scrape: Deleter (2022)
+2026-08-20 02:19:43,205 - INFO - Mengeksekusi (34/100)...
+2026-08-20 02:19:43,205 - INFO - Scraping detail film: https://z2.idlixku.com/movie/the-spy-who-dumped-me-2018
+2026-08-20 02:19:43,739 - INFO - Berhasil scrape: The Spy Who Dumped Me (2018)
+2026-08-20 02:19:45,740 - INFO - Mengeksekusi (35/100)...
+2026-08-20 02:19:45,740 - INFO - Scraping detail film: https://z2.idlixku.com/movie/grave-encounters-2-2012
+2026-08-20 02:19:46,338 - INFO - Berhasil scrape: Grave Encounters 2 (2012)
+2026-08-20 02:19:48,339 - INFO - Mengeksekusi (36/100)...
+2026-08-20 02:19:48,339 - INFO - Scraping detail film: https://z2.idlixku.com/movie/grave-encounters-2011
+2026-08-20 02:19:49,393 - INFO - Berhasil scrape: Grave Encounters (2011)
+2026-08-20 02:19:51,394 - INFO - Mengeksekusi (37/100)...
+2026-08-20 02:19:51,394 - INFO - Scraping detail film: https://z2.idlixku.com/movie/reign-over-me-2007
+2026-08-20 02:19:52,670 - INFO - Berhasil scrape: Reign Over Me (2007)
+2026-08-20 02:19:54,671 - INFO - Mengeksekusi (38/100)...
+2026-08-20 02:19:54,671 - INFO - Scraping detail film: https://z2.idlixku.com/movie/the-furious-2026
+2026-08-20 02:19:55,236 - INFO - Berhasil scrape: The Furious (2026)
+2026-08-20 02:19:57,237 - INFO - Mengeksekusi (39/100)...
+2026-08-20 02:19:57,237 - INFO - Scraping detail film: https://z2.idlixku.com/movie/black-box-flight-298-2026
+2026-08-20 02:19:58,517 - INFO - Berhasil scrape: Black Box (Flight 298) (2026)
+2026-08-20 02:20:00,518 - INFO - Mengeksekusi (40/100)...
+2026-08-20 02:20:00,518 - INFO - Scraping detail film: https://z2.idlixku.com/movie/pitfall-2025
+2026-08-20 02:20:01,258 - INFO - Berhasil scrape: Pitfall (2025)
+2026-08-20 02:20:03,259 - INFO - Mengeksekusi (41/100)...
+2026-08-20 02:20:03,259 - INFO - Scraping detail film: https://z2.idlixku.com/movie/blue-film-2026
+2026-08-20 02:20:03,895 - INFO - Berhasil scrape: Blue Film (2026)
+2026-08-20 02:20:05,896 - INFO - Mengeksekusi (42/100)...
+2026-08-20 02:20:05,896 - INFO - Scraping detail film: https://z2.idlixku.com/movie/heidi-rescue-of-the-lynx-2025
+2026-08-20 02:20:06,654 - INFO - Berhasil scrape: Heidi: Rescue of the Lynx (2025)
+2026-08-20 02:20:08,655 - INFO - Mengeksekusi (43/100)...
+2026-08-20 02:20:08,655 - INFO - Scraping detail film: https://z2.idlixku.com/movie/passenger-2026
+2026-08-20 02:20:09,303 - INFO - Berhasil scrape: Passenger (2026)
+2026-08-20 02:20:11,305 - INFO - Mengeksekusi (44/100)...
+2026-08-20 02:20:11,305 - INFO - Scraping detail film: https://z2.idlixku.com/movie/man-of-war-2026
+2026-08-20 02:20:11,922 - INFO - Berhasil scrape: Man of War (2026)
+2026-08-20 02:20:13,922 - INFO - Mengeksekusi (45/100)...
+2026-08-20 02:20:13,922 - INFO - Scraping detail film: https://z2.idlixku.com/movie/meet-greet-and-bye-2025
+2026-08-20 02:20:14,552 - INFO - Berhasil scrape: Meet, Greet & Bye (2025)
+2026-08-20 02:20:16,553 - INFO - Mengeksekusi (46/100)...
+2026-08-20 02:20:16,553 - INFO - Scraping detail film: https://z2.idlixku.com/movie/sextuplets-2019
+2026-08-20 02:20:17,143 - INFO - Berhasil scrape: Sextuplets (2019)
+2026-08-20 02:20:19,143 - INFO - Mengeksekusi (47/100)...
+2026-08-20 02:20:19,143 - INFO - Scraping detail film: https://z2.idlixku.com/movie/miracle-in-cell-no-7-2019-638240
+2026-08-20 02:20:19,736 - INFO - Berhasil scrape: Miracle in Cell No. 7 (2019)
+2026-08-20 02:20:21,737 - INFO - Mengeksekusi (48/100)...
+2026-08-20 02:20:21,737 - INFO - Scraping detail film: https://z2.idlixku.com/movie/pee-nak-5-2026
+2026-08-20 02:20:22,593 - INFO - Berhasil scrape: Pee Nak 5 (2026)
+2026-08-20 02:20:24,594 - INFO - Mengeksekusi (49/100)...
+2026-08-20 02:20:24,594 - INFO - Scraping detail film: https://z2.idlixku.com/movie/wings-of-dread-2026
+2026-08-20 02:20:25,160 - INFO - Berhasil scrape: Wings of Dread (2026)
+2026-08-20 02:20:27,161 - INFO - Mengeksekusi (50/100)...
+2026-08-20 02:20:27,161 - INFO - Scraping detail film: https://z2.idlixku.com/movie/living-the-land-2025
+2026-08-20 02:20:28,013 - INFO - Berhasil scrape: Living the Land (2025)
+2026-08-20 02:20:30,014 - INFO - Mengeksekusi (51/100)...
+2026-08-20 02:20:30,014 - INFO - Scraping detail film: https://z2.idlixku.com/movie/wira-2019
+2026-08-20 02:20:31,054 - INFO - Berhasil scrape: Wira (2019)
+2026-08-20 02:20:33,055 - INFO - Mengeksekusi (52/100)...
+2026-08-20 02:20:33,055 - INFO - Scraping detail film: https://z2.idlixku.com/movie/number-one-2026
+2026-08-20 02:20:33,691 - INFO - Berhasil scrape: Number One (2026)
+2026-08-20 02:20:35,691 - INFO - Mengeksekusi (53/100)...
+2026-08-20 02:20:35,693 - INFO - Scraping detail film: https://z2.idlixku.com/movie/love-live-hasunosora-girls-high-school-idol-club-bloom-garden-party-2026
+2026-08-20 02:20:36,522 - INFO - Berhasil scrape: Love Live! Hasunosora Girls' High School Idol Club Bloom Garden Party (2026)
+2026-08-20 02:20:38,522 - INFO - Mengeksekusi (54/100)...
+2026-08-20 02:20:38,522 - INFO - Scraping detail film: https://z2.idlixku.com/movie/enola-holmes-3-2026
+2026-08-20 02:20:39,340 - INFO - Berhasil scrape: Enola Holmes 3 (2026)
+2026-08-20 02:20:41,344 - INFO - Mengeksekusi (55/100)...
+2026-08-20 02:20:41,344 - INFO - Scraping detail film: https://z2.idlixku.com/movie/hungry-2026
+2026-08-20 02:20:41,840 - INFO - Berhasil scrape: HUNGRY (2026)
+2026-08-20 02:20:43,841 - INFO - Mengeksekusi (56/100)...
+2026-08-20 02:20:43,841 - INFO - Scraping detail film: https://z2.idlixku.com/movie/the-get-out-2026
+2026-08-20 02:20:44,327 - INFO - Berhasil scrape: The Get Out (2026)
+2026-08-20 02:20:46,328 - INFO - Mengeksekusi (57/100)...
+2026-08-20 02:20:46,328 - INFO - Scraping detail film: https://z2.idlixku.com/movie/tom-and-jerry-forbidden-compass-2025
+2026-08-20 02:20:47,480 - INFO - Berhasil scrape: Tom and Jerry: Forbidden Compass (2025)
+2026-08-20 02:20:49,484 - INFO - Mengeksekusi (58/100)...
+2026-08-20 02:20:49,485 - INFO - Scraping detail film: https://z2.idlixku.com/movie/obsession-2026
+2026-08-20 02:20:49,986 - INFO - Berhasil scrape: Obsession (2026)
+2026-08-20 02:20:51,986 - INFO - Mengeksekusi (59/100)...
+2026-08-20 02:20:51,986 - INFO - Scraping detail film: https://z2.idlixku.com/movie/the-devil-wears-prada-2-2026
+2026-08-20 02:20:52,531 - INFO - Berhasil scrape: The Devil Wears Prada 2 (2026)
+2026-08-20 02:20:54,533 - INFO - Mengeksekusi (60/100)...
+2026-08-20 02:20:54,533 - INFO - Scraping detail film: https://z2.idlixku.com/movie/that-time-i-got-reincarnated-as-a-slime-the-movie-tears-of-the-azure-sea-2026
+2026-08-20 02:20:55,216 - INFO - Berhasil scrape: That Time I Got Reincarnated as a Slime the Movie: Tears of the Azure Sea (2026)
+2026-08-20 02:20:57,217 - INFO - Mengeksekusi (61/100)...
+2026-08-20 02:20:57,217 - INFO - Scraping detail film: https://z2.idlixku.com/movie/citizen-vigilante-2026
+2026-08-20 02:20:58,354 - INFO - Berhasil scrape: Citizen Vigilante (2026)
+2026-08-20 02:21:00,356 - INFO - Mengeksekusi (62/100)...
+2026-08-20 02:21:00,356 - INFO - Scraping detail film: https://z2.idlixku.com/movie/big-time-adolescence-2020
+2026-08-20 02:21:00,838 - INFO - Berhasil scrape: Big Time Adolescence (2020)
+2026-08-20 02:21:02,839 - INFO - Mengeksekusi (63/100)...
+2026-08-20 02:21:02,839 - INFO - Scraping detail film: https://z2.idlixku.com/movie/finding-emily-2026
+2026-08-20 02:21:03,882 - INFO - Berhasil scrape: Finding Emily (2026)
+2026-08-20 02:21:05,884 - INFO - Mengeksekusi (64/100)...
+2026-08-20 02:21:05,884 - INFO - Scraping detail film: https://z2.idlixku.com/movie/la-haine-1995
+2026-08-20 02:21:06,453 - INFO - Berhasil scrape: La Haine (1995)
+2026-08-20 02:21:08,454 - INFO - Mengeksekusi (65/100)...
+2026-08-20 02:21:08,454 - INFO - Scraping detail film: https://z2.idlixku.com/movie/as-the-gods-will-2014
+2026-08-20 02:21:08,994 - INFO - Berhasil scrape: As the Gods Will (2014)
+2026-08-20 02:21:10,996 - INFO - Mengeksekusi (66/100)...
+2026-08-20 02:21:10,996 - INFO - Scraping detail film: https://z2.idlixku.com/movie/erased-2016
+2026-08-20 02:21:13,878 - INFO - Berhasil scrape: Erased (2016)
+2026-08-20 02:21:15,879 - INFO - Mengeksekusi (67/100)...
+2026-08-20 02:21:15,879 - INFO - Scraping detail film: https://z2.idlixku.com/movie/little-brother-2026
+2026-08-20 02:21:16,744 - INFO - Berhasil scrape: Little Brother (2026)
+2026-08-20 02:21:18,746 - INFO - Mengeksekusi (68/100)...
+2026-08-20 02:21:18,746 - INFO - Scraping detail film: https://z2.idlixku.com/movie/king-kaew-2026
+2026-08-20 02:21:19,336 - INFO - Berhasil scrape: King Kaew (2026)
+2026-08-20 02:21:21,338 - INFO - Mengeksekusi (69/100)...
+2026-08-20 02:21:21,338 - INFO - Scraping detail film: https://z2.idlixku.com/movie/savage-house-2026
+2026-08-20 02:21:21,912 - INFO - Berhasil scrape: Savage House (2026)
+2026-08-20 02:21:23,913 - INFO - Mengeksekusi (70/100)...
+2026-08-20 02:21:23,914 - INFO - Scraping detail film: https://z2.idlixku.com/movie/donnie-brasco-1997
+2026-08-20 02:21:24,452 - INFO - Berhasil scrape: Donnie Brasco (1997)
+2026-08-20 02:21:26,453 - INFO - Mengeksekusi (71/100)...
+2026-08-20 02:21:26,453 - INFO - Scraping detail film: https://z2.idlixku.com/movie/the-sheep-detectives-2026
+2026-08-20 02:21:27,593 - INFO - Berhasil scrape: The Sheep Detectives (2026)
+2026-08-20 02:21:29,594 - INFO - Mengeksekusi (72/100)...
+2026-08-20 02:21:29,594 - INFO - Scraping detail film: https://z2.idlixku.com/movie/in-the-hand-of-dante-2026
+2026-08-20 02:21:30,221 - INFO - Berhasil scrape: In the Hand of Dante (2026)
+2026-08-20 02:21:32,222 - INFO - Mengeksekusi (73/100)...
+2026-08-20 02:21:32,222 - INFO - Scraping detail film: https://z2.idlixku.com/movie/luck-my-life-2026
+2026-08-20 02:21:33,437 - INFO - Berhasil scrape: Luck My Life (2026)
+2026-08-20 02:21:35,438 - INFO - Mengeksekusi (74/100)...
+2026-08-20 02:21:35,438 - INFO - Scraping detail film: https://z2.idlixku.com/movie/a-special-memory-2026
+2026-08-20 02:21:36,362 - INFO - Berhasil scrape: A Special Memory (2026)
+2026-08-20 02:21:38,363 - INFO - Mengeksekusi (75/100)...
+2026-08-20 02:21:38,364 - INFO - Scraping detail film: https://z2.idlixku.com/movie/power-ballad-2026
+2026-08-20 02:21:38,971 - INFO - Berhasil scrape: Power Ballad (2026)
+2026-08-20 02:21:40,975 - INFO - Mengeksekusi (76/100)...
+2026-08-20 02:21:40,976 - INFO - Scraping detail film: https://z2.idlixku.com/movie/i-love-boosters-2026
+2026-08-20 02:21:41,483 - INFO - Berhasil scrape: I Love Boosters (2026)
+2026-08-20 02:21:43,484 - INFO - Mengeksekusi (77/100)...
+2026-08-20 02:21:43,484 - INFO - Scraping detail film: https://z2.idlixku.com/movie/carolina-caroline-2026
+2026-08-20 02:21:44,276 - INFO - Berhasil scrape: Carolina Caroline (2026)
+2026-08-20 02:21:46,277 - INFO - Mengeksekusi (78/100)...
+2026-08-20 02:21:46,277 - INFO - Scraping detail film: https://z2.idlixku.com/movie/tuner-2026
+2026-08-20 02:21:46,783 - INFO - Berhasil scrape: Tuner (2026)
+2026-08-20 02:21:48,784 - INFO - Mengeksekusi (79/100)...
+2026-08-20 02:21:48,784 - INFO - Scraping detail film: https://z2.idlixku.com/movie/blue-heron-2026
+2026-08-20 02:21:49,964 - INFO - Berhasil scrape: Blue Heron (2026)
+2026-08-20 02:21:51,965 - INFO - Mengeksekusi (80/100)...
+2026-08-20 02:21:51,966 - INFO - Scraping detail film: https://z2.idlixku.com/movie/chapter-51-2026
+2026-08-20 02:21:52,512 - INFO - Berhasil scrape: Chapter 51 (2026)
+2026-08-20 02:21:54,512 - INFO - Mengeksekusi (81/100)...
+2026-08-20 02:21:54,513 - INFO - Scraping detail film: https://z2.idlixku.com/movie/chao-2025
+2026-08-20 02:21:55,015 - INFO - Berhasil scrape: ChaO (2025)
+2026-08-20 02:21:57,017 - INFO - Mengeksekusi (82/100)...
+2026-08-20 02:21:57,017 - INFO - Scraping detail film: https://z2.idlixku.com/movie/billie-eilish-hit-me-hard-and-soft-the-tour-live-in-3d-2026
+2026-08-20 02:21:57,821 - INFO - Berhasil scrape: Billie Eilish - Hit Me Hard and Soft: The Tour (Live in 3D) (2026)
+2026-08-20 02:21:59,821 - INFO - Mengeksekusi (83/100)...
+2026-08-20 02:21:59,821 - INFO - Scraping detail film: https://z2.idlixku.com/movie/pegasus-2-2024
+2026-08-20 02:22:00,294 - INFO - Berhasil scrape: Pegasus 2 (2024)
+2026-08-20 02:22:02,295 - INFO - Mengeksekusi (84/100)...
+2026-08-20 02:22:02,295 - INFO - Scraping detail film: https://z2.idlixku.com/movie/palm-trees-in-the-snow-2015
+2026-08-20 02:22:03,464 - INFO - Berhasil scrape: Palm Trees in the Snow (2015)
+2026-08-20 02:22:05,465 - INFO - Mengeksekusi (85/100)...
+2026-08-20 02:22:05,465 - INFO - Scraping detail film: https://z2.idlixku.com/movie/goal-iii-taking-on-the-world-2009
+2026-08-20 02:22:06,689 - INFO - Berhasil scrape: Goal III: Taking on the World (2009)
+2026-08-20 02:22:08,690 - INFO - Mengeksekusi (86/100)...
+2026-08-20 02:22:08,691 - INFO - Scraping detail film: https://z2.idlixku.com/movie/goal-ii-living-the-dream-2007
+2026-08-20 02:22:09,251 - INFO - Berhasil scrape: Goal II: Living the Dream (2007)
+2026-08-20 02:22:11,253 - INFO - Mengeksekusi (87/100)...
+2026-08-20 02:22:11,253 - INFO - Scraping detail film: https://z2.idlixku.com/movie/the-iron-giant-1999
+2026-08-20 02:22:12,188 - INFO - Berhasil scrape: The Iron Giant (1999)
+2026-08-20 02:22:14,190 - INFO - Mengeksekusi (88/100)...
+2026-08-20 02:22:14,190 - INFO - Scraping detail film: https://z2.idlixku.com/movie/husbands-in-action-2026
+2026-08-20 02:22:14,727 - INFO - Berhasil scrape: Husbands in Action (2026)
+2026-08-20 02:22:16,728 - INFO - Mengeksekusi (89/100)...
+2026-08-20 02:22:16,728 - INFO - Scraping detail film: https://z2.idlixku.com/movie/voicemails-for-isabelle-2026
+2026-08-20 02:22:17,410 - INFO - Berhasil scrape: Voicemails for Isabelle (2026)
+2026-08-20 02:22:19,412 - INFO - Mengeksekusi (90/100)...
+2026-08-20 02:22:19,412 - INFO - Scraping detail film: https://z2.idlixku.com/movie/finnegans-foursome-2026
+2026-08-20 02:22:19,880 - INFO - Berhasil scrape: Finnegan's Foursome (2026)
+2026-08-20 02:22:21,882 - INFO - Mengeksekusi (91/100)...
+2026-08-20 02:22:21,882 - INFO - Scraping detail film: https://z2.idlixku.com/movie/color-book-2024
+2026-08-20 02:22:23,064 - INFO - Berhasil scrape: Color Book (2024)
+2026-08-20 02:22:25,065 - INFO - Mengeksekusi (92/100)...
+2026-08-20 02:22:25,065 - INFO - Scraping detail film: https://z2.idlixku.com/movie/zombie-land-saga-yumeginga-paradise-2025
+2026-08-20 02:22:25,736 - INFO - Berhasil scrape: Zombie Land Saga: Yumeginga Paradise (2025)
+2026-08-20 02:22:27,737 - INFO - Mengeksekusi (93/100)...
+2026-08-20 02:22:27,737 - INFO - Scraping detail film: https://z2.idlixku.com/movie/the-beast-2019
+2026-08-20 02:22:28,398 - INFO - Berhasil scrape: The Beast (2019)
+2026-08-20 02:22:30,399 - INFO - Mengeksekusi (94/100)...
+2026-08-20 02:22:30,399 - INFO - Scraping detail film: https://z2.idlixku.com/movie/blade-of-the-immortal-2017
+2026-08-20 02:22:31,817 - INFO - Berhasil scrape: Blade of the Immortal (2017)
+2026-08-20 02:22:33,818 - INFO - Mengeksekusi (95/100)...
+2026-08-20 02:22:33,818 - INFO - Scraping detail film: https://z2.idlixku.com/movie/peppermint-candy-2000
+2026-08-20 02:22:34,378 - INFO - Berhasil scrape: Peppermint Candy (2000)
+2026-08-20 02:22:36,379 - INFO - Mengeksekusi (96/100)...
+2026-08-20 02:22:36,379 - INFO - Scraping detail film: https://z2.idlixku.com/movie/per-aspera-ad-astra-2026
+2026-08-20 02:22:36,891 - INFO - Berhasil scrape: Per Aspera Ad Astra (2026)
+2026-08-20 02:22:38,892 - INFO - Mengeksekusi (97/100)...
+2026-08-20 02:22:38,892 - INFO - Scraping detail film: https://z2.idlixku.com/movie/your-fault-london-2026
+2026-08-20 02:22:39,458 - INFO - Berhasil scrape: Your Fault: London (2026)
+2026-08-20 02:22:41,459 - INFO - Mengeksekusi (98/100)...
+2026-08-20 02:22:41,459 - INFO - Scraping detail film: https://z2.idlixku.com/movie/never-change-2026
+2026-08-20 02:22:42,023 - INFO - Berhasil scrape: Never Change! (2026)
+2026-08-20 02:22:44,023 - INFO - Mengeksekusi (99/100)...
+2026-08-20 02:22:44,023 - INFO - Scraping detail film: https://z2.idlixku.com/movie/deep-water-2026
+2026-08-20 02:22:44,835 - INFO - Berhasil scrape: Deep Water (2026)
+2026-08-20 02:22:46,836 - INFO - Mengeksekusi (100/100)...
+2026-08-20 02:22:46,836 - INFO - Scraping detail film: https://z2.idlixku.com/movie/pressure-2026
+2026-08-20 02:22:47,739 - INFO - Berhasil scrape: Pressure (2026)
+2026-08-20 02:22:49,741 - INFO - Scraping selesai. Total film berhasil di-scrape: 100
+2026-08-20 02:22:49,755 - INFO - Data disimpan ke output\movies.json
+2026-08-20 02:22:49,758 - INFO - Data disimpan ke output\movies.csv
+2026-08-20 02:22:49,758 - INFO - === Aplikasi Movie Scraper Selesai ===

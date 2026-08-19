@@ -1,0 +1,34 @@
+import os
+
+# Base Configuration
+# TODO: Sesuaikan BASE_URL dengan URL target Anda (misal target scraping Lk21)
+BASE_URL = "https://z2.idlixku.com"
+START_PAGE_URL = f"{BASE_URL}/movie"
+
+# Output Configuration
+OUTPUT_DIR = "output"
+JSON_OUTPUT = os.path.join(OUTPUT_DIR, "movies.json")
+CSV_OUTPUT = os.path.join(OUTPUT_DIR, "movies.csv")
+
+# Scraping Configuration
+TIMEOUT = 10
+DELAY_BETWEEN_REQUESTS = 2  # dalam detik
+MAX_PAGES_TO_SCRAPE = 1  # Batasi jumlah halaman jika menggunakan page katalog biasa
+USE_SITEMAP = True # Set True untuk mengambil URL dari Sitemap (bisa dapat ribuan data)
+SITEMAP_URL = "https://z2.idlixku.com/sitemap/1.xml" 
+MAX_MOVIES_TO_SCRAPE = 100 # Batas maksimal movie yang di-scrape saat menggunakan sitemap
+
+# Logging Configuration
+LOG_FILE = "scraper.log"
+
+# CSS Selectors (SANGAT PENTING: Sesuaikan dengan struktur HTML target web)
+SELECTORS = {
+    'movie_list_items': 'a[href^="/movie/"]',  # Selector link detail film dari halaman list
+    'title': 'h2.font-heading, h1.font-heading, h1',
+    'year': 'div.text-text-secondary span', # Will be parsed by clean_year
+    'rating': 'span.text-accent-gold',
+    'synopsis': 'p.text-text-secondary.leading-relaxed',
+    'genres': 'div.text-text-secondary span', # Contains text like "Comedy, Fantasy"
+    'thumbnail': 'img.backdrop-img',
+    'video_link': 'a[href*="/watch-party"], iframe'  # Selector link tombol Play atau Iframe
+}
