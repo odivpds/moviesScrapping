@@ -150,13 +150,14 @@ class MovieScraper:
         raw_video_link = url
 
         movie_data = {
-            'title': raw_title if raw_title else "N/A",
-            'year': clean_year(raw_year),
-            'rating': clean_rating(raw_rating),
-            'synopsis': raw_synopsis if raw_synopsis else "N/A",
+            'title': raw_title if raw_title else "",
+            'type': 'film',
+            'year': clean_year(raw_year) if clean_year(raw_year) != "N/A" else 2026,
+            'rating': clean_rating(raw_rating) if clean_rating(raw_rating) != "N/A" else 0.0,
+            'synopsis': raw_synopsis if raw_synopsis else "",
             'genres': raw_genres if raw_genres else [],
-            'poster_url': raw_poster if raw_poster != "N/A" else "N/A",
-            'banner_url': raw_banner if raw_banner != "N/A" else "N/A",
+            'poster_url': raw_poster if raw_poster != "N/A" else "",
+            'banner_url': raw_banner if raw_banner != "N/A" else "",
             'video_link': raw_video_link,
             'source_url': url
         }

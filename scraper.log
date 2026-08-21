@@ -1191,3 +1191,506 @@
 2026-08-20 02:22:49,755 - INFO - Data disimpan ke output\movies.json
 2026-08-20 02:22:49,758 - INFO - Data disimpan ke output\movies.csv
 2026-08-20 02:22:49,758 - INFO - === Aplikasi Movie Scraper Selesai ===
+2026-08-20 14:44:10,558 - INFO - === Aplikasi Movie Scraper Dimulai ===
+2026-08-20 14:44:10,624 - INFO - Berhasil memuat 230 histori URL dari eksekusi sebelumnya.
+2026-08-20 14:44:10,624 - INFO - Memulai proses scraping...
+2026-08-20 14:44:10,624 - INFO - Mengambil URL film dari Sitemap: https://z2.idlixku.com/sitemap/1.xml
+2026-08-20 14:44:12,431 - INFO - Ditemukan 7142 URL film baru di sitemap.
+2026-08-20 14:44:12,431 - INFO - Membatasi scrape hanya ke 100 film dari sitemap.
+2026-08-20 14:44:12,431 - INFO - Mengeksekusi (1/100)...
+2026-08-20 14:44:12,431 - INFO - Scraping detail film: https://z2.idlixku.com/movie/busboys-2026
+2026-08-20 14:44:14,283 - INFO - Berhasil scrape: Busboys (2026)
+2026-08-20 14:44:16,284 - INFO - Mengeksekusi (2/100)...
+2026-08-20 14:44:16,284 - INFO - Scraping detail film: https://z2.idlixku.com/movie/bone-tomahawk-2015
+2026-08-20 14:44:18,106 - INFO - Berhasil scrape: Bone Tomahawk (2015)
+2026-08-20 14:44:20,108 - INFO - Mengeksekusi (3/100)...
+2026-08-20 14:44:20,108 - INFO - Scraping detail film: https://z2.idlixku.com/movie/blades-of-the-guardians-2026
+2026-08-20 14:44:20,771 - INFO - Berhasil scrape: Blades of the Guardians (2026)
+2026-08-20 14:44:22,773 - INFO - Mengeksekusi (4/100)...
+2026-08-20 14:44:22,773 - INFO - Scraping detail film: https://z2.idlixku.com/movie/saccharine-2026
+2026-08-20 14:44:25,138 - INFO - Berhasil scrape: Saccharine (2026)
+2026-08-20 14:44:27,140 - INFO - Mengeksekusi (5/100)...
+2026-08-20 14:44:27,140 - INFO - Scraping detail film: https://z2.idlixku.com/movie/time-of-death-2025
+2026-08-20 14:44:28,804 - INFO - Berhasil scrape: Time of Death (2025)
+2026-08-20 14:44:30,807 - INFO - Mengeksekusi (6/100)...
+2026-08-20 14:44:30,807 - INFO - Scraping detail film: https://z2.idlixku.com/movie/broken-land-2024
+2026-08-20 14:44:31,484 - WARNING - Scraping dihentikan secara manual (CTRL+C). Menyimpan data yang sudah didapat...
+2026-08-20 14:44:31,484 - INFO - Scraping selesai. Total film berhasil di-scrape: 5
+2026-08-20 14:44:31,499 - INFO - Data disimpan ke output\movies.json
+2026-08-20 14:44:31,501 - INFO - Data disimpan ke output\movies.csv
+2026-08-20 14:44:31,501 - INFO - === Aplikasi Movie Scraper Selesai ===
+2026-08-20 17:52:54,787 - INFO - === Aplikasi Scraper Dimulai (Mode: anime) ===
+2026-08-20 17:52:54,823 - INFO - Memulai proses scraping Anime...
+2026-08-20 17:52:54,824 - INFO - Mengeksekusi (1/1)...
+2026-08-20 17:52:54,824 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/one-piece/
+2026-08-20 17:52:56,648 - INFO - Berhasil scrape: One Piece Sub Indo dengan 1172 episode.
+2026-08-20 17:52:58,649 - INFO - Scraping selesai. Total data berhasil di-scrape: 1
+2026-08-20 17:52:58,679 - INFO - Data disimpan ke output\animes.json
+2026-08-20 17:52:58,701 - INFO - Data disimpan ke output\animes.csv
+2026-08-20 17:52:58,701 - INFO - === Aplikasi Scraper Selesai ===
+2026-08-21 01:32:07,738 - INFO - === Aplikasi Scraper Dimulai (Mode: anime) ===
+2026-08-21 01:32:07,788 - INFO - Berhasil memuat 1 histori URL Anime dari eksekusi sebelumnya.
+2026-08-21 01:32:07,789 - INFO - Memulai proses scraping Anime...
+2026-08-21 01:32:07,789 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime
+2026-08-21 01:32:10,408 - INFO - Ditemukan 14 anime baru di halaman 1
+2026-08-21 01:32:10,408 - INFO - Mengeksekusi (1/14)...
+2026-08-21 01:32:10,408 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/bleach-sennen-kessen-hen-kashin-tan-cour-4/
+2026-08-21 01:32:10,919 - INFO - Berhasil scrape: Bleach: Sennen Kessen-hen – Kashin-tan (Cour 4) Sub Indo dengan 4 episode.
+2026-08-21 01:32:12,921 - INFO - Mengeksekusi (2/14)...
+2026-08-21 01:32:12,921 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/assassination-classroom-the-movie-our-time/
+2026-08-21 01:32:13,544 - INFO - Berhasil scrape: Assassination Classroom the Movie: Our Time Sub Indo dengan 1 episode.
+2026-08-21 01:32:15,546 - INFO - Mengeksekusi (3/14)...
+2026-08-21 01:32:15,546 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/nige-jouzu-no-wakagimi-s2/
+2026-08-21 01:32:16,188 - INFO - Berhasil scrape: Nige Jouzu no Wakagimi S2 Sub Indo dengan 5 episode.
+2026-08-21 01:32:18,190 - INFO - Mengeksekusi (4/14)...
+2026-08-21 01:32:18,190 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/futsutsuka-na-akujo-dewa-gozaimasu/
+2026-08-21 01:32:18,997 - INFO - Berhasil scrape: Futsutsuka na Akujo dewa Gozaimasu Sub Indo dengan 6 episode.
+2026-08-21 01:32:20,998 - INFO - Mengeksekusi (5/14)...
+2026-08-21 01:32:21,000 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/mebius-dust/
+2026-08-21 01:32:21,444 - INFO - Berhasil scrape: Mebius Dust Sub Indo dengan 6 episode.
+2026-08-21 01:32:23,444 - INFO - Mengeksekusi (6/14)...
+2026-08-21 01:32:23,444 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/tomb-raider-king/
+2026-08-21 01:32:24,194 - INFO - Berhasil scrape: Tomb Raider King Sub Indo dengan 7 episode.
+2026-08-21 01:32:26,195 - INFO - Mengeksekusi (7/14)...
+2026-08-21 01:32:26,195 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/otome-game-sekai-wa-mob-season-2/
+2026-08-21 01:32:26,674 - INFO - Berhasil scrape: Otome Game Sekai wa Mob Season 2 Sub Indo dengan 7 episode.
+2026-08-21 01:32:28,675 - INFO - Mengeksekusi (8/14)...
+2026-08-21 01:32:28,675 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/youjo-senki-ii/
+2026-08-21 01:32:29,494 - INFO - Berhasil scrape: Youjo Senki II Sub Indo dengan 7 episode.
+2026-08-21 01:32:31,496 - INFO - Mengeksekusi (9/14)...
+2026-08-21 01:32:31,496 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/katainaka-no-ossan-kensei-ni-naru-season-2/
+2026-08-21 01:32:32,255 - INFO - Berhasil scrape: Katainaka no Ossan, Kensei ni Naru S2 Sub Indo dengan 7 episode.
+2026-08-21 01:32:34,256 - INFO - Mengeksekusi (10/14)...
+2026-08-21 01:32:34,256 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/clevatess-season-2/
+2026-08-21 01:32:34,822 - INFO - Berhasil scrape: Clevatess Season 2 Sub Indo dengan 7 episode.
+2026-08-21 01:32:36,822 - INFO - Mengeksekusi (11/14)...
+2026-08-21 01:32:36,822 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/sora-wa-akai-kawa-no-hotori/
+2026-08-21 01:32:37,452 - INFO - Berhasil scrape: Sora wa Akai Kawa no Hotori Sub Indo dengan 7 episode.
+2026-08-21 01:32:39,453 - INFO - Mengeksekusi (12/14)...
+2026-08-21 01:32:39,453 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/grand-blue-season-3/
+2026-08-21 01:32:40,019 - INFO - Berhasil scrape: Grand Blue Season 3 Sub Indo dengan 7 episode.
+2026-08-21 01:32:42,021 - INFO - Mengeksekusi (13/14)...
+2026-08-21 01:32:42,021 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/buchigire-reijou-wa-houfuku/
+2026-08-21 01:32:42,596 - INFO - Berhasil scrape: Buchigire Reijou wa Houfuku Sub Indo dengan 7 episode.
+2026-08-21 01:32:44,597 - INFO - Mengeksekusi (14/14)...
+2026-08-21 01:32:44,597 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/toumei-na-yoru-ni-kakeru/
+2026-08-21 01:32:45,393 - INFO - Berhasil scrape: Toumei na Yoru ni Kakeru Sub Indo dengan 7 episode.
+2026-08-21 01:32:47,394 - INFO - Scraping selesai. Total data berhasil di-scrape: 14
+2026-08-21 01:32:47,405 - INFO - Data disimpan ke output\animes.json
+2026-08-21 01:32:47,407 - INFO - Data disimpan ke output\animes.csv
+2026-08-21 01:32:47,408 - INFO - === Aplikasi Scraper Selesai ===
+2026-08-21 01:40:50,167 - INFO - Berhasil memuat 15 histori URL Anime dari eksekusi sebelumnya.
+2026-08-21 01:40:50,169 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/katainaka-no-ossan-kensei-ni-naru-season-2/
+2026-08-21 01:44:20,153 - INFO - === Aplikasi Scraper Dimulai (Mode: anime) ===
+2026-08-21 01:44:20,178 - INFO - Memulai proses scraping Anime...
+2026-08-21 01:44:20,178 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime
+2026-08-21 01:44:24,994 - INFO - Ditemukan 14 anime baru di halaman 1
+2026-08-21 01:44:24,995 - INFO - Mengeksekusi (1/14)...
+2026-08-21 01:44:24,995 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/bleach-sennen-kessen-hen-kashin-tan-cour-4/
+2026-08-21 01:44:25,642 - INFO - Berhasil scrape: Bleach: Sennen Kessen-hen – Kashin-tan (Cour 4) Sub Indo dengan 4 episode.
+2026-08-21 01:44:27,643 - INFO - Mengeksekusi (2/14)...
+2026-08-21 01:44:27,644 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/assassination-classroom-the-movie-our-time/
+2026-08-21 01:44:28,335 - INFO - Berhasil scrape: Assassination Classroom the Movie: Our Time Sub Indo dengan 1 episode.
+2026-08-21 01:44:30,336 - INFO - Mengeksekusi (3/14)...
+2026-08-21 01:44:30,336 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/nige-jouzu-no-wakagimi-s2/
+2026-08-21 01:44:30,742 - INFO - Berhasil scrape: Nige Jouzu no Wakagimi S2 Sub Indo dengan 5 episode.
+2026-08-21 01:44:32,742 - INFO - Mengeksekusi (4/14)...
+2026-08-21 01:44:32,742 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/futsutsuka-na-akujo-dewa-gozaimasu/
+2026-08-21 01:44:33,467 - INFO - Berhasil scrape: Futsutsuka na Akujo dewa Gozaimasu Sub Indo dengan 6 episode.
+2026-08-21 01:44:35,468 - INFO - Mengeksekusi (5/14)...
+2026-08-21 01:44:35,468 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/mebius-dust/
+2026-08-21 01:44:36,392 - INFO - Berhasil scrape: Mebius Dust Sub Indo dengan 6 episode.
+2026-08-21 01:44:38,393 - INFO - Mengeksekusi (6/14)...
+2026-08-21 01:44:38,393 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/tomb-raider-king/
+2026-08-21 01:44:38,962 - INFO - Berhasil scrape: Tomb Raider King Sub Indo dengan 7 episode.
+2026-08-21 01:44:40,963 - INFO - Mengeksekusi (7/14)...
+2026-08-21 01:44:40,963 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/otome-game-sekai-wa-mob-season-2/
+2026-08-21 01:44:41,487 - INFO - Berhasil scrape: Otome Game Sekai wa Mob Season 2 Sub Indo dengan 7 episode.
+2026-08-21 01:44:43,488 - INFO - Mengeksekusi (8/14)...
+2026-08-21 01:44:43,488 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/youjo-senki-ii/
+2026-08-21 01:44:43,874 - INFO - Berhasil scrape: Youjo Senki II Sub Indo dengan 7 episode.
+2026-08-21 01:44:45,875 - INFO - Mengeksekusi (9/14)...
+2026-08-21 01:44:45,875 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/katainaka-no-ossan-kensei-ni-naru-season-2/
+2026-08-21 01:44:46,263 - INFO - Berhasil scrape: Katainaka no Ossan, Kensei ni Naru S2 Sub Indo dengan 7 episode.
+2026-08-21 01:44:48,265 - INFO - Mengeksekusi (10/14)...
+2026-08-21 01:44:48,265 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/clevatess-season-2/
+2026-08-21 01:44:49,151 - INFO - Berhasil scrape: Clevatess Season 2 Sub Indo dengan 7 episode.
+2026-08-21 01:44:51,153 - INFO - Mengeksekusi (11/14)...
+2026-08-21 01:44:51,153 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/sora-wa-akai-kawa-no-hotori/
+2026-08-21 01:44:51,831 - INFO - Berhasil scrape: Sora wa Akai Kawa no Hotori Sub Indo dengan 7 episode.
+2026-08-21 01:44:53,831 - INFO - Mengeksekusi (12/14)...
+2026-08-21 01:44:53,833 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/grand-blue-season-3/
+2026-08-21 01:44:54,256 - INFO - Berhasil scrape: Grand Blue Season 3 Sub Indo dengan 7 episode.
+2026-08-21 01:44:56,257 - INFO - Mengeksekusi (13/14)...
+2026-08-21 01:44:56,257 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/buchigire-reijou-wa-houfuku/
+2026-08-21 01:44:57,189 - INFO - Berhasil scrape: Buchigire Reijou wa Houfuku Sub Indo dengan 7 episode.
+2026-08-21 01:44:59,191 - INFO - Mengeksekusi (14/14)...
+2026-08-21 01:44:59,191 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/toumei-na-yoru-ni-kakeru/
+2026-08-21 01:44:59,595 - INFO - Berhasil scrape: Toumei na Yoru ni Kakeru Sub Indo dengan 7 episode.
+2026-08-21 01:45:01,596 - INFO - Scraping selesai. Total data berhasil di-scrape: 14
+2026-08-21 01:45:01,597 - INFO - Data disimpan ke output\animes.json
+2026-08-21 01:45:01,598 - INFO - Data disimpan ke output\animes.csv
+2026-08-21 01:45:01,598 - INFO - === Aplikasi Scraper Selesai ===
+2026-08-21 02:10:26,282 - INFO - === Aplikasi Scraper Dimulai (Mode: anime) ===
+2026-08-21 02:10:26,313 - WARNING - Tidak dapat memuat histori dari JSON: Expecting value: line 1 column 1 (char 0)
+2026-08-21 02:10:26,313 - INFO - Memulai proses scraping Anime...
+2026-08-21 02:10:26,313 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime
+2026-08-21 02:10:28,668 - INFO - Ditemukan 14 anime baru di halaman 1
+2026-08-21 02:10:28,669 - INFO - Mengeksekusi (1/14)...
+2026-08-21 02:10:28,669 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/bleach-sennen-kessen-hen-kashin-tan-cour-4/
+2026-08-21 02:10:29,107 - INFO - Berhasil scrape: Bleach: Sennen Kessen-hen – Kashin-tan (Cour 4) Sub Indo dengan 4 episode.
+2026-08-21 02:10:31,108 - INFO - Mengeksekusi (2/14)...
+2026-08-21 02:10:31,108 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/assassination-classroom-the-movie-our-time/
+2026-08-21 02:10:31,671 - INFO - Berhasil scrape: Assassination Classroom the Movie: Our Time Sub Indo dengan 1 episode.
+2026-08-21 02:10:33,673 - INFO - Mengeksekusi (3/14)...
+2026-08-21 02:10:33,673 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/nige-jouzu-no-wakagimi-s2/
+2026-08-21 02:10:34,371 - INFO - Berhasil scrape: Nige Jouzu no Wakagimi S2 Sub Indo dengan 5 episode.
+2026-08-21 02:10:35,240 - WARNING - Scraping dihentikan secara manual (CTRL+C).
+2026-08-21 02:10:35,240 - INFO - Scraping selesai. Total data berhasil di-scrape: 3
+2026-08-21 02:10:35,242 - INFO - Data disimpan ke output\animes.json
+2026-08-21 02:10:35,243 - INFO - Data disimpan ke output\animes.csv
+2026-08-21 02:10:35,243 - INFO - === Aplikasi Scraper Selesai ===
+2026-08-21 03:04:32,126 - INFO - === Aplikasi Scraper Dimulai (Mode: anime) ===
+2026-08-21 03:04:32,158 - WARNING - Tidak dapat memuat histori dari JSON: Expecting value: line 1 column 1 (char 0)
+2026-08-21 03:04:32,158 - INFO - Memulai proses scraping Anime...
+2026-08-21 03:04:32,158 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime
+2026-08-21 03:04:34,572 - INFO - Ditemukan 14 anime baru di halaman 1
+2026-08-21 03:04:34,573 - INFO - Mengeksekusi (1/14)...
+2026-08-21 03:04:34,573 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/bleach-sennen-kessen-hen-kashin-tan-cour-4/
+2026-08-21 03:04:35,192 - INFO - Berhasil scrape: Bleach: Sennen Kessen-hen – Kashin-tan (Cour 4) Sub Indo dengan 4 episode.
+2026-08-21 03:04:37,193 - INFO - Mengeksekusi (2/14)...
+2026-08-21 03:04:37,193 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/assassination-classroom-the-movie-our-time/
+2026-08-21 03:04:37,895 - INFO - Berhasil scrape: Assassination Classroom the Movie: Our Time Sub Indo dengan 1 episode.
+2026-08-21 03:04:39,896 - INFO - Mengeksekusi (3/14)...
+2026-08-21 03:04:39,896 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/nige-jouzu-no-wakagimi-s2/
+2026-08-21 03:04:40,603 - INFO - Berhasil scrape: Nige Jouzu no Wakagimi S2 Sub Indo dengan 5 episode.
+2026-08-21 03:04:42,605 - INFO - Mengeksekusi (4/14)...
+2026-08-21 03:04:42,605 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/futsutsuka-na-akujo-dewa-gozaimasu/
+2026-08-21 03:04:43,358 - INFO - Berhasil scrape: Futsutsuka na Akujo dewa Gozaimasu Sub Indo dengan 6 episode.
+2026-08-21 03:04:45,359 - INFO - Mengeksekusi (5/14)...
+2026-08-21 03:04:45,359 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/mebius-dust/
+2026-08-21 03:04:46,059 - INFO - Berhasil scrape: Mebius Dust Sub Indo dengan 7 episode.
+2026-08-21 03:04:46,446 - WARNING - Scraping dihentikan secara manual (CTRL+C).
+2026-08-21 03:04:46,446 - INFO - Scraping selesai. Total data berhasil di-scrape: 5
+2026-08-21 03:04:46,455 - INFO - Data disimpan ke output\animes.json
+2026-08-21 03:04:46,456 - INFO - Data disimpan ke output\animes.csv
+2026-08-21 03:04:46,456 - INFO - === Aplikasi Scraper Selesai ===
+2026-08-21 03:14:03,833 - INFO - === Aplikasi Scraper Dimulai (Mode: anime) ===
+2026-08-21 03:14:03,864 - WARNING - Tidak dapat memuat histori dari JSON: Expecting value: line 1 column 1 (char 0)
+2026-08-21 03:14:03,865 - INFO - Memulai proses scraping Anime...
+2026-08-21 03:14:03,865 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime
+2026-08-21 03:14:04,932 - INFO - Ditemukan 14 anime baru di halaman 1
+2026-08-21 03:14:04,932 - INFO - Mengeksekusi (1/14)...
+2026-08-21 03:14:04,936 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/bleach-sennen-kessen-hen-kashin-tan-cour-4/
+2026-08-21 03:14:05,525 - INFO - Berhasil scrape: Bleach: Sennen Kessen-hen – Kashin-tan (Cour 4) Sub Indo dengan 4 episode.
+2026-08-21 03:14:07,528 - INFO - Mengeksekusi (2/14)...
+2026-08-21 03:14:07,528 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/assassination-classroom-the-movie-our-time/
+2026-08-21 03:14:07,893 - INFO - Berhasil scrape: Assassination Classroom the Movie: Our Time Sub Indo dengan 1 episode.
+2026-08-21 03:14:08,440 - WARNING - Scraping dihentikan secara manual (CTRL+C).
+2026-08-21 03:14:08,440 - INFO - Scraping selesai. Total data berhasil di-scrape: 2
+2026-08-21 03:14:08,442 - INFO - Data disimpan ke output\animes.json
+2026-08-21 03:14:08,443 - INFO - Data disimpan ke output\animes.csv
+2026-08-21 03:14:08,443 - INFO - === Aplikasi Scraper Selesai ===
+2026-08-21 03:17:09,312 - INFO - === Aplikasi Scraper Dimulai (Mode: anime) ===
+2026-08-21 03:17:09,336 - WARNING - Tidak dapat memuat histori dari JSON: Expecting value: line 1 column 1 (char 0)
+2026-08-21 03:17:09,336 - INFO - Memulai proses scraping Anime...
+2026-08-21 03:17:09,336 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime
+2026-08-21 03:17:10,258 - INFO - Ditemukan 14 anime baru di halaman 1
+2026-08-21 03:17:10,258 - INFO - Mengeksekusi (1/14)...
+2026-08-21 03:17:10,258 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/bleach-sennen-kessen-hen-kashin-tan-cour-4/
+2026-08-21 03:17:10,659 - INFO - Berhasil scrape: Bleach: Sennen Kessen-hen – Kashin-tan (Cour 4) Sub Indo dengan 4 episode.
+2026-08-21 03:17:12,660 - INFO - Mengeksekusi (2/14)...
+2026-08-21 03:17:12,662 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/assassination-classroom-the-movie-our-time/
+2026-08-21 03:17:13,037 - INFO - Berhasil scrape: Assassination Classroom the Movie: Our Time Sub Indo dengan 1 episode.
+2026-08-21 03:17:13,637 - WARNING - Scraping dihentikan secara manual (CTRL+C).
+2026-08-21 03:17:13,638 - INFO - Scraping selesai. Total data berhasil di-scrape: 2
+2026-08-21 03:17:13,639 - INFO - Data disimpan ke output\animes.json
+2026-08-21 03:17:13,639 - INFO - Data disimpan ke output\animes.csv
+2026-08-21 03:17:13,639 - INFO - === Aplikasi Scraper Selesai ===
+2026-08-21 03:23:54,864 - INFO - === Aplikasi Scraper Dimulai (Mode: anime) ===
+2026-08-21 03:23:54,904 - INFO - Berhasil memuat 2 histori URL Anime dari eksekusi sebelumnya.
+2026-08-21 03:23:54,904 - INFO - Memulai proses scraping Anime...
+2026-08-21 03:23:54,904 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime
+2026-08-21 03:23:57,362 - INFO - Ditemukan 12 anime baru di halaman 1
+2026-08-21 03:23:57,363 - INFO - Mengeksekusi (1/12)...
+2026-08-21 03:23:57,363 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/nige-jouzu-no-wakagimi-s2/
+2026-08-21 03:23:57,760 - INFO - Berhasil scrape: Nige Jouzu no Wakagimi S2 Sub Indo dengan 5 episode.
+2026-08-21 03:23:59,762 - INFO - Mengeksekusi (2/12)...
+2026-08-21 03:23:59,762 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/futsutsuka-na-akujo-dewa-gozaimasu/
+2026-08-21 03:24:00,256 - INFO - Berhasil scrape: Futsutsuka na Akujo dewa Gozaimasu Sub Indo dengan 6 episode.
+2026-08-21 03:24:02,257 - INFO - Mengeksekusi (3/12)...
+2026-08-21 03:24:02,257 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/mebius-dust/
+2026-08-21 03:24:02,679 - INFO - Berhasil scrape: Mebius Dust Sub Indo dengan 7 episode.
+2026-08-21 03:24:04,680 - INFO - Mengeksekusi (4/12)...
+2026-08-21 03:24:04,680 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/tomb-raider-king/
+2026-08-21 03:24:05,229 - INFO - Berhasil scrape: Tomb Raider King Sub Indo dengan 7 episode.
+2026-08-21 03:24:07,230 - INFO - Mengeksekusi (5/12)...
+2026-08-21 03:24:07,230 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/otome-game-sekai-wa-mob-season-2/
+2026-08-21 03:24:07,947 - INFO - Berhasil scrape: Otome Game Sekai wa Mob Season 2 Sub Indo dengan 7 episode.
+2026-08-21 03:24:08,203 - WARNING - Scraping dihentikan secara manual (CTRL+C).
+2026-08-21 03:24:08,203 - INFO - Scraping selesai. Total data berhasil di-scrape: 5
+2026-08-21 03:24:08,205 - INFO - Data disimpan ke output\animes.json
+2026-08-21 03:24:08,206 - INFO - Data disimpan ke output\animes.csv
+2026-08-21 03:24:08,206 - INFO - === Aplikasi Scraper Selesai ===
+2026-08-21 03:24:57,849 - INFO - === Aplikasi Scraper Dimulai (Mode: anime) ===
+2026-08-21 03:24:57,873 - INFO - Berhasil memuat 5 histori URL Anime dari eksekusi sebelumnya.
+2026-08-21 03:24:57,873 - INFO - Memulai proses scraping Anime...
+2026-08-21 03:24:57,873 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime
+2026-08-21 03:24:58,975 - INFO - Ditemukan 9 anime baru di halaman 1
+2026-08-21 03:24:58,975 - INFO - Mengeksekusi (1/9)...
+2026-08-21 03:24:58,976 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/bleach-sennen-kessen-hen-kashin-tan-cour-4/
+2026-08-21 03:24:59,442 - INFO - Berhasil scrape: Bleach: Sennen Kessen-hen – Kashin-tan (Cour 4) Sub Indo dengan 4 episode.
+2026-08-21 03:25:01,443 - INFO - Mengeksekusi (2/9)...
+2026-08-21 03:25:01,443 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/assassination-classroom-the-movie-our-time/
+2026-08-21 03:25:01,881 - INFO - Berhasil scrape: Assassination Classroom the Movie: Our Time Sub Indo dengan 1 episode.
+2026-08-21 03:25:03,882 - INFO - Mengeksekusi (3/9)...
+2026-08-21 03:25:03,882 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/youjo-senki-ii/
+2026-08-21 03:25:04,263 - INFO - Berhasil scrape: Youjo Senki II Sub Indo dengan 7 episode.
+2026-08-21 03:25:06,267 - INFO - Mengeksekusi (4/9)...
+2026-08-21 03:25:06,267 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/katainaka-no-ossan-kensei-ni-naru-season-2/
+2026-08-21 03:25:06,846 - INFO - Berhasil scrape: Katainaka no Ossan, Kensei ni Naru S2 Sub Indo dengan 7 episode.
+2026-08-21 03:25:08,846 - INFO - Mengeksekusi (5/9)...
+2026-08-21 03:25:08,846 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/clevatess-season-2/
+2026-08-21 03:25:09,228 - INFO - Berhasil scrape: Clevatess Season 2 Sub Indo dengan 7 episode.
+2026-08-21 03:25:11,229 - INFO - Mengeksekusi (6/9)...
+2026-08-21 03:25:11,229 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/sora-wa-akai-kawa-no-hotori/
+2026-08-21 03:25:11,822 - INFO - Berhasil scrape: Sora wa Akai Kawa no Hotori Sub Indo dengan 7 episode.
+2026-08-21 03:25:13,823 - INFO - Mengeksekusi (7/9)...
+2026-08-21 03:25:13,823 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/grand-blue-season-3/
+2026-08-21 03:25:14,395 - INFO - Berhasil scrape: Grand Blue Season 3 Sub Indo dengan 7 episode.
+2026-08-21 03:25:16,397 - INFO - Mengeksekusi (8/9)...
+2026-08-21 03:25:16,397 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/buchigire-reijou-wa-houfuku/
+2026-08-21 03:25:16,852 - INFO - Berhasil scrape: Buchigire Reijou wa Houfuku Sub Indo dengan 7 episode.
+2026-08-21 03:25:18,853 - INFO - Mengeksekusi (9/9)...
+2026-08-21 03:25:18,853 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/toumei-na-yoru-ni-kakeru/
+2026-08-21 03:25:19,446 - INFO - Berhasil scrape: Toumei na Yoru ni Kakeru Sub Indo dengan 7 episode.
+2026-08-21 03:25:21,446 - INFO - Scraping selesai. Total data berhasil di-scrape: 9
+2026-08-21 03:25:21,449 - INFO - Data disimpan ke output\animes.json
+2026-08-21 03:25:21,452 - INFO - Data disimpan ke output\animes.csv
+2026-08-21 03:25:21,452 - INFO - === Aplikasi Scraper Selesai ===
+2026-08-21 03:25:44,692 - INFO - === Aplikasi Scraper Dimulai (Mode: anime) ===
+2026-08-21 03:25:44,720 - INFO - Berhasil memuat 14 histori URL Anime dari eksekusi sebelumnya.
+2026-08-21 03:25:44,721 - INFO - Memulai proses scraping Anime...
+2026-08-21 03:25:44,721 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime
+2026-08-21 03:25:46,033 - INFO - Ditemukan 0 anime baru di halaman 1
+2026-08-21 03:25:46,034 - WARNING - Tidak ada URL anime ditemukan, menghentikan scraping katalog.
+2026-08-21 03:25:46,034 - WARNING - Tidak ada data URL baru yang bisa di-scrape.
+2026-08-21 03:25:46,034 - WARNING - Tidak ada data yang berhasil diekstrak.
+2026-08-21 03:25:46,034 - INFO - === Aplikasi Scraper Selesai ===
+2026-08-21 03:27:15,306 - INFO - === Aplikasi Scraper Dimulai (Mode: anime) ===
+2026-08-21 03:27:15,329 - INFO - Berhasil memuat 14 histori URL Anime dari eksekusi sebelumnya.
+2026-08-21 03:27:15,329 - INFO - Memulai proses scraping Anime...
+2026-08-21 03:27:15,329 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime
+2026-08-21 03:27:16,476 - INFO - Ditemukan 0 anime baru di halaman 1
+2026-08-21 03:27:16,476 - WARNING - Tidak ada URL anime ditemukan, menghentikan scraping katalog.
+2026-08-21 03:27:16,477 - WARNING - Tidak ada data URL baru yang bisa di-scrape.
+2026-08-21 03:27:16,477 - WARNING - Tidak ada data yang berhasil diekstrak.
+2026-08-21 03:27:16,477 - INFO - === Aplikasi Scraper Selesai ===
+2026-08-21 03:27:32,761 - INFO - === Aplikasi Scraper Dimulai (Mode: anime) ===
+2026-08-21 03:27:32,784 - INFO - Berhasil memuat 14 histori URL Anime dari eksekusi sebelumnya.
+2026-08-21 03:27:32,785 - INFO - Memulai proses scraping Anime...
+2026-08-21 03:27:32,785 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime
+2026-08-21 03:27:34,102 - INFO - Ditemukan 0 anime baru di halaman 1
+2026-08-21 03:27:34,102 - WARNING - Tidak ada URL anime ditemukan, menghentikan scraping katalog.
+2026-08-21 03:27:34,102 - WARNING - Tidak ada data URL baru yang bisa di-scrape.
+2026-08-21 03:27:34,103 - WARNING - Tidak ada data yang berhasil diekstrak.
+2026-08-21 03:27:34,103 - INFO - === Aplikasi Scraper Selesai ===
+2026-08-21 03:29:26,349 - INFO - === Aplikasi Scraper Dimulai (Mode: anime) ===
+2026-08-21 03:29:26,378 - INFO - Berhasil memuat 14 histori URL Anime dari eksekusi sebelumnya.
+2026-08-21 03:29:26,379 - INFO - Memulai proses scraping Anime...
+2026-08-21 03:29:26,379 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime
+2026-08-21 03:29:28,680 - INFO - Ditemukan 0 anime baru di halaman 1
+2026-08-21 03:29:28,681 - INFO - Semua anime di halaman ini sudah pernah di-scrape, lanjut ke halaman berikutnya...
+2026-08-21 03:29:28,681 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime/page/2/
+2026-08-21 03:29:29,047 - INFO - Ditemukan 14 anime baru di halaman 2
+2026-08-21 03:29:29,047 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime/page/3/
+2026-08-21 03:29:29,423 - INFO - Ditemukan 14 anime baru di halaman 3
+2026-08-21 03:29:29,424 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime/page/4/
+2026-08-21 03:29:29,980 - INFO - Ditemukan 14 anime baru di halaman 4
+2026-08-21 03:29:29,980 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime/page/5/
+2026-08-21 03:29:30,409 - INFO - Ditemukan 14 anime baru di halaman 5
+2026-08-21 03:29:30,409 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime/page/6/
+2026-08-21 03:29:30,833 - INFO - Ditemukan 14 anime baru di halaman 6
+2026-08-21 03:29:30,833 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime/page/7/
+2026-08-21 03:29:31,388 - INFO - Ditemukan 14 anime baru di halaman 7
+2026-08-21 03:29:31,388 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime/page/8/
+2026-08-21 03:29:31,860 - INFO - Ditemukan 14 anime baru di halaman 8
+2026-08-21 03:29:31,861 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime/page/9/
+2026-08-21 03:29:32,415 - INFO - Ditemukan 14 anime baru di halaman 9
+2026-08-21 03:29:32,415 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime/page/10/
+2026-08-21 03:29:32,832 - INFO - Ditemukan 14 anime baru di halaman 10
+2026-08-21 03:29:32,832 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime/page/11/
+2026-08-21 03:29:33,248 - INFO - Ditemukan 14 anime baru di halaman 11
+2026-08-21 03:29:33,249 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime/page/12/
+2026-08-21 03:29:33,671 - INFO - Ditemukan 14 anime baru di halaman 12
+2026-08-21 03:29:33,672 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime/page/13/
+2026-08-21 03:29:34,083 - INFO - Ditemukan 14 anime baru di halaman 13
+2026-08-21 03:29:34,084 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime/page/14/
+2026-08-21 03:29:34,503 - INFO - Ditemukan 14 anime baru di halaman 14
+2026-08-21 03:29:34,503 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime/page/15/
+2026-08-21 03:29:34,927 - INFO - Ditemukan 14 anime baru di halaman 15
+2026-08-21 03:29:34,927 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime/page/16/
+2026-08-21 03:29:35,343 - INFO - Ditemukan 14 anime baru di halaman 16
+2026-08-21 03:29:35,344 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime/page/17/
+2026-08-21 03:29:35,882 - INFO - Ditemukan 14 anime baru di halaman 17
+2026-08-21 03:29:35,883 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime/page/18/
+2026-08-21 03:29:36,321 - INFO - Ditemukan 14 anime baru di halaman 18
+2026-08-21 03:29:36,321 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime/page/19/
+2026-08-21 03:29:36,752 - INFO - Ditemukan 14 anime baru di halaman 19
+2026-08-21 03:29:36,752 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime/page/20/
+2026-08-21 03:29:37,163 - INFO - Ditemukan 14 anime baru di halaman 20
+2026-08-21 03:29:37,163 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime/page/21/
+2026-08-21 03:29:37,586 - INFO - Ditemukan 14 anime baru di halaman 21
+2026-08-21 03:29:37,586 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime/page/22/
+2026-08-21 03:29:38,064 - INFO - Ditemukan 14 anime baru di halaman 22
+2026-08-21 03:29:38,064 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime/page/23/
+2026-08-21 03:29:38,471 - INFO - Ditemukan 14 anime baru di halaman 23
+2026-08-21 03:29:38,472 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime/page/24/
+2026-08-21 03:29:38,893 - INFO - Ditemukan 14 anime baru di halaman 24
+2026-08-21 03:29:38,893 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime/page/25/
+2026-08-21 03:29:39,311 - INFO - Ditemukan 14 anime baru di halaman 25
+2026-08-21 03:29:39,312 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime/page/26/
+2026-08-21 03:29:39,725 - INFO - Ditemukan 14 anime baru di halaman 26
+2026-08-21 03:29:39,725 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime/page/27/
+2026-08-21 03:29:40,152 - INFO - Ditemukan 14 anime baru di halaman 27
+2026-08-21 03:29:40,152 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime/page/28/
+2026-08-21 03:29:40,756 - INFO - Ditemukan 14 anime baru di halaman 28
+2026-08-21 03:29:40,757 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime/page/29/
+2026-08-21 03:29:41,192 - INFO - Ditemukan 14 anime baru di halaman 29
+2026-08-21 03:29:41,192 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime/page/30/
+2026-08-21 03:29:41,647 - INFO - Ditemukan 14 anime baru di halaman 30
+2026-08-21 03:29:41,648 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime/page/31/
+2026-08-21 03:29:42,336 - INFO - Ditemukan 14 anime baru di halaman 31
+2026-08-21 03:29:42,336 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime/page/32/
+2026-08-21 03:29:42,837 - INFO - Ditemukan 14 anime baru di halaman 32
+2026-08-21 03:29:42,837 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime/page/33/
+2026-08-21 03:29:43,256 - INFO - Ditemukan 14 anime baru di halaman 33
+2026-08-21 03:29:43,257 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime/page/34/
+2026-08-21 03:29:43,672 - INFO - Ditemukan 14 anime baru di halaman 34
+2026-08-21 03:29:43,673 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime/page/35/
+2026-08-21 03:29:44,131 - INFO - Ditemukan 14 anime baru di halaman 35
+2026-08-21 03:29:44,131 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime/page/36/
+2026-08-21 03:29:44,548 - INFO - Ditemukan 14 anime baru di halaman 36
+2026-08-21 03:29:44,548 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime/page/37/
+2026-08-21 03:29:44,984 - INFO - Ditemukan 14 anime baru di halaman 37
+2026-08-21 03:29:44,984 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime/page/38/
+2026-08-21 03:29:45,399 - INFO - Ditemukan 14 anime baru di halaman 38
+2026-08-21 03:29:45,399 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime/page/39/
+2026-08-21 03:29:45,913 - INFO - Ditemukan 14 anime baru di halaman 39
+2026-08-21 03:29:45,914 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime/page/40/
+2026-08-21 03:29:46,335 - INFO - Ditemukan 14 anime baru di halaman 40
+2026-08-21 03:29:46,335 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime/page/41/
+2026-08-21 03:29:46,873 - INFO - Ditemukan 14 anime baru di halaman 41
+2026-08-21 03:29:46,873 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime/page/42/
+2026-08-21 03:29:47,325 - INFO - Ditemukan 14 anime baru di halaman 42
+2026-08-21 03:29:47,325 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime/page/43/
+2026-08-21 03:29:47,756 - INFO - Ditemukan 14 anime baru di halaman 43
+2026-08-21 03:29:47,756 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime/page/44/
+2026-08-21 03:29:48,160 - INFO - Ditemukan 14 anime baru di halaman 44
+2026-08-21 03:29:48,164 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime/page/45/
+2026-08-21 03:29:48,690 - INFO - Ditemukan 14 anime baru di halaman 45
+2026-08-21 03:29:48,691 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime/page/46/
+2026-08-21 03:29:49,106 - INFO - Ditemukan 14 anime baru di halaman 46
+2026-08-21 03:29:49,107 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime/page/47/
+2026-08-21 03:29:49,535 - INFO - Ditemukan 14 anime baru di halaman 47
+2026-08-21 03:29:49,535 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime/page/48/
+2026-08-21 03:29:49,988 - INFO - Ditemukan 14 anime baru di halaman 48
+2026-08-21 03:29:49,989 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime/page/49/
+2026-08-21 03:29:50,412 - INFO - Ditemukan 14 anime baru di halaman 49
+2026-08-21 03:29:50,413 - INFO - Mengekstrak URL dari halaman: https://v2.samehadaku.how/anime/page/50/
+2026-08-21 03:29:50,846 - INFO - Ditemukan 14 anime baru di halaman 50
+2026-08-21 03:29:50,846 - INFO - Mengeksekusi (1/686)...
+2026-08-21 03:29:50,846 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/degarashi-ouji/
+2026-08-21 03:29:51,330 - INFO - Berhasil scrape: Degarashi Ouji Sub Indo dengan 7 episode.
+2026-08-21 03:29:53,331 - INFO - Mengeksekusi (2/686)...
+2026-08-21 03:29:53,331 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/one-piece-heroines/
+2026-08-21 03:29:54,047 - INFO - Berhasil scrape: One Piece: Heroines Sub Indo dengan 1 episode.
+2026-08-21 03:29:56,048 - INFO - Mengeksekusi (3/686)...
+2026-08-21 03:29:56,048 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/nijusseiki-denki-mokuroku/
+2026-08-21 03:29:56,605 - INFO - Berhasil scrape: Nijusseiki Denki Mokuroku Sub Indo dengan 7 episode.
+2026-08-21 03:29:58,605 - INFO - Mengeksekusi (4/686)...
+2026-08-21 03:29:58,605 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/sekai-saikyou-no-kouei-meikyuukoku-no-shinjin-tansakusha/
+2026-08-21 03:29:59,015 - INFO - Berhasil scrape: Sekai Saikyou no Kouei: Meikyuukoku no Shinjin Tansakusha Sub Indo dengan 7 episode.
+2026-08-21 03:30:01,016 - INFO - Mengeksekusi (5/686)...
+2026-08-21 03:30:01,016 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/saijo-no-osewa/
+2026-08-21 03:30:01,407 - INFO - Berhasil scrape: Saijo no Osewa Sub Indo dengan 7 episode.
+2026-08-21 03:30:03,409 - INFO - Mengeksekusi (6/686)...
+2026-08-21 03:30:03,409 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/mahou-shoujo-lyrical-nanoha-exgv/
+2026-08-21 03:30:03,822 - INFO - Berhasil scrape: Mahou Shoujo Lyrical Nanoha EXGV Sub Indo dengan 7 episode.
+2026-08-21 03:30:05,824 - INFO - Mengeksekusi (7/686)...
+2026-08-21 03:30:05,824 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/black-torch/
+2026-08-21 03:30:06,468 - INFO - Berhasil scrape: Black Torch Sub Indo dengan 7 episode.
+2026-08-21 03:30:08,469 - INFO - Mengeksekusi (8/686)...
+2026-08-21 03:30:08,469 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/mushoku-tensei-isekai-ittara-honki-dasu-season-3/
+2026-08-21 03:30:09,114 - INFO - Berhasil scrape: Mushoku Tensei : Isekai Ittara Honki Dasu Season 3 Sub Indo dengan 8 episode.
+2026-08-21 03:30:11,115 - INFO - Mengeksekusi (9/686)...
+2026-08-21 03:30:11,115 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/iwamoto-senpai-no-suisen/
+2026-08-21 03:30:11,681 - INFO - Berhasil scrape: Iwamoto-senpai no Suisen Sub Indo dengan 7 episode.
+2026-08-21 03:30:13,683 - INFO - Mengeksekusi (10/686)...
+2026-08-21 03:30:13,683 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/gaikotsu-kishi-sama-tadaima-isekai-e-odekakechuu-season-2/
+2026-08-21 03:30:14,082 - INFO - Berhasil scrape: Gaikotsu Kishi-sama, Tadaima Isekai e Odekakechuu Season 2 Sub Indo dengan 7 episode.
+2026-08-21 03:30:16,083 - INFO - Mengeksekusi (11/686)...
+2026-08-21 03:30:16,083 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/hell-mode-yarikomizuki-no-gamer-season-2/
+2026-08-21 03:30:16,651 - INFO - Berhasil scrape: Hell Mode Yarikomizuki no Gamer Season 2 Sub Indo dengan 7 episode.
+2026-08-21 03:30:18,654 - INFO - Mengeksekusi (12/686)...
+2026-08-21 03:30:18,654 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/ryoumin-0-nin-start-no-henkyou-ryoushu-sama/
+2026-08-21 03:30:19,380 - INFO - Berhasil scrape: Ryoumin 0-nin Start no Henkyou Ryoushu-sama Sub Indo dengan 7 episode.
+2026-08-21 03:30:21,384 - INFO - Mengeksekusi (13/686)...
+2026-08-21 03:30:21,384 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/koko-wa-ore-ni-makasete-saki-ni-ike-to-itte-kara-10-nen-ga-tattara-densetsu-ni-natteita/
+2026-08-21 03:30:21,896 - INFO - Berhasil scrape: Koko wa Ore ni Makasete Saki ni Ike to Itte kara 10-nen ga Tattara Densetsu ni Natteita. Sub Indo dengan 7 episode.
+2026-08-21 03:30:23,898 - INFO - Mengeksekusi (14/686)...
+2026-08-21 03:30:23,898 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/tensei-shitara-slime-datta-ken-movie-2-soukai-no-namida-hen/
+2026-08-21 03:30:24,612 - INFO - Berhasil scrape: Tensei shitara Slime Datta Ken Movie 2: Soukai no Namida-hen Sub Indo dengan 1 episode.
+2026-08-21 03:30:26,613 - INFO - Mengeksekusi (15/686)...
+2026-08-21 03:30:26,613 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/tsuihou-sareta-tensei-juukishi-wa-game/
+2026-08-21 03:30:27,174 - INFO - Berhasil scrape: Tsuihou sareta Tensei Juukishi wa Game Sub Indo dengan 8 episode.
+2026-08-21 03:30:29,175 - INFO - Mengeksekusi (16/686)...
+2026-08-21 03:30:29,175 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/lv999-no-murabito/
+2026-08-21 03:30:29,792 - INFO - Berhasil scrape: Lv999 no Murabito Sub Indo dengan 9 episode.
+2026-08-21 03:30:31,796 - INFO - Mengeksekusi (17/686)...
+2026-08-21 03:30:31,797 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/mujikaku-seijo/
+2026-08-21 03:30:32,179 - INFO - Berhasil scrape: Mujikaku Seijo Sub Indo dengan 8 episode.
+2026-08-21 03:30:34,180 - INFO - Mengeksekusi (18/686)...
+2026-08-21 03:30:34,180 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/avatar-the-last-airbender-live-action-season-2/
+2026-08-21 03:30:34,740 - INFO - Berhasil scrape: Avatar The Last Airbender Live Action Season 2 Sub Indo dengan 7 episode.
+2026-08-21 03:30:36,742 - INFO - Mengeksekusi (19/686)...
+2026-08-21 03:30:36,742 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/rakudai-kenja-no-gakuin-musou/
+2026-08-21 03:30:37,144 - INFO - Berhasil scrape: Rakudai Kenja no Gakuin Musou Sub Indo dengan 9 episode.
+2026-08-21 03:30:39,145 - INFO - Mengeksekusi (20/686)...
+2026-08-21 03:30:39,145 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/heroine-seijo-iie-all-works-maid-desu-hokori/
+2026-08-21 03:30:39,723 - INFO - Berhasil scrape: Heroine? Seijo? Iie, All Works Maid desu (Hokori)! Sub Indo dengan 9 episode.
+2026-08-21 03:30:41,724 - INFO - Mengeksekusi (21/686)...
+2026-08-21 03:30:41,724 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/boku-no-hero-academia-more/
+2026-08-21 03:30:42,107 - INFO - Berhasil scrape: Boku no Hero Academia: More Sub Indo dengan 1 episode.
+2026-08-21 03:30:44,109 - INFO - Mengeksekusi (22/686)...
+2026-08-21 03:30:44,109 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/aishiteru-game-wo-owarasetai/
+2026-08-21 03:30:44,475 - INFO - Berhasil scrape: Aishiteru Game wo Owarasetai Sub Indo dengan 12 episode.
+2026-08-21 03:30:46,476 - INFO - Mengeksekusi (23/686)...
+2026-08-21 03:30:46,476 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/kuroneko-to-majo-no-kyoushitsu/
+2026-08-21 03:30:46,860 - INFO - Berhasil scrape: Kuroneko to Majo no Kyoushitsu Sub Indo dengan 19 episode.
+2026-08-21 03:30:48,861 - INFO - Mengeksekusi (24/686)...
+2026-08-21 03:30:48,861 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/mission-yozakura-family-season-2/
+2026-08-21 03:30:49,416 - INFO - Berhasil scrape: Mission Yozakura Family Season 2 Sub Indo dengan 12 episode.
+2026-08-21 03:30:51,419 - INFO - Mengeksekusi (25/686)...
+2026-08-21 03:30:51,419 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/tsue-to-tsurugi-no-wistoria-season-2/
+2026-08-21 03:30:51,822 - INFO - Berhasil scrape: Tsue to Tsurugi no Wistoria Season 2 Sub Indo dengan 12 episode.
+2026-08-21 03:30:53,823 - INFO - Mengeksekusi (26/686)...
+2026-08-21 03:30:53,824 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/kill-ao/
+2026-08-21 03:30:54,216 - INFO - Berhasil scrape: Kill Ao Sub Indo dengan 12 episode.
+2026-08-21 03:30:56,218 - INFO - Mengeksekusi (27/686)...
+2026-08-21 03:30:56,218 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/himekishi-wa-barbaroi-no-yome/
+2026-08-21 03:30:56,756 - INFO - Berhasil scrape: Himekishi wa Barbaroi no Yome Sub Indo dengan 12 episode.
+2026-08-21 03:30:58,757 - INFO - Mengeksekusi (28/686)...
+2026-08-21 03:30:58,757 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/kanojo-okarishimasu-season-5/
+2026-08-21 03:30:59,159 - INFO - Berhasil scrape: Kanojo Okarishimasu Season 5 Sub Indo dengan 12 episode.
+2026-08-21 03:31:01,160 - INFO - Mengeksekusi (29/686)...
+2026-08-21 03:31:01,160 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/rezero-kara-hajimeru-isekai-seikatsu-season-4/
+2026-08-21 03:31:01,597 - INFO - Berhasil scrape: Re:Zero kara Hajimeru Isekai Seikatsu Season 4 Sub Indo dengan 13 episode.
+2026-08-21 03:31:03,598 - INFO - Mengeksekusi (30/686)...
+2026-08-21 03:31:03,598 - INFO - Scraping detail anime: https://v2.samehadaku.how/anime/hidarikiki-no-eren/
+2026-08-21 03:31:04,171 - INFO - Berhasil scrape: Hidarikiki no Eren Sub Indo dengan 13 episode.
+2026-08-21 03:31:04,872 - WARNING - Scraping dihentikan secara manual (CTRL+C).
+2026-08-21 03:31:04,873 - INFO - Scraping selesai. Total data berhasil di-scrape: 30
+2026-08-21 03:31:04,879 - INFO - Data disimpan ke output\animes.json
+2026-08-21 03:31:04,881 - INFO - Data disimpan ke output\animes.csv
+2026-08-21 03:31:04,882 - INFO - === Aplikasi Scraper Selesai ===

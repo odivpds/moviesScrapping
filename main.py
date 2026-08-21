@@ -1,30 +1,47 @@
 import os
+import argparse
 import config
 from scraper import MovieScraper
+from anime_scraper import AnimeScraper
 from utils import save_to_json, save_to_csv, setup_logger
 
 def main():
+    parser = argparse.ArgumentParser(description="Movie & Anime Scraper")
+    parser.add_argument('--mode', choices=['movie', 'anime'], default='movie', 
+                        help="Pilih mode scraper: 'movie' untuk situs film, 'anime' untuk situs anime")
+    parser.add_argument('--test', action='store_true', help="Gunakan mode TEST (hanya untuk anime)")
+    args = parser.parse_args()
+
     logger = setup_logger(config.LOG_FILE)
-    logger.info("=== Aplikasi Movie Scraper Dimulai ===")
+    logger.info(f"=== Aplikasi Scraper Dimulai (Mode: {args.mode}) ===")
     
     # Pastikan folder output ada
     os.makedirs(config.OUTPUT_DIR, exist_ok=True)
     
-    scraper = MovieScraper()
+    if args.mode == 'anime':
+        scraper = AnimeScraper()
+        start_url = "TEST_FILE" if args.test else config.ANIME_START_PAGE
+        json_out = os.path.join(config.OUTPUT_DIR, "animes.json")
+        csv_out = os.path.join(config.OUTPUT_DIR, "animes.csv")
+    else:
+        scraper = MovieScraper()
+        start_url = config.START_PAGE_URL
+        json_out = config.JSON_OUTPUT
+        csv_out = config.CSV_OUTPUT
     
     try:
-        # Jalankan scraping berdasarkan URL target (Halaman 1)
-        results = scraper.run(config.START_PAGE_URL)
+        # Jalankan scraping
+        results = scraper.run(start_url)
         
         if results:
-            logger.info(f"Scraping selesai. Total film berhasil di-scrape: {len(results)}")
+            logger.info(f"Scraping selesai. Total data berhasil di-scrape: {len(results)}")
             
             # Simpan data ke JSON dan CSV secara incremental/append
-            save_to_json(results, config.JSON_OUTPUT)
-            logger.info(f"Data disimpan ke {config.JSON_OUTPUT}")
+            save_to_json(results, json_out)
+            logger.info(f"Data disimpan ke {json_out}")
             
-            save_to_csv(results, config.CSV_OUTPUT)
-            logger.info(f"Data disimpan ke {config.CSV_OUTPUT}")
+            save_to_csv(results, csv_out)
+            logger.info(f"Data disimpan ke {csv_out}")
         else:
             logger.warning("Tidak ada data yang berhasil diekstrak.")
             
@@ -33,7 +50,7 @@ def main():
     except Exception as e:
         logger.error(f"Terjadi error fatal: {str(e)}")
     finally:
-        logger.info("=== Aplikasi Movie Scraper Selesai ===")
+        logger.info("=== Aplikasi Scraper Selesai ===")
 
 if __name__ == "__main__":
     main()

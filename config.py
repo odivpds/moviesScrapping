@@ -18,6 +18,11 @@ USE_SITEMAP = True # Set True untuk mengambil URL dari Sitemap (bisa dapat ribua
 SITEMAP_URL = "https://z2.idlixku.com/sitemap/1.xml" 
 MAX_MOVIES_TO_SCRAPE = 100 # Batas maksimal movie yang di-scrape saat menggunakan sitemap
 
+# Konfigurasi Tambahan untuk Anime
+ANIME_BASE_URL = "https://v2.samehadaku.how"
+ANIME_START_PAGE = f"{ANIME_BASE_URL}/anime"
+MAX_ANIME_PAGES_TO_SCRAPE = 50
+
 # Logging Configuration
 LOG_FILE = "scraper.log"
 
@@ -31,4 +36,14 @@ SELECTORS = {
     'genres': 'div.text-text-secondary span', # Contains text like "Comedy, Fantasy"
     'thumbnail': 'img.backdrop-img',
     'video_link': 'a[href*="/watch-party"], iframe'  # Selector link tombol Play atau Iframe
+}
+
+ANIME_SELECTORS = {
+    'list_items': 'div.animepost div.animposx a', # Contoh untuk halaman katalog (harus dicek di target url)
+    'title': 'h1.entry-title',
+    'rating': 'span[itemprop="ratingValue"]',
+    'synopsis': 'div.entry-content.entry-content-single p',
+    'genres': 'div.genre-info a',
+    'poster': 'img.anmsa',
+    'episode_list': 'div.lstepsiode.listeps ul li'
 }
