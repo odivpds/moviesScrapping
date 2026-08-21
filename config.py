@@ -47,3 +47,16 @@ ANIME_SELECTORS = {
     'poster': 'img.anmsa',
     'episode_list': 'div.lstepsiode.listeps ul li'
 }
+
+# Konfigurasi Tambahan untuk Drakor (Dramacool)
+DRAKOR_BASE_URL = "https://dramacool.co.at"
+DRAKOR_START_PAGE = f"{DRAKOR_BASE_URL}/country/korean-drama"
+MAX_DRAKOR_PAGES_TO_SCRAPE = 5
+
+DRAKOR_SELECTORS = {
+    'list_items': 'ul.list-episode-item li a.img',
+    'title': 'h1',
+    'poster': '.img img',
+    'info_p': '.info p', # Selector khusus untuk mengambil semua paragraph info
+    'episode_list': 'ul.all-episode li a'
+}

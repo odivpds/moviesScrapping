@@ -1694,3 +1694,8 @@
 2026-08-21 03:31:04,879 - INFO - Data disimpan ke output\animes.json
 2026-08-21 03:31:04,881 - INFO - Data disimpan ke output\animes.csv
 2026-08-21 03:31:04,882 - INFO - === Aplikasi Scraper Selesai ===
+2026-08-22 01:00:20,062 - INFO - === Aplikasi Scraper Dimulai (Mode: drakor) ===
+2026-08-22 01:00:23,758 - INFO - Scraping selesai. Total data berhasil di-scrape: 1
+2026-08-22 01:00:23,759 - INFO - Data disimpan ke output\drakors.json
+2026-08-22 01:00:23,760 - INFO - Data disimpan ke output\drakors.csv
+2026-08-22 01:00:23,760 - INFO - === Aplikasi Scraper Selesai ===
