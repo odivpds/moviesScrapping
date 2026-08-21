@@ -4,12 +4,13 @@ import config
 from scraper import MovieScraper
 from anime_scraper import AnimeScraper
 from drakor_scraper import DrakorScraper
+from drachin_scraper import DrachinScraper
 from utils import save_to_json, save_to_csv, setup_logger
 
 def main():
-    parser = argparse.ArgumentParser(description="Movie, Anime & Drakor Scraper")
-    parser.add_argument('--mode', choices=['movie', 'anime', 'drakor'], default='movie', 
-                        help="Pilih mode scraper: 'movie' untuk situs film, 'anime' untuk situs anime, 'drakor' untuk situs drakor")
+    parser = argparse.ArgumentParser(description="Movie, Anime, Drakor & Drachin Scraper")
+    parser.add_argument('--mode', choices=['movie', 'anime', 'drakor', 'drachin'], default='movie', 
+                        help="Pilih mode scraper: 'movie' untuk situs film, 'anime' untuk situs anime, 'drakor' untuk situs drakor, 'drachin' untuk situs drachin")
     parser.add_argument('--test', action='store_true', help="Gunakan mode TEST")
     args = parser.parse_args()
 
@@ -29,6 +30,11 @@ def main():
         start_url = "TEST_FILE" if args.test else config.DRAKOR_START_PAGE
         json_out = os.path.join(config.OUTPUT_DIR, "drakors.json")
         csv_out = os.path.join(config.OUTPUT_DIR, "drakors.csv")
+    elif args.mode == 'drachin':
+        scraper = DrachinScraper()
+        start_url = "TEST_FILE" if args.test else config.DRACHIN_START_PAGE
+        json_out = os.path.join(config.OUTPUT_DIR, "drachins.json")
+        csv_out = os.path.join(config.OUTPUT_DIR, "drachins.csv")
     else:
         scraper = MovieScraper()
         start_url = config.START_PAGE_URL

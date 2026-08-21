@@ -60,3 +60,16 @@ DRAKOR_SELECTORS = {
     'info_p': '.info p', # Selector khusus untuk mengambil semua paragraph info
     'episode_list': 'ul.all-episode li a'
 }
+
+# Konfigurasi Tambahan untuk Drachin (Dramacool)
+DRACHIN_BASE_URL = "https://dramacool.co.at"
+DRACHIN_START_PAGE = f"{DRACHIN_BASE_URL}/country/chinese-drama"
+MAX_DRACHIN_PAGES_TO_SCRAPE = 5
+
+DRACHIN_SELECTORS = {
+    'list_items': 'ul.list-episode-item li a.img',
+    'title': 'h1',
+    'poster': '.img img',
+    'info_p': '.info p', 
+    'episode_list': 'ul.all-episode li a'
+}

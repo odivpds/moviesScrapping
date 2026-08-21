@@ -1714,3 +1714,12 @@
 2026-08-22 01:26:19,554 - INFO - Data disimpan ke output\drakors.json
 2026-08-22 01:26:19,556 - INFO - Data disimpan ke output\drakors.csv
 2026-08-22 01:26:19,556 - INFO - === Aplikasi Scraper Selesai ===
+2026-08-22 01:44:32,454 - INFO - === Aplikasi Scraper Dimulai (Mode: drachin) ===
+2026-08-22 01:44:32,490 - INFO - Memulai proses scraping Drachin (Dramacool)...
+2026-08-22 01:44:32,490 - INFO - Mengeksekusi (1/1)...
+2026-08-22 01:44:32,490 - INFO - Scraping detail drachin: https://dramacool.co.at/drama-detail/cang-feng-2025/
+2026-08-22 01:44:35,423 - INFO - Berhasil scrape: Cang Feng (2025) dengan 8 episode.
+2026-08-22 01:44:37,425 - INFO - Scraping selesai. Total data berhasil di-scrape: 1
+2026-08-22 01:44:37,460 - INFO - Data disimpan ke output\drachins.json
+2026-08-22 01:44:37,462 - INFO - Data disimpan ke output\drachins.csv
+2026-08-22 01:44:37,462 - INFO - === Aplikasi Scraper Selesai ===
