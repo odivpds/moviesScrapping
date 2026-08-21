@@ -1,76 +1,108 @@
-# IDLIX / Next.js Movie Scraper
+# IDLIX & Dramacool Movie/Series Scraper
 
-Movie Scraper adalah aplikasi berbasis Python yang dirancang untuk mengambil (scrape) metadata film secara otomatis dari situs streaming yang menggunakan arsitektur Next.js (secara khusus dikembangkan untuk mengekstrak data dari web seperti `idlixku.com`). Aplikasi ini mampu menangani injeksi data *client-side* Next.js, _bypassing_ batasan struktur HTML statis, dan telah dilengkapi sistem resume data untuk mencegah duplikasi.
+Movie Scraper adalah aplikasi berbasis Python yang dirancang untuk mengambil (scrape) metadata film dan serial secara otomatis. Aplikasi ini mendukung beberapa mode untuk berbagai sumber, mulai dari situs Next.js (`idlixku.com` untuk film) hingga situs `samehadaku.how` (Anime) dan `dramacool.co.at` (Drakor & Drachin).
+
+Aplikasi ini mampu menangani injeksi data *client-side* Next.js, melakukan _parsing_ HTML dinamis, mem-bypass sistem anti-bot (Cloudflare), dan telah dilengkapi sistem resume data untuk mencegah duplikasi.
 
 ## Fitur Utama
 
-1. **Sitemap Extraction Mode:** Mengingat situs Next.js menggunakan _infinite scroll_ yang sulit di-scrape dengan pagination biasa, aplikasi ini membaca langsung berkas `sitemap.xml` yang dapat mendeteksi puluhan ribu URL film sekaligus.
-2. **Next.js Payload Parsing:** Mengekstrak data krusial seperti poster, banner, sinopsis panjang, rating, dan tahun yang disembunyikan dalam payload JSON-LD Next.js (`self.__next_f.push`) menggunakan Regex dan BeautifulSoup.
-3. **Incremental Saving:** Secara otomatis mengingat URL mana saja yang sudah berhasil di-scrape di eksekusi sebelumnya (membaca dari file JSON). Jika program dihentikan dan dijalankan kembali, proses akan berlanjut ke film yang baru tanpa membuat duplikasi data.
-4. **Anti-Bot Bypass:** Menggunakan pustaka `cloudscraper` untuk menembus proteksi standar Cloudflare.
-5. **Output Multi-format:** Menyimpan hasil data secara simultan ke dalam format `.json` dan `.csv`.
+1. **Multi-Mode Scraping:** Mendukung mode `movie`, `anime`, `drakor`, dan `drachin` yang dapat dijalankan sesuai kebutuhan.
+2. **Anti-Bot Bypass:** Menggunakan pustaka `cloudscraper` untuk menembus proteksi standar Cloudflare dengan efisien tanpa *overhead* simulasi browser yang berat.
+3. **Incremental Saving:** Secara otomatis mengingat URL mana saja yang sudah berhasil di-scrape di eksekusi sebelumnya (membaca dari file JSON). Jika program dihentikan dan dijalankan kembali, proses akan berlanjut ke antrean yang baru tanpa duplikasi.
+4. **Sitemap Extraction (Mode Movie):** Membaca langsung berkas `sitemap.xml` untuk mendeteksi ribuan URL film sekaligus pada situs berbasis Next.js.
+5. **Output Multi-format:** Menyimpan hasil ekstraksi secara simultan ke dalam format `.json` dan `.csv`.
+6. **Logging Interaktif:** Menampilkan status progress secara *real-time* ke konsol terminal dan menyimpannya ke `scraper.log`.
 
 ## Struktur Direktori
 
 ```text
 📁 lk21 scrapping/
-├── 📄 main.py          # Entry point aplikasi utama.
-├── 📄 scraper.py       # Inti logika bot scraper & ekstraksi payload.
-├── 📄 config.py        # Pengaturan URL target, limit, dan delay.
-├── 📄 utils.py         # Fungsi pembantu (logging, clean text, & export).
-├── 📄 scraper.log      # Catatan log aktivitas & error.
-└── 📁 output/          # Direktori penyimpanan hasil scrape.
-    ├── 📄 movies.json
-    └── 📄 movies.csv
+├── 📄 main.py               # Entry point aplikasi utama dengan CLI argument.
+├── 📄 config.py             # Pengaturan URL target, CSS selector, limit, dan delay.
+├── 📄 scraper.py            # Logika scraper khusus untuk mode 'movie' (Next.js).
+├── 📄 anime_scraper.py      # Logika scraper khusus untuk mode 'anime'.
+├── 📄 drakor_scraper.py     # Logika scraper khusus untuk mode 'drakor'.
+├── 📄 drachin_scraper.py    # Logika scraper khusus untuk mode 'drachin'.
+├── 📄 utils.py              # Fungsi pembantu (logging, clean text, & export).
+├── 📄 scraper.log           # Catatan log aktivitas & error.
+└── 📁 output/               # Direktori penyimpanan hasil scrape.
+    ├── 📄 movies.json / .csv
+    ├── 📄 animes.json / .csv
+    ├── 📄 drakors.json / .csv
+    └── 📄 drachins.json / .csv
 ```
 
-## Prasyarat
+## Prasyarat & Instalasi
 
 Pastikan Python 3.x telah terinstal di komputer/server Anda. Lalu, instal _library_ yang dibutuhkan:
 
 ```bash
+# Opsional: Buat dan aktifkan virtual environment (sangat direkomendasikan)
+python -m venv venv
+# Windows:
+venv\Scripts\activate
+# Mac/Linux:
+# source venv/bin/activate
+
+# Install dependencies
 pip install beautifulsoup4 cloudscraper requests
 ```
 
-## Konfigurasi (`config.py`)
-
-Sebelum menjalankan aplikasi, Anda dapat menyesuaikan beberapa parameter penting di dalam file `config.py`:
-
-- `USE_SITEMAP` (`True` / `False`): Aktifkan untuk mengekstrak data besar langsung melalui XML sitemap, atau matikan untuk mengekstrak hanya dari URL list statis.
-- `SITEMAP_URL`: Lokasi URL *sitemap* target (cth: `https://z2.idlixku.com/sitemap/1.xml`).
-- `MAX_MOVIES_TO_SCRAPE`: Batasan jumlah film yang ingin diambil per eksekusi.
-- `DELAY_BETWEEN_REQUESTS`: Waktu tunda antar-_request_ (dalam detik) untuk menghindari pemblokiran IP (Rate Limit). Disarankan minimal 2 detik.
-
 ## Cara Penggunaan
 
-1. Buka terminal atau Command Prompt.
-2. Navigasikan ke dalam folder proyek.
-3. Jalankan _script_ utama:
+1. Buka terminal atau Command Prompt dan pastikan berada di folder proyek.
+2. Anda dapat menjalankan _script_ utama `main.py` dengan parameter `--mode`.
 
+### Daftar Perintah Eksekusi:
+
+**1. Scraping Film (Movie)**
+Scrape metadata film dari target web Next.js:
 ```bash
-python main.py
+python main.py --mode movie
+```
+*(Atau cukup `python main.py` karena default modenya adalah movie)*
+
+**2. Scraping Anime**
+Scrape daftar dan detail anime:
+```bash
+python main.py --mode anime
 ```
 
-4. Aplikasi akan mencetak log secara _real-time_ di terminal dan ke dalam file `scraper.log`.
-5. Anda dapat menghentikan proses kapan saja dengan menekan `CTRL+C`. Data yang telah sukses terambil tidak akan hilang dan akan langsung disimpan saat itu juga.
+**3. Scraping Drama Korea (Drakor)**
+Scrape daftar dan detail Drama Korea (Dramacool):
+```bash
+python main.py --mode drakor
+```
+
+**4. Scraping Drama China (Drachin)**
+Scrape daftar dan detail Drama China (Dramacool):
+```bash
+python main.py --mode drachin
+```
+
+### Mode Testing
+Jika Anda hanya ingin mencoba scraper pada 1 URL statis (tanpa menelusuri ratusan halaman katalog) untuk memverifikasi apakah selector/logic berfungsi, gunakan *flag* `--test`:
+```bash
+python main.py --mode anime --test
+python main.py --mode drakor --test
+python main.py --mode drachin --test
+```
+
+### Menghentikan Proses
+Anda dapat menghentikan proses kapan saja dengan menekan `CTRL+C` di terminal. Data yang telah terambil akan langsung tersimpan dengan aman saat itu juga.
+
+## Konfigurasi (`config.py`)
+
+Sebelum menjalankan aplikasi, Anda dapat menyesuaikan beberapa parameter di `config.py`:
+- `DELAY_BETWEEN_REQUESTS`: Waktu tunda antar-_request_ (dalam detik) untuk menghindari pemblokiran IP. Disarankan minimal 2 detik.
+- `MAX_PAGES_TO_SCRAPE`: Batasan limit penelusuran halaman (berlaku untuk katalog Anime/Drakor/Drachin).
+- `USE_SITEMAP` & `SITEMAP_URL`: (Khusus Movie) Ekstrak melalui XML.
 
 ## Skema Data Output
 
-Data hasil ekstrak memiliki struktur objek berikut dan siap diintegrasikan (_bulk inject_) ke sistem _database_ eksternal seperti Supabase:
-
-| Kolom/Key | Tipe Data | Deskripsi |
-| :--- | :--- | :--- |
-| `title` | String | Judul film |
-| `year` | Integer | Tahun rilis film |
-| `rating` | Float | Rating film (contoh: 7.5) |
-| `synopsis` | String | Sinopsis atau deskripsi alur cerita film |
-| `genres` | Array | Daftar genre (contoh: `['Action', 'Drama']`) |
-| `poster_url` | String | URL gambar *portrait* / poster (berasal dari direktori W780/W342 TMDB) |
-| `banner_url` | String | URL gambar *landscape* / latar (berasal dari direktori W1280 TMDB) |
-| `video_link` | String | URL sumber video. (Catatan: karena video sering di-_load_ oleh iframe dinamis pihak ketiga, ini menyimpan fallback url) |
-| `source_url` | String | Tautan asli halaman web film tersebut (berguna sebagai identitas pelacakan histori) |
+Data JSON yang dihasilkan memiliki bentuk yang terstandarisasi untuk mudah diintegrasikan (_bulk inject_) ke sistem _database_ Anda.
+(Format `movie` menghasilkan field khusus single-movie, sedangkan format serial menghasilkan array `episodes`).
 
 ## Tips untuk Tim Pengembang (_Developer Notes_)
-
-- **Perubahan Struktur Web:** Karena situs streaming ilegal/semi-legal sangat sering mengganti *domain* dan struktur *Next.js Payload*, Anda mungkin perlu memperbarui parameter regex pada `scraper.py` jika sewaktu-waktu data *Null* atau menghasilkan nilai `N/A`.
-- **Eksekusi Bulk Inject:** Apabila mengimpor `movies.json` via fungsi seperti `bulkInjectAction` di backend Anda (misal Next.js server actions), pastikan *property mapping* menggunakan `item.poster_url` dan `item.banner_url` (bukan `thumbnail_url`).
+- **Perubahan Struktur Web:** Karena situs sering mengganti struktur HTML, jika Anda menemukan data menjadi *Null* atau tidak utuh, cukup update dictionary `*_SELECTORS` di dalam `config.py`.
+- **Tidak Membutuhkan Headless Browser:** Seluruh proses berjalan ringan di level network (HTTP requests) + bypass ringan dari *Cloudscraper*. Jika mengalami macet/hang di awal *startup*, jangan tambahkan argumen `browser` ke dalam inisialisasi `cloudscraper` di Windows.
