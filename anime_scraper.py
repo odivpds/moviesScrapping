@@ -9,13 +9,7 @@ from utils import setup_logger, clean_text
 class AnimeScraper:
     def __init__(self):
         self.logger = setup_logger(config.LOG_FILE)
-        self.scraper = cloudscraper.create_scraper(
-            browser={
-                'browser': 'chrome',
-                'platform': 'windows',
-                'desktop': True
-            }
-        )
+        self.scraper = cloudscraper.create_scraper()
         self.scraped_urls = set()
         self._load_existing_urls()
         

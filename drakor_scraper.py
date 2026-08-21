@@ -7,9 +7,10 @@ import json
 import re
 import logging
 import config
+from utils import setup_logger
 
 # Atur custom logger jika perlu
-logger = logging.getLogger(__name__)
+logger = setup_logger(config.LOG_FILE)
 
 def clean_text(text):
     if not text:
@@ -22,14 +23,8 @@ def clean_text(text):
 class DrakorScraper:
     def __init__(self):
         # Cloudscraper digunakan untuk mem-bypass anti-bot (Cloudflare, dll)
-        self.scraper = cloudscraper.create_scraper(
-            browser={
-                'browser': 'chrome',
-                'platform': 'windows',
-                'desktop': True
-            }
-        )
-        self.logger = logging.getLogger('DrakorScraper')
+        self.scraper = cloudscraper.create_scraper()
+        self.logger = setup_logger(config.LOG_FILE)
         
         # Inisialisasi set untuk menyimpan URL yang sudah discrape agar tidak duplikat
         self.scraped_urls = set()

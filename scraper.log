@@ -1699,3 +1699,18 @@
 2026-08-22 01:00:23,759 - INFO - Data disimpan ke output\drakors.json
 2026-08-22 01:00:23,760 - INFO - Data disimpan ke output\drakors.csv
 2026-08-22 01:00:23,760 - INFO - === Aplikasi Scraper Selesai ===
+2026-08-22 01:20:12,546 - INFO - === Aplikasi Scraper Dimulai (Mode: drakor) ===
+2026-08-22 01:21:10,510 - INFO - Scraping selesai. Total data berhasil di-scrape: 20
+2026-08-22 01:21:10,523 - INFO - Data disimpan ke output\drakors.json
+2026-08-22 01:21:10,538 - INFO - Data disimpan ke output\drakors.csv
+2026-08-22 01:21:10,539 - INFO - === Aplikasi Scraper Selesai ===
+2026-08-22 01:26:14,822 - INFO - === Aplikasi Scraper Dimulai (Mode: drakor) ===
+2026-08-22 01:26:14,862 - INFO - Berhasil memuat 21 histori URL Drakor dari eksekusi sebelumnya.
+2026-08-22 01:26:14,862 - INFO - Memulai proses scraping Drakor (Dramacool)...
+2026-08-22 01:26:14,862 - INFO - Mengeksekusi (1/1)...
+2026-08-22 01:26:14,862 - INFO - Scraping detail drakor: https://dramacool.co.at/drama-detail/a-bona-fide-killer-2026/
+2026-08-22 01:26:17,517 - INFO - Berhasil scrape: A Bona Fide Killer (2026) dengan 7 episode.
+2026-08-22 01:26:19,517 - INFO - Scraping selesai. Total data berhasil di-scrape: 1
+2026-08-22 01:26:19,554 - INFO - Data disimpan ke output\drakors.json
+2026-08-22 01:26:19,556 - INFO - Data disimpan ke output\drakors.csv
+2026-08-22 01:26:19,556 - INFO - === Aplikasi Scraper Selesai ===
